@@ -769,3 +769,45 @@ Headline "9 cheat codes and 8 flamingos added"; cheats 26/61 coded, flamingos 35
 - Flamingos: Permit Keys / Goose Key beach-party shack (descriptions differ), Capri NW peninsula (three different spots), Cottonmouth sandbar (still conflicting), Rockridge, Southside, Hamlet, Buckskin Swamp floating, Waning Sands, Ambrosia, Bonanza etc. (Game-Checklists rows without detail or one source only). GTABase map shows 113 but is JS-only.
 - Cards: tech4gamers and Game-Checklists card pages didn't load this run; Bloxodes (125, 19 Nov) is the only readable list, so no new cards.
 - Kenton's 7th wreck: still unresolved (games.gg failed; gmtreks claims 7 but the list wasn't readable).
+
+## 2026-11-29 run
+
+### col-225 to col-239 (15 WAiNK Landmarks, placed after col-158), col-240 to col-261 (22 WAiNK Curiosities, after col-169), col-262 to col-272 (11 WAiNK Sculptures, after col-130)
+PowerPyx's three WAiNK pages agree with pro-gamer.gg (landmarks, curiosities) and theclick.gg (sculptures); finalboss.io matches as a third check. None credits another. duuro.net (same order as PowerPyx), gtascoop (credits PowerPyx), thegameswiki and gta6.house (AI-written) not counted.
+- Tallaloko Amphitheater: sources only agree on eastern Lummox County, so the note stays at that level. Hovercraft Crash: county disputed (Kelly vs Mariana), so no county given.
+- https://www.powerpyx.com/?p=374044 (landmarks)
+- https://www.powerpyx.com/?p=374049 (curiosities)
+- https://www.powerpyx.com/?p=374051 (sculptures)
+- https://pro-gamer.gg/gta-6-waink-locations-guide-all-31-landmarks-35-curiosities-you-wainker-trophy/
+- https://www.theclick.gg/gta-6-waink-sculpture-locations/
+- https://finalboss.io/gta-6-waink-scan-locations
+
+### col-126 corrected (Grassrivers Visitor Center Statue)
+Note changed to Shoeless Keys, Mariana County: PowerPyx, theclick.gg and finalboss.io all place it there.
+
+### col-273, col-274 (Kenton's open-water dive sites, after col-59); col-28 and col-59 notes corrected
+theclick.gg and GameWith both list Kenton's 7 sets as the 5 wrecks plus Belpoint Strait (5 relics) and Bobcat Dive Site (6 relics), 41 treasures in all; del Ocio is the Island Dreams intro wreck outside the sets. This resolves the "7th wreck" question.
+- https://www.theclick.gg/gta-6-kenton-treasure-locations/
+- https://gamewith.jp/gta6/588358
+
+### col-275 to col-409 (135 more card locations, placed after col-216)
+Each card spot is agreed by at least two of PowerPyx (per-set pages), gta.wiki's card map, GameWith (Japanese, its own text) and Bloxodes (Bloxodes copies PowerPyx, so PowerPyx+Bloxodes alone was never enough). Tiers given only where two sources name the same one. Spots with no usable area (generic "Vice City" apartment/trailer/roof entries, Big Pine, unclear stilt house, Luke X) left out.
+- https://www.powerpyx.com/ (e.g. /gta-6-vice-city-flamingos-collectible-card-set-locations/ and the other set pages)
+- https://gta.wiki/w/Collectible_Card_Sets
+- https://gamewith.jp/gta6/588475
+- https://bloxodes.com/wiki/gta-6/collectible-cards
+
+### Cheat codes filled in (ids unchanged): che-06, 07, 09, 10, 15, 22–25, 27–30, 32, 33, 35–44, 46, 47, 49, 50, 54, 56–58, 60, 61
+GTABase and GTA BOOM give identical sequences for all 35 and neither credits GamesRadar or Game-Checklists (VICE credits GTABase as its source); GamesRadar matches as a third. All 26 existing codes match these lists.
+- https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes
+- https://www.gtaboom.com/gta-6-cheats-9nd6
+- https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/
+
+### Notice
+Headline "135 cards and every WAiNK scan located"; cards 239/480, WAiNK 89/89, cheats 61/61 coded, flamingos 35/125.
+
+### Not added this run
+- Flamingos: nothing new reached two independent sources. gtadb.net reads as a rewrite of Game-Checklists, and Game-Checklists reuses Fextralife's wording, so those pairs don't count. Near misses: Permit Keys sunflower shack, Cottonmouth sandbar (still conflicting), Southside heart house, Rockridge stockroom, Waning Sands garage, Buckskin Swamp floating, six Push Square-only Port Gellhorn spots.
+- Cards: Femi-Nemesis (Silver) – PowerPyx/GameWith put it in the VCIA trailer south-west of Pawn City, the same spot our col-72 gives for Kadisha (Pink); PowerPyx puts Kadisha (Pink) in Salton. Needs a check before changing anything. Also Charlie Spears near Gellhorn Speedway (Bloxodes only), Lexi Campbell (Gold) safe vs storage room, Jesenia (Silver), Dominant, Beverly, President Blunt (White), Chibuike Bello (Gold) and 16 "probable" matches.
+- WAiNK disputes on items we already have: Imperial Spanish Ruins (Moreau vs west Mount Kalaga NP), Junkyard T-Rex, Monument of Leonidan Supremacy, Vibrant Pond, Hoffman Observatory – left as they are.
+- Unlimited Focus (che-05): MeowDB alone gives a different sequence; ignored.
