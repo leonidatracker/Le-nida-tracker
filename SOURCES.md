@@ -811,3 +811,44 @@ Headline "135 cards and every WAiNK scan located"; cards 239/480, WAiNK 89/89, c
 - Cards: Femi-Nemesis (Silver) – PowerPyx/GameWith put it in the VCIA trailer south-west of Pawn City, the same spot our col-72 gives for Kadisha (Pink); PowerPyx puts Kadisha (Pink) in Salton. Needs a check before changing anything. Also Charlie Spears near Gellhorn Speedway (Bloxodes only), Lexi Campbell (Gold) safe vs storage room, Jesenia (Silver), Dominant, Beverly, President Blunt (White), Chibuike Bello (Gold) and 16 "probable" matches.
 - WAiNK disputes on items we already have: Imperial Spanish Ruins (Moreau vs west Mount Kalaga NP), Junkyard T-Rex, Monument of Leonidan Supremacy, Vibrant Pond, Hoffman Observatory – left as they are.
 - Unlimited Focus (che-05): MeowDB alone gives a different sequence; ignored.
+
+## 30 Nov 2026
+
+### col-410 to col-428 (19 Legends of Ratface card spots, after col-409)
+PowerPyx's Ratface page (all 36, modified 29 Nov) matched against GameWith's card list (Japanese, its own text); gta.wiki agrees on several (animal park, Capri dog house, Key Lento beach house, Port Gellhorn trailer, Richard Barebone lookout, Bobcat toilets). Only spots where area and spot both match are added; no tiers (GameWith gives none). Names use a place suffix.
+- https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+- https://gamewith.jp/gta6/588475
+- https://gta.wiki/w/Collectible_Card_Sets
+
+### col-429, col-430 (Right Wing: President Blunt billboard, The Educated Woman Stockyard)
+PowerPyx's Right Wing page (all 36, 29 Nov) and gta.wiki (Port Gellhorn billboard; Vice City rooftop reached by the alley ladder).
+- https://www.powerpyx.com/gta-6-right-wing-americas-hero-collectible-card-set-locations/
+- https://gta.wiki/w/Collectible_Card_Sets
+
+### col-431 to col-433 (Nine1Nine Aimie, Nine1Nine Jesenia (Permit Keys), Club de Futbol Anne Florence (Downtown))
+ActuGaming (French, own screenshots) and Push Square agree on the spots; tiers differ or are missing, so none given.
+- https://www.actugaming.net/cartes-danseuses-du-nine1nine-gta-6-833994/
+- https://www.pushsquare.com/guides/gta-6-nine1nine-dancers-card-locations
+- https://www.actugaming.net/emplacement-cartes-vice-city-club-de-futbol-gta-6-833940/
+- https://www.pushsquare.com/guides/gta-6-vice-city-club-de-futbol-card-locations
+
+### col-434 (Cocaine Flamingo: Cottonmouth Lake sandbar island)
+The Big Lead and Fextralife both place it on the big sandbar island south of Cottonmouth Lake (they differ on which side of the beach, so the note doesn't say).
+- https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/
+- https://gta6.wiki.fextralife.com/All_Cocaine_Flamingo_Locations
+
+### act-162 to act-200 except act-185 (gang operation areas; region and note updated, ids unchanged)
+theclick.gg (39 ops, 24 Nov) and respec.net (19 Nov) agree on the area of every operation; neither credits the other. act-185 (Weed Grow) already matched.
+- https://www.theclick.gg/gta-6-all-illegal-gang-operations-locations/
+- https://www.respec.net/guide/319-gta6-gang-operations-locations-list-robbery-opportunity-rewards
+
+### Notice
+Headline "24 more cards and every gang op mapped"; cards 263/480, flamingos 36/125, gang ops 39/39 with areas.
+
+### Not added this run
+- Flamingos: PowerPyx and ShowGamer still list only 8; GTABase map (114) is script-only; vicecitydb, gta6zoom and gta6bugs are aggregators. Push Square's 6 Port Gellhorn spots (empty pool on Ignatius Rd, flea-market drive-in, Tanglewood Ln trailer, bungalow north of Burnout Scooters, Orchard Ave last house, Avery Inn payphone) still single-source. Capri dock/sunken ship/Clovis Way, west-coast lagoon wreck, Key Lento inlet pickup: aggregators only.
+- Right Wing: PowerPyx lists all 36, but Push Square's page couldn't be read and gta.wiki gives no spot for most. "Right Wing (Red)": PowerPyx puts it at a Grassrivers Xero Gas, conflicting with our col-71 (Bayside). PowerPyx calls our "Burning Desire" cards "Flamer & Right Wing" – names not changed.
+- Ratface near misses: Diddler (Maroon) (Nehrling River vs Capri), Ratster (Maroon), iFred (Purple), Illuminaughty (Maroon), Swallow (Maroon) – no matching second source. Captain Kreuks (Blue) col-106 still disputed.
+- col-72 Femi-Nemesis vs Kadisha: not changed (GameWith couldn't be re-checked).
+- America's Next Top Hooker (9), Club de Futbol (9), Delights (Daisy, Lucky, Cyrus, Agent/Officer XXX): ActuGaming only or names disagree.
+- Patch 1.002.002 (23 Nov): fixes only, no new content.
