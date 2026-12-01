@@ -852,3 +852,19 @@ Headline "24 more cards and every gang op mapped"; cards 263/480, flamingos 36/1
 - col-72 Femi-Nemesis vs Kadisha: not changed (GameWith couldn't be re-checked).
 - America's Next Top Hooker (9), Club de Futbol (9), Delights (Daisy, Lucky, Cyrus, Agent/Officer XXX): ActuGaming only or names disagree.
 - Patch 1.002.002 (23 Nov): fixes only, no new content.
+
+## Run 1 Dec 2026
+
+### col-435 (Cocaine Flamingo: Belpoint north dock)
+PowerPyx (WIP 38/125, modified 30 Nov) lists a flamingo by the dock at the north end of Belpoint; GTADB (50 mapped, 22 Nov) has the same northern Belpoint dock spot. PowerPyx lists two entries with identical text there (#36/#37) – only one added. Note kept general (GTADB says under the dock, PowerPyx beside it).
+- https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+- https://gtadb.net/articles/gta-6-cocaine-flamingos-locations/
+
+### Notice
+Headline "New Cocaine Flamingo at Belpoint's north dock"; flamingos 37/125, cards 263/480.
+
+### Not added this run
+- Flamingos: PowerPyx jumped from 8 to 38 (30 Nov). Its new spots still single-source: Permit Keys beach-party shack (gta6zoom has it but credits PowerPyx/GTADB), Corsair Key south tip, SW Cottonmouth Lake by burned buildings, two north of Gullet Marsh, Grassrivers cave NW of Animal Crackers, five Watson Bay spots (Globe Oil pit, Pay'n'Spray deck, Jim's Mini Mart flags house, shabby house, white house deck), three Capri spots west of LTD Gas, Belpoint NW bay tipped boat (GTADB "inner-shore wreck" may be the same – unclear), Key Lento birdbath west of Nifty Threads, Abismo Key flamingo group (gta6zoom only, credits PowerPyx). Sortiraparis' Belpoint red pickup truck: single source. Fextralife, Push Square, games.gg and The Big Lead flamingo pages couldn't be read this run.
+- Cards: PowerPyx now lists all 36 Jack of Hearts and all 24 Manatees/Narcos. Not yet on any second source: JoH Jemila (Red) Rockridge Lisette's roof, Vanessa (Bronze) N Leonard outhouse, Malena (Purple) Buckskin radio tower, Malena (Pink) Dawson Dam fire tower, Pricilla Pace (Bronze) Dawson Dam porch; Manatees Jacob Schneeman Rockridge garage roof, John Morgan (Pink) Casanova garage, George Macklerath (Bronze) Corsair Key, Maleek Rivers (Silver) Ambrosia radio tower. Checked gta.wiki, Bloxodes, ActuGaming (JoH 18/36, Manatees 8/24 on 30 Nov), Push Square Manatees (1/24), GTA Xtreme, KeenGamer. Push Square JoH page couldn't be read.
+- col-72 Kadisha (Pink): PowerPyx now says a Salton house under the freeway; ActuGaming and Bloxodes still give the VCIA trailer (our note). Not changed.
+- No new GTA 6 patch with content found.
