@@ -873,3 +873,32 @@ Headline "New Cocaine Flamingo at Belpoint's north dock"; flamingos 37/125, card
 Operation names, gangs and areas come from the tracker data (act-162 to act-200, sources above). Mechanics stated in the guide, each confirmed on both pages below: operations only appear on the map once you've visited the location; an operation counts as done only after all key valuables are taken (safe cash plus collectibles such as unique weapon variants and luxury watches); narcotics can be sold to a fence; cleared operations respawn after a while; all 39 are needed for 100%, the Ultimate Edition bonus operation is not; Pest Control = rob one operation from each gang. Both pages list "Other Criminals" as a ninth group but neither says outright that it counts for Pest Control, so the guide only advises robbing one of theirs to be safe. KeenGamer-only details (safe codes, $100k narcotics target, best fence) left out.
 - https://www.keengamer.com/articles/guides/how-to-rob-illegal-operations-in-gta-6-all-9-gangs-and-the-pest-control-trophy/
 - https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/
+
+## Run 2 Dec 2026
+
+### col-436 (Cocaine Flamingo: Permit Keys beach party)
+PowerPyx (full 125-entry list, rewritten 1 Dec) puts one in front of a shack at the Beach Party Site WAiNK spot on Permit Keys; GTADB (50 mapped, 22 Nov, credits no one) has one at the beach-party camp on the narrow island east of Goose Key.
+- https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+- https://gtadb.net/articles/gta-6-cocaine-flamingos-locations/
+
+### col-437 to col-440 (Port Gellhorn: Avery Inn payphone, Orchard Ave by Dirt Merchants, empty pool, drive-in flea market)
+Push Square (14 listed, 28 Nov) and PowerPyx agree: Avery Inn office (Push Square adds the payphone); house just west / north-west of Dirt Merchants (Push Square: Orchard Ave); a swimming pool in the western houses (Push Square: empty pool on Ignatius Rd; street not in the note); flea market / drive-in lot (Push Square: behind a blue tarp; PowerPyx: middle long building on the east edge of the lot – note kept general).
+- https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations
+- https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+
+### col-441 (Cocaine Flamingo: Rockridge pawn shop)
+PowerPyx: inside Dorado Pawn Shop, back hallway; GTADB: stockroom of a shop block in Rockridge.
+- https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+- https://gtadb.net/articles/gta-6-cocaine-flamingos-locations/
+
+### col-442 (Cocaine Flamingo: Waning Sands pink house garage)
+PowerPyx: pink house at the south-east tip of Waning Sands, garage side door, on the back wall (with a collectible card – matches our col-173). GTADB: inside a garage behind a parked car on a coastal property south of Waning Sands.
+- https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+- https://gtadb.net/articles/gta-6-cocaine-flamingos-locations/
+
+### Notice
+Headline "7 more Cocaine Flamingos located"; flamingos 44/125, cards 263/480.
+
+### Not added this run
+- Flamingos: PowerPyx now lists all 125 by county (Mariana 37, Vice-Dale 39, Kelly 19, Leonard 13, Lummox 17), but most still have no second source. GTADB/duuro/gta6.tours/Sortiraparis add nothing new beyond our list. Near misses: Push Square's Tanglewood Ln plant-covered trailer vs PowerPyx's purple trailer west of Dunk's Trailer; Push Square's green bungalow north of Burnout Scooters vs PowerPyx's green house north of Moses' shop; GTADB's Belpoint inner-shore wreck vs PowerPyx's tipped boat in the NW bay; GTADB Hamlet courtyard/rubbish shack, Buckskin Swamp floating ornament, Watson Bay roadside cave, Southside heart house – no clear PowerPyx match. Sortiraparis' Belpoint red pickup still single-source. Fextralife and bo3.gg couldn't be read.
+- Cards: Push Square Manatees has "Georgie Macklerath" in a sunflower-decorated yellow house on Surfside Dr, Key Lento (fridge); PowerPyx had George Macklerath (Bronze) at Corsair Key – conflict, not added. Push Square JoH page couldn't be read.
