@@ -286,6 +286,12 @@ const SHARE_JS = `document.querySelectorAll(".share-guide").forEach(b => b.addEv
 // Guides shown in "Popular guides" on the homepage, in this order (missing slugs are skipped).
 const POPULAR = ["gta-6-cocaine-flamingo-locations", "gta-6-collectible-cards", "gta-6-bank-robbery-locations", "gta-6-stunt-jumps", "gta-6-garages-prices", "what-to-do-before-finishing-chapter-1-gta-6", "gta-6-beginner-tips", "gta-6-100-percent-completion-checklist"];
 
+// Anonymous visit counter (same snippet as index.html); not added to private/noindex pages
+const HIT_SNIPPET = `<script>
+/* Anonymous visit counter – no cookies, nothing personal (see netlify/functions/hits.mjs) */
+(function(){try{if(navigator.doNotTrack==="1"||(/^(localhost|127\\.)/.test(location.hostname)&&!/[?&]hit=1/.test(location.search)))return;var d=JSON.stringify({p:location.pathname,r:document.referrer});if(navigator.sendBeacon)navigator.sendBeacon("/api/hit",d);else fetch("/api/hit",{method:"POST",body:d,keepalive:true});}catch(e){}})();
+</script>`;
+
 /* ---------- 6. Shared page shell ---------- */
 const STYLE = `
   :root{--pool:#bfe8de;--tile:rgba(18,60,71,.03);--ink:#123c47;--ink-soft:#1f434b;--flamingo:#ff4f87;--sun:#ffcf3d;--sea:#1f8f8a;--shell:#fffbf2;--done:#fff0b3}
@@ -415,8 +421,9 @@ ${content}
 <footer><div class="wrap">
   <p><b>Leonida Tracker is an unofficial fan site.</b> It isn't affiliated with, endorsed by or connected to Rockstar Games or Take-Two Interactive. Game titles and trademarks belong to their owners.</p>
   <p>Lists are compiled from multiple sources and checked before being added. Last updated ${esc(prettyDate)}.</p>
-  <p>As an Amazon Associate I earn from qualifying purchases.</p>
+  <p>As an Amazon Associate I earn from qualifying purchases. Visits are counted anonymously – no cookies, nothing personal.</p>
 </div></footer>
+${noindex ? "" : HIT_SNIPPET}
 </body>
 </html>
 `;

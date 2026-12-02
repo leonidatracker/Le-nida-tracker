@@ -377,5 +377,70 @@ module.exports = function extras(h) {
   </script>`
   }) });
 
+  /* ---------------- Private stats page (needs the stats key; not linked, not indexed) ---------------- */
+  pages.push({ slug: "stats", sitemap: false, html: shell({
+    slug: "stats", title: "Visitor stats", noindex: true, description: "Private visitor stats.",
+    head: `<style>
+  .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:14px 0}
+  .tile{background:var(--shell);border:2px solid var(--ink);border-radius:12px;padding:12px;box-shadow:3px 3px 0 var(--ink)}
+  .tile b{display:block;font-family:Bungee,sans-serif;font-weight:400;font-size:28px}
+  .tile span{font-weight:700;font-size:14px}
+  .chart{background:var(--shell);border:2px solid var(--ink);border-radius:14px;padding:12px;margin:10px 0}
+  .chart svg{display:block;width:100%;height:auto}
+  .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+  .top{background:var(--shell);border:2px solid var(--ink);border-radius:14px;padding:12px}
+  .top h2{font-size:17px;margin:0 0 6px}
+  .top table{border-spacing:0}
+  .top td{border:0;border-bottom:1px solid rgba(18,60,71,.15);border-radius:0!important;padding:6px 4px;background:none;font-size:14px}
+  .top td:last-child{text-align:right;font-weight:800}
+  .keyrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  .keyrow input,.keyrow select{padding:10px;border:2px solid var(--ink);border-radius:10px;font:16px Figtree,sans-serif;background:var(--shell)}
+</style>`,
+    content: `
+  <h1>Visitor stats</h1>
+  <p class="lead">Page views counted anonymously across leonida-tracker.com – no cookies and nothing personal. Bots are skipped.</p>
+  <div class="keyrow" style="margin-top:14px">
+    <input id="sk" type="password" placeholder="Stats key" aria-label="Stats key" autocomplete="off">
+    <select id="sd" aria-label="Period"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option></select>
+    <button class="cta" id="sgo" type="button" style="border-color:var(--ink);cursor:pointer;font-family:inherit">Show stats</button>
+  </div>
+  <p id="smsg" class="note" style="margin-top:8px"></p>
+  <div id="sout"></div>
+  <script>
+  (function(){
+    var \$ = function(id){ return document.getElementById(id); };
+    var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); };
+    var saved = ""; try { saved = (location.hash.match(/key=([^&]+)/) || [])[1] || localStorage.getItem("leonida-stats-key") || ""; } catch(e){}
+    if (saved) { \$("sk").value = decodeURIComponent(saved); history.replaceState(null, "", location.pathname); }
+    function merge(days, field){ var m = {}; days.forEach(function(d){ var o = d[field] || {}; for (var k in o) m[k] = (m[k] || 0) + o[k]; }); return Object.keys(m).map(function(k){ return [k, m[k]]; }).sort(function(a, b){ return b[1] - a[1]; }); }
+    function table(title, rows){ return '<div class="top"><h2>' + title + '</h2><table>' + (rows.length ? rows.slice(0, 15).map(function(r){ return '<tr><td>' + esc(r[0]) + '</td><td>' + r[1] + '</td></tr>'; }).join("") : '<tr><td>Nothing yet</td><td></td></tr>') + '</table></div>'; }
+    function render(days){
+      var tot = days.reduce(function(s, d){ return s + d.views; }, 0), today = days[days.length - 1].views;
+      var last7 = days.slice(-7).reduce(function(s, d){ return s + d.views; }, 0);
+      var best = days.reduce(function(b, d){ return d.views > b.views ? d : b; }, days[0]);
+      var max = Math.max(1, best.views), W = 720, H = 220, bw = W / days.length;
+      var bars = days.map(function(d, i){ var h = Math.round((H - 40) * d.views / max); return '<rect x="' + (i * bw + 2).toFixed(1) + '" y="' + (H - 24 - h) + '" width="' + Math.max(2, bw - 4).toFixed(1) + '" height="' + h + '" rx="3" fill="' + (i === days.length - 1 ? "#ff4f87" : "#1f8f8a") + '"><title>' + d.day + ': ' + d.views + ' views</title></rect>'; }).join("");
+      var labels = [0, Math.floor(days.length / 2), days.length - 1].map(function(i){ return '<text x="' + (i * bw + bw / 2).toFixed(1) + '" y="' + (H - 6) + '" text-anchor="middle" font-size="13" font-weight="700" fill="#123c47">' + days[i].day.slice(5) + '</text>'; }).join("");
+      \$("sout").innerHTML =
+        '<div class="tiles"><div class="tile"><b>' + today + '</b><span>views today</span></div><div class="tile"><b>' + last7 + '</b><span>last 7 days</span></div><div class="tile"><b>' + tot + '</b><span>this period</span></div><div class="tile"><b>' + best.views + '</b><span>busiest day (' + best.day.slice(5) + ')</span></div></div>' +
+        '<div class="chart"><svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Views per day">' + bars + labels + '</svg></div>' +
+        '<div class="cols">' + table("Top pages", merge(days, "pages")) + table("Where visitors came from", merge(days, "refs")) + table("Devices", merge(days, "devices")) + table("Countries", merge(days, "countries")) + '</div>';
+    }
+    function go(){
+      var k = \$("sk").value.trim(); if (!k) { \$("smsg").textContent = "Enter your stats key."; return; }
+      \$("smsg").textContent = "Loading…";
+      fetch("/api/hits?days=" + \$("sd").value, { headers: { "x-stats-key": k } }).then(function(r){
+        if (r.status === 401) throw new Error("That key isn't right.");
+        if (!r.ok) throw new Error("Stats aren't available right now.");
+        return r.json();
+      }).then(function(j){ try { localStorage.setItem("leonida-stats-key", k); } catch(e){} \$("smsg").textContent = "Updated " + new Date().toLocaleTimeString(); render(j.days); })
+        .catch(function(e){ \$("smsg").textContent = e.message; });
+    }
+    \$("sgo").addEventListener("click", go); \$("sd").addEventListener("change", go);
+    if (\$("sk").value) go();
+  })();
+  </script>`
+  }) });
+
   return { pages, files };
 };

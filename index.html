@@ -331,7 +331,7 @@
   <div class="wrap">
     <p><b>Leonida Tracker is an unofficial fan site.</b> It isn't affiliated with, endorsed by or connected to Rockstar Games or Take-Two Interactive. Game titles and trademarks belong to their owners.</p>
     <p>As an Amazon Associate I earn from qualifying purchases.</p>
-    <p>Your progress is stored only in your browser.</p>
+    <p>Your progress is stored only in your browser. Visits are counted anonymously – no cookies, nothing personal.</p>
   </div>
 </footer>
 
@@ -1849,6 +1849,10 @@ $("notice").title = "Tap to read the full update";
 $("notice").addEventListener("click", () => $("notice").classList.toggle("open"));
 renderAll();
 { const h = location.hash.slice(1); if (h && !CATEGORIES.some(c => c.key === h)) goToItem(h); }
+</script>
+<script>
+/* Anonymous visit counter – no cookies, nothing personal (see netlify/functions/hits.mjs) */
+(function(){try{if(navigator.doNotTrack==="1"||(/^(localhost|127\.)/.test(location.hostname)&&!/[?&]hit=1/.test(location.search)))return;var d=JSON.stringify({p:location.pathname,r:document.referrer});if(navigator.sendBeacon)navigator.sendBeacon("/api/hit",d);else fetch("/api/hit",{method:"POST",body:d,keepalive:true});}catch(e){}})();
 </script>
 </body>
 </html>

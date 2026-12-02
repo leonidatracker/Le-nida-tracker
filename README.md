@@ -29,3 +29,8 @@ Unofficial GTA 6 completion tracker – https://leonida-tracker.com
 - Story missions are grouped under chapter headings; notes never show "map region to be confirmed" (stripped at render/build), so the region only appears once one is confirmed in the data.
 - Guide graphics are all inline SVG built by `build.js`: thumbnails (meta `icon`), stat cards (meta `stats`), route diagrams (`{{route:CAT:TITLE::PATTERN}}`). Product pictures are our own illustrations in `art/products.json`.
 - Map pins: pink = to do, teal = done, yellow = missable.
+
+## Visit counter (added 2 Dec 2026)
+- `netlify/functions/hits.mjs` counts page views per day (pages, referring sites, device type, country) in Netlify Blobs. No cookies, no IP addresses, nothing personal; bots and Do-Not-Track browsers are skipped.
+- Every public page sends one small beacon to `/api/hit` (snippet at the end of index.html and `HIT_SNIPPET` in build.js). Noindex pages (stats, progress, tell-us, banner) don't count.
+- Private dashboard: `/stats/` – needs the stats key Simon was given (only its SHA-256 hash is in the code). Each page view is one function call; Netlify's free plan includes a monthly allowance.
