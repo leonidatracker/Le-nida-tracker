@@ -902,3 +902,40 @@ Headline "7 more Cocaine Flamingos located"; flamingos 44/125, cards 263/480.
 ### Not added this run
 - Flamingos: PowerPyx now lists all 125 by county (Mariana 37, Vice-Dale 39, Kelly 19, Leonard 13, Lummox 17), but most still have no second source. GTADB/duuro/gta6.tours/Sortiraparis add nothing new beyond our list. Near misses: Push Square's Tanglewood Ln plant-covered trailer vs PowerPyx's purple trailer west of Dunk's Trailer; Push Square's green bungalow north of Burnout Scooters vs PowerPyx's green house north of Moses' shop; GTADB's Belpoint inner-shore wreck vs PowerPyx's tipped boat in the NW bay; GTADB Hamlet courtyard/rubbish shack, Buckskin Swamp floating ornament, Watson Bay roadside cave, Southside heart house – no clear PowerPyx match. Sortiraparis' Belpoint red pickup still single-source. Fextralife and bo3.gg couldn't be read.
 - Cards: Push Square Manatees has "Georgie Macklerath" in a sunflower-decorated yellow house on Surfside Dr, Key Lento (fridge); PowerPyx had George Macklerath (Bronze) at Corsair Key – conflict, not added. Push Square JoH page couldn't be read.
+
+## Run 3 Dec 2026
+
+### col-443 to col-451 (9 Cocaine Flamingos)
+Each spot is on PowerPyx (full 125 list, modified 1 Dec), GTADB (now 125: 50 mapped + 75 added, wording/order closely follows PowerPyx so not counted as independent on its own) and Game-Checklists (updated 1 Dec; distance-from-landmark entries in its own wording). PowerPyx + Game-Checklists agree on each one; GTADB matches too.
+- col-443 Bayside Sumerian Hotel 5th-floor chess terrace (PowerPyx #64, GC #51 "by the outdoor chess game south of Alderney Joe's", GTADB #83)
+- col-444 Salton yellow house west of Marbles (PowerPyx #52, GC #61 ~65 m west of Marbles, GTADB #71)
+- col-445 Ocean Beach apartment corner east of LTD (PowerPyx #72, GC #63 within ~60 m of LTD, GTADB #89)
+- col-446 Ocean Beach house south of WHS (PowerPyx #74, GC #65 ~100 m south of WHS, GTADB #91)
+- col-447 Balsero outside/south of Zotico's (PowerPyx #61, GC #47, GTADB #80)
+- col-448 Capri closed shops west of LTD (PowerPyx #25, GC #25 roadside shop ~150 m from LTD, GTADB #57)
+- col-449 Capri bridge NE corner west of LTD (PowerPyx #26, GC #34, GTADB #58)
+- col-450 Ambrosia south end slab under railway bridge (PowerPyx #90, GC #91 near the Belville Canal railroad bridge south of Ambrosia Station, GTADB #97)
+- col-451 Buckskin Swamp wrecked campsite NE of Kowaachobee (PowerPyx #77, GC #90 swamp camp, GTADB #94)
+- https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+- https://game-checklists.com/gta6/cocaine-flamingos-checklist/
+- https://gtadb.net/articles/gta-6-cocaine-flamingos-locations/
+
+### col-452 (Liberty City Wrath card: Armando Ibarra Jr.)
+Push Square (#4, southern Gloriana Key lifeguard station, desk by laptop) and ActuGaming (#4, southernmost lifeguard tower, next to a laptop).
+- https://www.pushsquare.com/guides/gta-6-liberty-city-wrath-card-locations
+- https://www.actugaming.net/?p=833986
+
+### col-453 to col-466 (14 Los Santos Pounders cards)
+PowerPyx (all 24, modified 1 Dec) and ActuGaming (19 spots, updated 2 Dec) agree on area and spot for each; names use the in-game card number (#N) both pages give, since PowerPyx gives no colour tiers.
+#2 Zander Paton (Waning Sands beach pavilion/tables), #5 Benjamin Quintana (Ambrosia windowsill / north lot with tables), #7 Sione Apa (Rockridge apt 23), #9 Sione Apa (Grayson porch), #10 Dravy Mease (Washington Beach poolside hallway), #11 Dravy Mease (Hamlet, Skeeter's railing), #12 Dravy Mease (Muscle Sands container), #13 Maximus Goldbart (Southwind, TV unit under house), #14 Maximus Goldbart (Salton roadside table), #16 Rider Butler (Balsero trailer), #17 Rider Butler (Millport station bench; county from PowerPyx's Lummox heading), #18 Rider Butler (Ocean Beach pool bench), #20 Laki Maivia (Ocean Beach rooftop), #22 Randolph Topolski (Hamlet shack).
+- https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+- https://www.actugaming.net/?p=833989
+
+### Notice
+Headline "9 more flamingos and 15 new cards"; flamingos 53/125, cards 278/480 (Pounders 21/24).
+
+### Not added this run
+- Flamingos: Balsero west of Crown Jewels (PowerPyx/GTADB have two there, GC one – unclear which); Capri painted house and Belpoint tipped boat (GC wording mirrors PowerPyx); Crosstown Jack of Hearts lots, Southside, Hamlet, Watson Bay (PowerPyx #16–20), Port Gellhorn green house/purple trailer, Bonanza, Moreau, Mount Kalaga cave, Featherstone extras – only PowerPyx + GTADB (GTADB's added 75 follow PowerPyx's order) or descriptions don't clearly match. Dexerto, Bloxodes, gta6.tours still 8; games.gg and metaforge couldn't be read.
+- Pounders: #4 Tyson Brooks (PowerPyx only), #23 Manifest Canyon barn and #24 Tequesta roof (ActuGaming part unreadable).
+- Liberty City Wrath: ActuGaming has 19 spots, PowerPyx only 3, Push Square 2 – the other ActuGaming spots are single-source. col-190 Dartanyon Pearson: Push Square and ActuGaming say the living-room TV unit of a Sunset Dr house south of the Christmas House; our note (Game-Checklists/Tech4Gamers) says by the fireplace in a north-centre house – conflicting, not changed.
+- No new patch content checked beyond the above.
