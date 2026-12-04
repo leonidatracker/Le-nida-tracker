@@ -939,3 +939,31 @@ Headline "9 more flamingos and 15 new cards"; flamingos 53/125, cards 278/480 (P
 - Pounders: #4 Tyson Brooks (PowerPyx only), #23 Manifest Canyon barn and #24 Tequesta roof (ActuGaming part unreadable).
 - Liberty City Wrath: ActuGaming has 19 spots, PowerPyx only 3, Push Square 2 – the other ActuGaming spots are single-source. col-190 Dartanyon Pearson: Push Square and ActuGaming say the living-room TV unit of a Sunset Dr house south of the Christmas House; our note (Game-Checklists/Tech4Gamers) says by the fireplace in a north-centre house – conflicting, not changed.
 - No new patch content checked beyond the above.
+
+## Run 4 Dec 2026
+
+### col-467 to col-475 (9 Cocaine Flamingos)
+PowerPyx (125 list, modified 1 Dec) plus GTABase's community flamingo map (114 spots, its own short member descriptions) agree on each. Paradrew (118, updated 2 Dec) also lists them but follows PowerPyx's wording/order, so not counted as independent.
+- col-467 Decor District grassy rooftop SW of Nola, via escalator/stairs to the east (PowerPyx #71; GTABase #68 "Art District rooftop, Nola shop, ramp to east")
+- col-468 Washington Island, behind a bush at the long building SE of Pay 'n' Spray (PowerPyx #76; GTABase #72 "Bonita Court, behind bush")
+- col-469 Crosstown empty corner lot SE of Jack of Hearts by For Sale sign (PowerPyx #66; GTABase #69 "below For Sale / For Lease sign")
+- col-470 Belpoint bay NW of the houses, beside tipped-over boat (PowerPyx #32; GTABase #62 "next to sunken ship", in its Belpoint cluster)
+- col-471 Lake Leonida small round island, overturned boat (PowerPyx #104; GTABase #100 "Lake Leonida, next to old boat")
+- col-472 / col-473 Richard Barebone State Park flamingo shipwreck – on a rock just north, and inside on the ground (PowerPyx #105/#106; GTABase #101 "one outside ship ruins, one inside")
+- col-474 / col-475 Moreau riverside junk area – on a rock, and by the fire pit past the train cars (PowerPyx #111/#112; GTABase #114 "flat on rock next to river", #113 "by the fire pit, next to white wooden lounge chair")
+- https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+- https://www.gtabase.com/pt/gta-6/mapa/?feature=cocaine-flamingos
+- (also matches) https://paradrew.com/en/gta-6/collectibles/cocaine-flamingos/
+
+### col-476 to col-493 (18 Ed Comics Universe cards)
+PowerPyx (all 36, modified 1 Dec) and ActuGaming (updated 4 Dec; French names such as "Chief Surgeon", "Diagnostic", "Unwanted Effect", "Resonance" are translations of General Surgeon, Diagnosis, Side Effect, Mr. I) agree on colour and spot for each. Femi-Nemesis Bronze/Silver, Ratface Gold, Right Wing Bronze/Silver/Gold came from the second half of the ActuGaming page, matching PowerPyx's specific details (washing machine across from Dave's Pit Stop, Parking 4 lift, jump from Marbles roof, crate in dead-end alley, Park Apartments table).
+- col-476 Capsule Blue (PP #12, AG #1); col-477 Capsule Orange (PP #27, AG #3); col-478 General Surgeon Orange (PP #6, AG #6); col-479 Diagnosis Blue (PP #23, AG #7); col-480 Diagnosis Pink (PP #10, AG #8); col-481 Diagnosis Orange (PP #3, AG #9 – they differ on how to get up, so the note leaves that out); col-482 Side Effect Orange (PP #19, AG #12); col-483 Vaccerine Blue (PP #9, AG #13); col-484 Vaccerine Pink (PP #4, AG #14); col-485 Dr. Placebo Pink (PP #25, AG #17); col-486 Mr. I Pink (PP #24, AG #20); col-487 Funny Bones Blue (PP #17, AG #25); col-488 Femi-Nemesis Bronze (PP #1, AG #28); col-489 Femi-Nemesis Silver (PP #13, AG #29); col-490 Ratface Gold (PP #26, AG #33); col-491 Right Wing Bronze (PP #2, AG #34); col-492 Right Wing Silver (PP #11, AG #35); col-493 Right Wing Gold (PP #14, AG #36)
+- https://powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations
+- https://www.actugaming.net/?p=833997
+
+### Notice
+Headline "18 Ed Comics cards and 9 flamingos"; flamingos 62/125, cards 296/480 (Ed Comics 27/36).
+
+### Not added this run
+- Ed Comics: Mr. I Orange (PowerPyx: Snakepit rooftop; ActuGaming: rooftop east of Nine1nine – not clearly the same); Fornicator x3, Mr. I Blue, Side Effect Pink, General Surgeon Blue, Dr. Placebo Orange, Femi-Nemesis Gold – ActuGaming still "being added".
+- Flamingos: GTABase descriptions too vague to pair with PowerPyx for Little Hardin Island holes (two candidates), Little Cuba, Ambrosia vendor/porch, Rockridge river edge, Balsero nursery, La Perle fence group, bathroom spots (West Vice-Dale vs Capri), Meerwunder wreck extras (overlap with our generic col-145–147), Port Gellhorn trailers. Push Square flamingo page still lists only 5 (Key Lento).
