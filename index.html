@@ -231,8 +231,8 @@
     <div class="upd" id="updBanner">
       <svg viewBox="0 0 54 34" aria-hidden="true"><rect width="54" height="34" rx="6" fill="#123c47"/><path d="M11 28a16 16 0 0 1 32 0z" fill="#ff4f87"/><rect x="9" y="20" width="36" height="2" fill="#123c47"/><rect x="9" y="24" width="36" height="2.5" fill="#123c47"/><rect x="4" y="28" width="46" height="3" rx="1.5" fill="#1f8f8a"/></svg>
       <div>
-        <b id="updateHeadline">18 Ed Comics cards and 9 flamingos</b>
-        <div class="notice" id="notice">Updated 4 December 2026: 18 more Ed Comics Universe cards located across Vice City, the Keys, Hamlet and Belville, taking trading cards to 296 of 480. We also found nine more Cocaine Flamingos – in Decor District, Washington Island, Crosstown, Belpoint, Lake Leonida, Richard Barebone State Park and Moreau – bringing the total to 62 of 125.</div>
+        <b id="updateHeadline">37 new Nine1Nine and Club de Futbol cards</b>
+        <div class="notice" id="notice">Updated 5 December 2026: 18 more Nine1Nine Dancers cards and 19 more Vice City Club de Futbol cards located, from Millport and Manifest Canyon to Tequesta, Little Cuba and Belville – that takes trading cards to 333 of 480 (Club de Futbol now 29 of 30). We also corrected the Ayokunumi Kasimu card to its spot at the Port Gellhorn football pitch.</div>
       </div>
     </div>
   </div>
@@ -656,7 +656,7 @@ const CATEGORIES = [
     { id:"col-95", name:"Los Santos Panic card: Terrance Ericks (Silver)", region:"Vice City", note:"Decor District, Vice City \u2013 office in the south-east corner of the empty building just west of Roval Jewelry" },
     { id:"col-96", name:"America's Next Top Hooker card: Chastity", region:"Vice City", note:"Decor District, Vice City \u2013 table at the back of the neon-lit garage full of robots, north-east of Stockyard Speedshop" },
     { id:"col-97", name:"America's Next Top Hooker card: Kalisha (Silver)", region:"Leonida", note:"Bonanza, Lummox County \u2013 end of the dock south-west of town" },
-    { id:"col-98", name:"Vice City Club de Futbol card: Ayokunumi Kasimu", region:"Vice City", note:"Decor District, Vice City \u2013 inside a yellow SCOOP container by the building just west of Roval Jewelry; needs the Cut-off Tool" },
+    { id:"col-98", name:"Vice City Club de Futbol card: Ayokunumi Kasimu", region:"Port Gellhorn", note:"Western Port Gellhorn, Kelly County \u2013 top row of the eastern bleachers at the scruffy football pitch off Gellhorn Ave, beside a backpack (another copy is in a yellow SCOOP container west of Roval Jewelry, Decor District)" },
     { id:"col-99", name:"Vice City Club de Futbol card: Ian Harris (Silver)", region:"Leonida", note:"Ocean Beach, Vice Beach \u2013 in the orange lifeguard tower east along the sand from Ocean View Rooftop Bar" },
     { id:"col-100", name:"Vice City Club de Futbol card: Ian Harris (Pink)", region:"Leonida", note:"Ocean Beach, Vice Beach \u2013 south-east corner flat on the top floor of the square apartment block south-west of the WHS shoe shop" },
     { id:"col-101", name:"Delights Dancers card: Vicki", region:"Port Gellhorn", note:"Gellhorn, Kelly County \u2013 floor by the toilet in the Starlet Motel office bathroom; missable, can't be reached after Chapter 2" },
@@ -976,6 +976,43 @@ const CATEGORIES = [
     { id:"col-491", name:"Ed Comics Universe card: Right Wing (Bronze)", region:"Leonida", note:"Key Lento, Mariana County \u2013 on the 247 Gas canopy roof; climb up behind Marbles and jump across" },
     { id:"col-492", name:"Ed Comics Universe card: Right Wing (Silver)", region:"Vice City", note:"Peacock Bay, Vice-Dale County \u2013 inside a crate in the dead-end alley behind the Wells Rosa shop" },
     { id:"col-493", name:"Ed Comics Universe card: Right Wing (Gold)", region:"Vice City", note:"East of Vice City International Airport, Vice-Dale County \u2013 on the table by the TV in a Park Apartments unit (western block)" },
+    { id:"col-494", name:"Nine1Nine Dancers card: Aimie (Purple)", region:"Leonida", note:"North-west Capri, Mariana County \u2013 on the upstairs balcony at the back of the house covered in painted murals; climb up from the low wall" },
+    { id:"col-495", name:"Nine1Nine Dancers card: Aimie (Red)", region:"Leonida", note:"Buckskin Swamp, Kelly County \u2013 on the little dock with two tents in the middle of the swamp; reach it by airboat" },
+    { id:"col-496", name:"Nine1Nine Dancers card: Braelynn (Pink)", region:"Leonida", note:"Gellhorn Raceway, Kelly County \u2013 on the walkway behind the big Xero Gas billboard beside the track; climb the slope behind it or land a helicopter" },
+    { id:"col-497", name:"Nine1Nine Dancers card: Braelynn (Purple)", region:"Leonida", note:"Millport, Lummox County \u2013 upper floor of the derelict steepled building west of Pay 'n' Spray, beside a mattress" },
+    { id:"col-498", name:"Nine1Nine Dancers card: Chrissie (Purple)", region:"Leonida", note:"Manifest Canyon, Kelly County \u2013 in a hidden cave reached through a gap high in the cliff, a short way north of a railway tunnel" },
+    { id:"col-499", name:"Nine1Nine Dancers card: Lavinia (Pink)", region:"Leonida", note:"Millport, Lummox County \u2013 secret moonshine still in the building next to the abandoned grocery store; climb the ladder at the back and drop in through the roof" },
+    { id:"col-500", name:"Nine1Nine Dancers card: Lenora (Pink)", region:"Vice City", note:"Rockridge, Vice-Dale County \u2013 on the table in a top-floor flat of the pink three-storey block just north of the hospital" },
+    { id:"col-501", name:"Nine1Nine Dancers card: Lenora (Purple)", region:"Vice City", note:"Tequesta, Vice-Dale County \u2013 top of the small staircase beside the car-park entrance under the Food & Pharmacy sign" },
+    { id:"col-502", name:"Nine1Nine Dancers card: Lenora (Red)", region:"Vice City", note:"Tequesta Retreat, Vice-Dale County \u2013 on a yellow armchair outside the Saint Malo I Condominiums" },
+    { id:"col-503", name:"Nine1Nine Dancers card: Georgia (Pink)", region:"Vice City", note:"La Perle, Vice-Dale County \u2013 on a mattress inside the run-down house across the street from Zenon's Pawn Shop" },
+    { id:"col-504", name:"Nine1Nine Dancers card: Georgia (Red)", region:"Leonida", note:"Millport, Lummox County \u2013 by the front door of the roadside trailer home south-east of Pay 'n' Spray; go up the side steps" },
+    { id:"col-505", name:"Nine1Nine Dancers card: Jesenia (Bronze)", region:"Vice City", note:"North-east Balsero, Vice-Dale County \u2013 on top of the big white-and-blue water tank; climb its ladder" },
+    { id:"col-506", name:"Nine1Nine Dancers card: Clarissa (Bronze)", region:"Vice City", note:"South Little Cuba, Vice-Dale County \u2013 among the loungers on the roof of the oddly shaped apartment block south of Euroform Automotive; take the lift up" },
+    { id:"col-507", name:"Nine1Nine Dancers card: Clarissa (Gold)", region:"Leonida", note:"Big Pine, Mariana County \u2013 at the top of the tall Leonida Industrial Services building by the railway; long ladder at the back" },
+    { id:"col-508", name:"Nine1Nine Dancers card: Meghan (Bronze)", region:"Vice City", note:"Crosstown, Vice-Dale County \u2013 shelf in the alarmed storeroom upstairs at Vice City Pawn" },
+    { id:"col-509", name:"Nine1Nine Dancers card: Louise (Silver)", region:"Leonida", note:"Lake Leonida, Leonard County \u2013 men's toilets in the public restroom block on the shore north of Belville" },
+    { id:"col-510", name:"Nine1Nine Dancers card: Julia (Silver)", region:"Vice City", note:"Peacock Bay, Vice-Dale County \u2013 Bounty Plaza Mall: take the Employees Only spiral stairs up to the high balcony" },
+    { id:"col-511", name:"Nine1Nine Dancers card: Julia (Gold)", region:"Vice City", note:"Ocean Beach, Vice-Dale County \u2013 climb the ladder in the alley behind Aural Expert, cross the roofs and drop onto the Ocean Beach Apartments patio" },
+    { id:"col-512", name:"Vice City Club de Futbol card: Gerry Northgate", region:"Vice City", note:"Ocean Beach, Vice-Dale County \u2013 on the desk in the southernmost lifeguard station on the beach" },
+    { id:"col-513", name:"Vice City Club de Futbol card: Oskar Wolff (Silver)", region:"Vice City", note:"Oldby Island, Vice-Dale County \u2013 on the steps up to the small barbecue patio of a ground-floor flat in the apartment block" },
+    { id:"col-514", name:"Vice City Club de Futbol card: Oskar Wolff (Belville)", region:"Leonida", note:"Eastern Belville, Leonard County \u2013 on the front lawn of a house, beside a small football goal" },
+    { id:"col-515", name:"Vice City Club de Futbol card: Oskar Wolff (Pink)", region:"Leonida", note:"Northern Capri, Mariana County \u2013 pinned to the noticeboard in the upstairs office of the waterside warehouse; staff may call the police" },
+    { id:"col-516", name:"Vice City Club de Futbol card: Anne Florence (Silver)", region:"Vice City", note:"East beach of Gloriana Key, Vice-Dale County \u2013 shelf in the lifeguard hut at the end of the road" },
+    { id:"col-517", name:"Vice City Club de Futbol card: Anne Florence (Pink)", region:"Vice City", note:"Quayside east of Downtown Vice City, Vice-Dale County \u2013 at the blue water-rental kiosk" },
+    { id:"col-518", name:"Vice City Club de Futbol card: Ellie Burke (Silver)", region:"Ambrosia", note:"Western Ambrosia, Kelly County \u2013 bookcase in the bedroom of the red house covered in political campaign signs" },
+    { id:"col-519", name:"Vice City Club de Futbol card: Ellie Burke (Teal)", region:"Vice City", note:"South Little Cuba, Vice-Dale County \u2013 on the fridge in the one second-floor flat you can enter in the apartment block south of Euroform Automotive" },
+    { id:"col-520", name:"Vice City Club de Futbol card: Ellie Burke (Pink)", region:"Leonida", note:"Western Belville, Leonard County \u2013 on the steps of the small back patio of a house near the gun shop" },
+    { id:"col-521", name:"Vice City Club de Futbol card: Renata Vasquez (Teal)", region:"Leonida", note:"Western North Mariana County, by the Grassrivers border \u2013 corner of a small farm shed, beside a folding chair" },
+    { id:"col-522", name:"Vice City Club de Futbol card: Renata Vasquez (Pink)", region:"Vice City", note:"Decor District, Vice-Dale County \u2013 on the grassy roof of a building on the jewellery-store strip; ladder in the side alley" },
+    { id:"col-523", name:"Vice City Club de Futbol card: Emma Croydon (Gold)", region:"Vice City", note:"Northern Downtown Vice City, Vice-Dale County \u2013 at the foot of the big white sphere on the Badger building roof" },
+    { id:"col-524", name:"Vice City Club de Futbol card: Leon Correo (Silver)", region:"Vice City", note:"Peacock Bay, Vice-Dale County \u2013 pinned to the board by apartment 017 at the back of the suites building" },
+    { id:"col-525", name:"Vice City Club de Futbol card: Leon Correo (Pink)", region:"Vice City", note:"Washington Island, Vice-Dale County \u2013 beside the TV in a ground-floor apartment of the waterfront suites" },
+    { id:"col-526", name:"Vice City Club de Futbol card: Sue Prettyman", region:"Vice City", note:"Northern Southside, Vice-Dale County \u2013 on the low blue wall beside the entrance of a blue house" },
+    { id:"col-527", name:"Vice City Club de Futbol card: Badge (Bronze)", region:"Vice City", note:"Northern Tequesta, Vice-Dale County \u2013 football pitch high on the side of The Place building; easiest by helicopter or parachute" },
+    { id:"col-528", name:"Vice City Club de Futbol card: Badge (Gold)", region:"Leonida", note:"West of Lake Tallaloko, Lummox County \u2013 bottom shelf beside the TV in a campground cabin" },
+    { id:"col-529", name:"Vice City Club de Futbol card: Badge (Teal)", region:"Vice City", note:"La Perle, Vice-Dale County \u2013 bedroom shelf in the white house near Tyrone's apartment building" },
+    { id:"col-530", name:"Vice City Club de Futbol card: Badge (Pink)", region:"Vice City", note:"Southern Balsero, Vice-Dale County \u2013 bedside table in the blue house by the road in the trailer-home area" },
   ] },
   { key:"vehicles",     title:"Vehicles",              items: [
     { id:"veh-01", name:"Granforma Zorrusso", region:"Leonida", note:"Randy's Wish List \u2013 given to you during the Chapter 3 mission Clonin' Keys, Makin' GS" },

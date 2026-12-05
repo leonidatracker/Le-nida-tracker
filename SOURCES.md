@@ -967,3 +967,31 @@ Headline "18 Ed Comics cards and 9 flamingos"; flamingos 62/125, cards 296/480 (
 ### Not added this run
 - Ed Comics: Mr. I Orange (PowerPyx: Snakepit rooftop; ActuGaming: rooftop east of Nine1nine – not clearly the same); Fornicator x3, Mr. I Blue, Side Effect Pink, General Surgeon Blue, Dr. Placebo Orange, Femi-Nemesis Gold – ActuGaming still "being added".
 - Flamingos: GTABase descriptions too vague to pair with PowerPyx for Little Hardin Island holes (two candidates), Little Cuba, Ambrosia vendor/porch, Rockridge river edge, Balsero nursery, La Perle fence group, bathroom spots (West Vice-Dale vs Capri), Meerwunder wreck extras (overlap with our generic col-145–147), Port Gellhorn trailers. Push Square flamingo page still lists only 5 (Key Lento).
+
+## Run 5 Dec 2026
+
+### col-494 to col-511 (18 Nine1Nine Dancers cards)
+PowerPyx (all 36, modified 3 Dec) and ActuGaming (updated 4 Dec; French colours Rose/Violet/Rouge/Argent/Or = Pink/Purple/Red/Silver/Gold) agree on colour and spot for each. Push Square (WIP, 7 cards) matches the ones it has.
+- col-494 Aimie Purple (PP #5, AG #2); col-495 Aimie Red (PP #22, AG #3); col-496 Braelynn Pink (PP #24, AG #4); col-497 Braelynn Purple (PP #34, AG #5); col-498 Chrissie Purple (PP #28, AG #8); col-499 Lavinia Pink (PP #35, AG #10); col-500 Lenora Pink (PP #16, AG #13); col-501 Lenora Purple (PP #10, AG #14); col-502 Lenora Red (PP #9, AG #15); col-503 Georgia Pink (PP #15, AG #16); col-504 Georgia Red (PP #36, AG #18); col-505 Jesenia Bronze (PP #14, AG #19); col-506 Clarissa Bronze (PP #12, AG #22); col-507 Clarissa Gold (PP #4, AG #24); col-508 Meghan Bronze (PP #17, AG #25)
+- col-509 Louise Silver (PP #21, AG #32), col-510 Julia Silver (PP #8, AG #35), col-511 Julia Gold (PP #19, AG #36) – from the second half of the ActuGaming page, matching PowerPyx's specific details (lakeside men's toilets; Bounty Plaza spiral stairs to balcony; alley ladder and drop onto the patio).
+- https://powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations
+- https://www.actugaming.net/?p=833994
+- https://www.pushsquare.com/guides/gta-6-nine1nine-dancers-card-locations
+
+### col-512 to col-530 (19 Vice City Club de Futbol cards) and col-98 corrected
+PowerPyx (all 30, modified 1 Dec) and NoobFeed (all 30, 30 Nov, street-level detail in its own wording) agree on each; ActuGaming (29/30, updated 4 Dec) also matches. Oskar Wolff in Belville is White on PowerPyx but Teal on NoobFeed/ActuGaming, so it's named "(Belville)". Anne Florence Pink: PowerPyx/ActuGaming say the kiosk counter, NoobFeed the kiosk roof – note just says "at the kiosk".
+- col-512 Gerry Northgate; col-513 Oskar Wolff Silver; col-514 Oskar Wolff (Belville); col-515 Oskar Wolff Pink; col-516 Anne Florence Silver; col-517 Anne Florence Pink; col-518 Ellie Burke Silver; col-519 Ellie Burke Teal; col-520 Ellie Burke Pink; col-521 Renata Vasquez Teal; col-522 Renata Vasquez Pink; col-523 Emma Croydon Gold; col-524 Leon Correo Silver; col-525 Leon Correo Pink; col-526 Sue Prettyman; col-527 Badge Bronze; col-528 Badge Gold; col-529 Badge Teal; col-530 Badge Pink
+- col-98 Ayokunumi Kasimu: all three pages now put it on the top bleacher of the Port Gellhorn football pitch beside a backpack (Push Square agrees too); note and region changed, container copy kept as a side mention.
+- https://www.powerpyx.com/?p=372977
+- https://www.noobfeed.com/articles/gta-6-vice-city-club-de-futbol-collectible-cards
+- https://www.actugaming.net/?p=833940
+- https://www.pushsquare.com/guides/gta-6-vice-city-club-de-futbol-card-locations
+
+### Notice
+Headline "37 new Nine1Nine and Club de Futbol cards"; flamingos 62/125 (unchanged), cards 333/480 (Nine1Nine 28/36, Club de Futbol 29/30).
+
+### Not added this run
+- Flamingos: PowerPyx, GTABase and Game-Checklists pages couldn't be read this run; games.gg and metaforge errored. gta.wiki's flamingo rows are too vague to pair with PowerPyx entries.
+- Club de Futbol: Renata Vasquez Silver – all agree on a graveyard grave with a football, but PowerPyx says Bluegrass (Vice-Dale), NoobFeed Bluegrass (Lummox), ActuGaming "north-east of South Vice-Dale" – county unclear.
+- Nine1Nine: Meghan Silver (PowerPyx Vinewood Beach vs ActuGaming Waning Sands pier), Louise Bronze and Gold (descriptions differ), Chrissie Red, Lavinia Purple, Serena Silver/Bronze, Meghan Gold (PowerPyx only). Existing Jesenia (Gold): PowerPyx says upstairs gaming room, our note says dog room – left as is.
+- Vice City Narcos has 25 entries for a 24-card set – possible duplicate among existing items, not checked this run.
