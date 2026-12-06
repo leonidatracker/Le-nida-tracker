@@ -995,3 +995,87 @@ Headline "37 new Nine1Nine and Club de Futbol cards"; flamingos 62/125 (unchange
 - Club de Futbol: Renata Vasquez Silver – all agree on a graveyard grave with a football, but PowerPyx says Bluegrass (Vice-Dale), NoobFeed Bluegrass (Lummox), ActuGaming "north-east of South Vice-Dale" – county unclear.
 - Nine1Nine: Meghan Silver (PowerPyx Vinewood Beach vs ActuGaming Waning Sands pier), Louise Bronze and Gold (descriptions differ), Chrissie Red, Lavinia Purple, Serena Silver/Bronze, Meghan Gold (PowerPyx only). Existing Jesenia (Gold): PowerPyx says upstairs gaming room, our note says dog room – left as is.
 - Vice City Narcos has 25 entries for a 24-card set – possible duplicate among existing items, not checked this run.
+
+## Run 6 Dec 2026
+
+### col-531 to col-538 (8 Cocaine Flamingos)
+PowerPyx (all 125, same list at ?p=373486) paired with gtaboss's flamingo map (114 pins, own landmark names and hints, different order – not a copy). Only pairs where the gtaboss hint matches PowerPyx's spot detail were used. thegameswiki (weak, AI-assisted) also matches most.
+- col-531 West Vice-Dale 247 restrooms (PP #54; gtaboss #24 "247, by the restrooms")
+- col-532 Crosstown behind Cross My Heart (PP #65; gtaboss #17 "Cross My Heart Tattoos, by the garbage bins")
+- col-533 Little Cuba beige house (PP #56; gtaboss #20 Little Cuba Souvenir Store; TGW: right one of two flamingos by a house)
+- col-534 Rockridge riverbank (PP #62; gtaboss #25 "Fleeca Field Metro Station, at the river")
+- col-535 Mount Kalaga waterfall cave (PP #109; gtaboss #31 "at the waterfall"; TGW #86)
+- col-536 / col-537 Saint Attaway cave (PP #114/#115; gtaboss #112 "two flamingos here")
+- col-538 Manifest Canyon river island (PP #89; gtaboss #18 "Manifest Canyon, on the island")
+- https://www.powerpyx.com/?p=373486
+- https://www.gtaboss.gg/gta-6/collectibles/cocaine-flamingos
+- (weak, supporting) https://thegameswiki.com/gta6/wiki/cocaine-flamingos
+
+### col-539 to col-642 (104 trading cards) and card corrections
+Each card agreed (card, tier and spot) by at least two of PowerPyx (PP), NoobFeed (NF) and ActuGaming (AG, French colours translated); most by all three. PP gives no tiers for Corkers, Panic and Delights, so tiers there come from NF + AG.
+- Liberty City Wrath col-539 to col-555 (17). Christian Yee (Silver) Capri: NF #13 + AG #7 + gta.wiki; PP #7 says Ocean Beach (outvoted).
+  - https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/
+  - https://www.noobfeed.com/articles/gta-6-liberty-city-wrath-collectible-cards
+  - https://www.actugaming.net/?p=833986
+  - https://gta.wiki/w/Collectible_Card_Sets%2Flocations
+- Los Santos Corkers col-556 to col-572 (17)
+  - https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/
+  - https://www.noobfeed.com/articles/gta-6-los-santos-corkers-collectible-card-locations
+  - https://www.actugaming.net/?p=833987
+- Delights Dancers col-573 to col-581 (9). Jason: NF alone calls it missable, so not flagged.
+  - https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/
+  - https://www.noobfeed.com/articles/gta-6-delights-collectible-card
+  - https://www.actugaming.net/?p=833992
+- Los Santos Panic col-582 to col-596 (15). Carl Camp: PP #20 + AG #1 (NF gives a random yellow box).
+  - https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/
+  - https://www.noobfeed.com/articles/gta-6-los-santos-panic-collectible-card
+  - https://www.actugaming.net/?p=833988
+- America's Next Top Hooker col-597 to col-609 (13). Beverly (Silver) county: PP and AG say Vice-Dale (NF Lummox). Angel (Bronze) Sandbars: county disputed (Kelly vs Leonard), left out of the note.
+  - https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/
+  - https://www.noobfeed.com/articles/gta-6-americas-next-top-hooker-collectible-card
+  - https://www.actugaming.net/?p=833991
+- Liberty City Swingers col-610 to col-621 (12). Ricardo Zamudio: PP + AG (NF says Emerald Springs). Blake Balls (Bronze): NF + AG back entrance (PP says front hoop).
+  - https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/
+  - https://www.noobfeed.com/articles/gta-6-liberty-city-swingers-collectible-card-locations
+  - https://www.actugaming.net/?p=833984
+- Liberty City Penetrators col-622 to col-632 (11)
+  - https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/
+  - https://www.noobfeed.com/articles/gta-6-liberty-city-penetrators-collectible-card
+  - https://www.actugaming.net/?p=833985
+- Los Santos Pounders col-633 to col-635 (#4, #23, #24)
+  - https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/
+  - https://www.noobfeed.com/articles/gta-6-los-santos-pounders-collectible-card
+  - https://www.actugaming.net/?p=833989
+- Club de Futbol col-636 Renata Vasquez (Silver): PP #13 Bluegrass (Vice-Dale) + AG #13 (NF #28 same grave, says Lummox)
+  - https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/
+  - https://www.actugaming.net/?p=833940
+- Ed Comics col-637 to col-642 (Fornicator Blue/Orange/Pink, Side Effect Pink, General Surgeon Blue, Dr. Placebo Orange): PP + AG (+ NF)
+  - https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+  - https://www.actugaming.net/?p=833997
+- Tier added to names (all three sources agree unless noted): col-340 Christian Yee (Red) (NF #11 + AG #8); col-343 Nikkander Orlov (Purple), col-344 Jakob Markic (Yellow), col-345 Chibuike Bello (Bronze), col-346 Quinton Allen (Silver) (NF + AG); col-358 Kalisha (Bronze), col-359/360/361 Sapphire (Bronze/Silver/Gold); col-328/329 Duke King (Red/Blue), col-330/331 Blake Balls (Silver/Gold), col-332 Lalo Velasco (Bronze), col-333 Ichiro Yamada (Bronze), col-334 Mario Rugama (Silver); col-337/338 Remy Herbert (Blue/Orange), col-339 Lev Volkov (Silver).
+- Spot corrections: col-190 Dartanyon Pearson (PP #3, NF #14, AG #3, Push Square #3: TV stand, Sunset Dr house); col-187 D'Angelou Miles (PP #3, NF #5, AG #3: Waning Sands balcony couch – old Key Lento box is a random crate); col-205 Chip (PP #2, NF #2, AG #18: bathroom toilet seat).
+
+### act-201 to act-242 (drone race counties), bank jobs, Smash 'n' Grabs
+- Drone hubs' counties from thegameswiki locations page + LibertyCity map tags / gtabase / gta.wiki (Draper Island: Kelly per gta.wiki and LibertyCity). PowerPyx, gta.wiki and FinalBoss all list 14 hubs × 3 = 42.
+  - https://thegameswiki.com/gta6/wiki/locations
+  - https://libertycity.net/map/gta6/2123-top-fun-drone-race.html
+  - https://www.gtabase.com/gta-6/map-locations/
+  - https://gta.wiki/w/Northern_Leonida_county
+- act-107 Gibson Brothers Bank → Capri; act-117 Druthers State Bank → Belville (gtaboss + LibertyCity). act-119 to act-126 vaults → Vice-Dale County (LibertyCity + thegameswiki).
+  - https://www.gtaboss.gg/gta-6/map/banks-gibson-brothers-bank
+  - https://www.gtaboss.gg/gta-6/map/banks-druthers-state-bank
+  - https://libertycity.net/map/gta6/592-druthers-state-bank.html
+  - https://libertycity.net/map/gta6/596-lombank-downtown.html
+- act-17 Smash 'n' Grabs: 35 stores (15 pawn + 20 jewellery), 34 count for 100%.
+  - https://www.powerpyx.com/?p=372655
+  - https://finalboss.io/gta-6-smash-n-grab-locations
+  - https://thegameswiki.com/gta6/wiki/smash-n-grabs
+
+### Notice
+Headline "104 new trading card locations"; flamingos 70/125, cards 437/480.
+
+### Not added this run
+- Flamingos: 12 more PowerPyx spots match only a gtaboss landmark name with no spot detail (La Perle Zak's warehouse, Tortoise Head power station swamp, Southside by Reggie's, Salton angular building, Aunt Zola's yard, Ocean Beach Callus balcony, Watson Bay Globe Oil pit and flags house, Key Lento birdbath, Belville by Druthers, Grayson front yard) – left for a clearer second source. Buckskin second flamingo conflicts (ground vs floating); Bonanza, Hamlet, Little Hardin, Ambrosia, Port Gellhorn, Featherstone, Waning Sands extras still unclear.
+- Cards: Robbie Stine (Gold) – same safe, but NF puts it in the camper rather than the house. Ed Comics Mr. I Blue/Orange and Femi-Nemesis Gold – PP + NF only (NF's Ed Comics order mirrors PP). Possible spot fixes not made (sources disagree with each other): col-96 Chastity, col-199 Kalvyn, col-202 Amber, col-186 Juan Carlos Garcia – several of these look like random yellow-box crates. Nine1Nine remaining 8 not re-checked.
+- Unique races: names for the other 26 appear on gtabase and thegameswiki but per-race locations aren't confirmed by two sources.
+- Patches: 01.002.002 (~23 Nov) and Title Update 930.087.001 (30 Nov) are fixes only – no new content. Trophy (55) and cheat (61) totals confirmed.
