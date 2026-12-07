@@ -1079,3 +1079,41 @@ Headline "104 new trading card locations"; flamingos 70/125, cards 437/480.
 - Cards: Robbie Stine (Gold) – same safe, but NF puts it in the camper rather than the house. Ed Comics Mr. I Blue/Orange and Femi-Nemesis Gold – PP + NF only (NF's Ed Comics order mirrors PP). Possible spot fixes not made (sources disagree with each other): col-96 Chastity, col-199 Kalvyn, col-202 Amber, col-186 Juan Carlos Garcia – several of these look like random yellow-box crates. Nine1Nine remaining 8 not re-checked.
 - Unique races: names for the other 26 appear on gtabase and thegameswiki but per-race locations aren't confirmed by two sources.
 - Patches: 01.002.002 (~23 Nov) and Title Update 930.087.001 (30 Nov) are fixes only – no new content. Trophy (55) and cheat (61) totals confirmed.
+
+## 7 Dec 2026
+
+### col-643 to col-657 (15 Right Wing: America's Hero cards) and colours for col-362 to col-375, col-429, col-430
+ActuGaming (all 36, updated 6 Dec) paired with PowerPyx (NoobFeed follows PowerPyx's order/wording, so not counted separately). AG card titles used for the combined cards ("Red, White and Boom" = PP "Great Uncle Sam & President Blunt"; "Right Wing Monster Truck" = PP "Right Wing's Truck"). Set has Red/White/Blue only. Colours added to 16 existing cards' names where AG and PP/NF agree (AG #5, 7–9, 11–14, 17, 19, 22–24, 28, 31–33).
+- https://www.actugaming.net/?p=833996
+- https://powerpyx.com/gta-6-right-wing-americas-hero-collectible-card-set-locations
+- https://www.noobfeed.com/articles/gta-6-right-wing-americas-hero-collectible-card
+
+### col-658 to col-683 (Nine1Nine 8, Jack of Hearts 5, Ratface 3, Vice City Flamingos 2, Manatees 4, Ed Comics 3, Liberty City Wrath 1)
+PowerPyx set pages paired with ActuGaming (Nine1Nine ?p=833994, Jack of Hearts ?p=833993, Ratface ?p=833995, Manatees ?p=833931, Ed Comics ?p=833997, Wrath ?p=833986); NoobFeed also agrees for Nine1Nine, Jack of Hearts and Wrath. Vice City Flamingos: PowerPyx + Push Square (+ NoobFeed).
+- https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/
+- https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/
+- https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/
+- https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/
+- https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/
+- https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/
+- https://www.powerpyx.com/?p=372980 (Wrath)
+- https://www.actugaming.net/?p=833994 · ?p=833993 · ?p=833995 · ?p=833931 · ?p=833997 · ?p=833986
+- https://www.noobfeed.com/articles/gta-6-nine1nine-collectible-card · https://www.noobfeed.com/articles/gta-6-jack-of-hearts-collectible-card · https://www.noobfeed.com/articles/gta-6-liberty-city-wrath-collectible-cards
+- https://www.pushsquare.com/guides/gta-6-vice-city-flamingos-card-locations
+- col-683 Robbie Stine (Gold): PP #21, AG #21, NF #19 – AG's "house with a caravan attached" settles the house/camper wording. Safe code varies, so not given.
+- col-180 note corrected (safe in the garage, behind pallets): PP #24, NF #24, AG #24.
+
+### col-684 to col-693 (10 Cocaine Flamingos)
+PowerPyx (125) paired with Game-Checklists (own distance-from-landmark wording). PP #27/GC #35, #59/#49, #75/#72, #96/#116, #99/#118, #100/#119, #110/#113, #121/#81, #122/#82, #107 or #108/GC #114 (PP has two near the Little Hardin lighthouse, GC one – added once).
+- https://www.powerpyx.com/?p=373486
+- https://game-checklists.com/gta6/cocaine-flamingos-checklist/
+
+### Notice
+Headline "Card sets nearly complete: 41 more located"; flamingos 80/125, cards 475/480 distinct.
+
+### Not added this run
+- Right Wing: Right Wing Monster Truck (White) – PP/NF say Bluegrass, AG "northern tip of South Vice-Dale" (same sofa, area name differs). Right Wing vs Left Wing (Blue), Watson Bay – PP Beachie's Bar barrel vs AG porch railing NW of Lori Scott salon. Right Wing (Red) col-71: PP puts it at a Grassrivers Xero shop; AG lists both that and Bayside (Ch3 safehouse) – left as is.
+- Ratface: Diddler (Maroon) – PP cornfield north of Nehrling River vs AG field east of Capri; Ratster (Maroon) – spots differ (East Lummox water works).
+- Vice City Flamingos: Ulysses Whitlock (Bronze) Capri storeroom – PP + NF only (NF says Kelly County).
+- Possible errors not changed: col-176 Manatees Reggie Pierce (Port Gellhorn drive-in) – PP, NF, AG all list Reggie Pierce only at Rockridge (col-312). Corkers and Narcos also show 25 entries for 24-card sets (possible duplicates from early Bloxodes data). Tiers only on one source: Elias Delgado (Emerald Springs) Blue (PP+NF), Tusi Taufua (gym) Pink (AG).
+- Flamingos: gtaboss and GTABase couldn't be loaded this run. Same-district-only matches skipped (Hamlet, Southside, Peacock Bay, Gloriana, Tequesta, Downtown, Watson Bay, Ambrosia, Bonanza, Port Gellhorn #81/#83, Belville #97, Waning Sands #98/#101/#103, Buckskin #78, Catalan Key aquarium, S-17 drawbridge).
