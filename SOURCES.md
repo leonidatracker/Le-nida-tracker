@@ -1117,3 +1117,14 @@ Headline "Card sets nearly complete: 41 more located"; flamingos 80/125, cards 4
 - Vice City Flamingos: Ulysses Whitlock (Bronze) Capri storeroom – PP + NF only (NF says Kelly County).
 - Possible errors not changed: col-176 Manatees Reggie Pierce (Port Gellhorn drive-in) – PP, NF, AG all list Reggie Pierce only at Rockridge (col-312). Corkers and Narcos also show 25 entries for 24-card sets (possible duplicates from early Bloxodes data). Tiers only on one source: Elias Delgado (Emerald Springs) Blue (PP+NF), Tusi Taufua (gym) Pink (AG).
 - Flamingos: gtaboss and GTABase couldn't be loaded this run. Same-district-only matches skipped (Hamlet, Southside, Peacock Bay, Gloriana, Tequesta, Downtown, Watson Bay, Ambrosia, Bonanza, Port Gellhorn #81/#83, Belville #97, Waning Sands #98/#101/#103, Buckskin #78, Catalan Key aquarium, S-17 drawbridge).
+
+## Guide: gta-6-drone-race-locations (8 Dec 2026)
+Trial names, areas and counties come from the tracker data (act-201 to act-242, sources above). Facts beyond the data, each on at least two of these pages: locations show as a blue marker when you get close / Map > Activities > Top Fun Drones filter (FinalBoss, MagicGameWorld, Gamerfuzion, The Droid Guy); the third trial at a location opens after beating par on the first two (FinalBoss, MagicGameWorld, Gamerfuzion); 100% needs all 42 – par on trials 1 and 2, trial 3 just finished (FinalBoss, MagicGameWorld, The Droid Guy, Gamerfuzion); trophy = one win per location (FinalBoss, MagicGameWorld, The Droid Guy, gta.wiki); Dalton Island needs a boat or aircraft (FinalBoss, MagicGameWorld, Gamerfuzion); progress under Progress > Activities (FinalBoss, MagicGameWorld); hold the left stick forward / crashing costs time / replay if you miss par (Gamerfuzion, MagicGameWorld, The Droid Guy). Par times left out (sources differ on a few). No source names a story mission that unlocks the races, so the guide doesn't give one.
+- https://finalboss.io/gta-6-drone-time-trials
+- https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/
+- https://www.gamerfuzion.com/gta-6-top-fun-drone-races-how-to-unlock-par-times/
+- https://thedroidguy.com/gta-6-top-fun-drone-races-1295230
+- https://gta.wiki/w/Top_Fun_(achievement)
+
+### act-107 note repaired
+The Gibson Brothers Bank note had been garbled by an earlier edit (text duplicated mid-sentence). Restored to "Capri, Mariana County; about $10k–$30k; available after Chapter 3 mission Credit Check" – same values that were already in it.
