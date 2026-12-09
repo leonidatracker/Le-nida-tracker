@@ -1128,3 +1128,32 @@ Trial names, areas and counties come from the tracker data (act-201 to act-242, 
 
 ### act-107 note repaired
 The Gibson Brothers Bank note had been garbled by an earlier edit (text duplicated mid-sentence). Restored to "Capri, Mariana County; about $10k–$30k; available after Chapter 3 mission Credit Check" – same values that were already in it.
+
+## 9 Dec 2026
+
+### col-694 to col-738 (45 Cocaine Flamingos)
+PowerPyx's full 125 list (modified 1 Dec) paired with The Click's 125 list (modified 8 Dec; grouped by county but in its own order and wording, no credit to PowerPyx). Caveat: The Click covers exactly the same spots as PowerPyx, including small details, so it may have been compiled with PowerPyx open – treated as a second source in the same way as ActuGaming/Game-Checklists before. gtaboss landmark pins back many of these loosely (Hamlet Police Station, Reggie's, Zak's Liquor, Callus, Biff's Gun Supply, Bonanza, Tortoise Head, Globe Oil, Jim's Mini Mart, Big Pine, etc.).
+PP → id: #8→694, #11→695, #13→696, #14→697, #16→698, #17→699, #18→700, #21→701, #38→702, #39→703, #40→704, #41→705, #42→706, #43→707, #44→708, #45→709, #46→710, #47→711, #48→712, #49→713, #50→714, #51→715, #53→716, #55→717, #57→718, #58→719, #60→720, #67→721, #69→722, #70→723, #73→724, #81→725, #83→726, #91→727, #92→728, #93→729, #94→730, #95→731, #97→732, #101→733, #103→734, #108→735, #113→736, #116→737, #117→738. (PP #113–117 were read from a summary of the page's last part; The Click's own entries match them.)
+- https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+- https://www.theclick.gg/gta-6-cocaine-flamingo-locations/ (https://www.theclick.gg/?p=125980)
+- (loose support) https://www.gtaboss.gg/gta-6/collectibles/cocaine-flamingos
+
+### col-739 to col-742 (4 trading cards)
+- col-739 Diddler (Maroon): PowerPyx (Ratface #9: cornfield watchtower north of Nehrling River, Mariana County), The Click (corn-maze watchtower east of Capri, Terrapin Road) and ActuGaming (field east of Capri, noted 7 Dec). Same watchtower; note uses the area two sources give.
+- col-740 The Ratster (Maroon): PowerPyx (#35: drainage runoff just east of Lake Tallaloko, Lummox), The Click (East Lummox sewer maintenance building) and ActuGaming (East Lummox water works, noted 7 Dec). Exact spot inside differs (PP upstairs on the ground, Click under a chair), so the note names only the building.
+- col-741 Right Wing Monster Truck (White): PowerPyx (#9: blue couch in front of a house, north Bluegrass) and The Click (Bluegrass, patio sofa at a red house). ActuGaming's "northern tip of South Vice-Dale" left aside.
+- col-742 Right Wing vs Left Wing (Blue): PowerPyx (#3: barrel at the back of Beachie's Bar, Watson Bay) and The Click (Beachie's rear patio barrel). ActuGaming gave a porch railing NW of the Lori Scott salon – outvoted.
+- https://powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations
+- https://powerpyx.com/gta-6-right-wing-americas-hero-collectible-card-set-locations
+- https://www.theclick.gg/gta-6-the-legends-of-ratface-card-locations/
+- https://www.theclick.gg/gta-6-right-wing-americas-hero-card-locations/
+- https://www.actugaming.net/?p=833995 · https://www.actugaming.net/?p=833996
+
+### Notice
+Headline "45 more Cocaine Flamingos located"; flamingo entries 125/125, cards 479/480 distinct.
+
+### Not added / to check
+- Flamingos skipped: PP #12 (SW Cottonmouth Lake by burned buildings – may be the same spot as col-434), #19/#20 (north Watson Bay shabby house / white-house deck – col-140 may already be one of them), #78 (Buckskin second: Click merges it with the campsite, gtaboss says floating), #98 (Waning Sands river mud – The Click doesn't place it clearly).
+- Possible extras: PowerPyx, The Click and gta6-life all give Key Lento 5 flamingos, but we have 9 (col-131–135 match; col-133 Sunset Dr lawn, col-139 hydrant, col-220 blue house, col-221 purple porch came from GTA6Bugs/Game-Checklists/Push Square and aren't on either full list). Featherstone col-142–147 are generic and not matched spot by spot. Not removed – ids stay; worth a manual look.
+- Ulysses Whitlock (Bronze): PowerPyx Vice City Flamingos page couldn't be read; Dexerto card pages showed no spot text. Still missing.
+- Dexerto flamingo page lists only 8 (Belpoint); gtaside.com uses PowerPyx's numbering (not independent); gta6-life gives county counts only (cites IGN's Dec 2 guide, not found); games.gg and Game-Checklists failed.

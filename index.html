@@ -231,8 +231,8 @@
     <div class="upd" id="updBanner">
       <svg viewBox="0 0 54 34" aria-hidden="true"><rect width="54" height="34" rx="6" fill="#123c47"/><path d="M11 28a16 16 0 0 1 32 0z" fill="#ff4f87"/><rect x="9" y="20" width="36" height="2" fill="#123c47"/><rect x="9" y="24" width="36" height="2.5" fill="#123c47"/><rect x="4" y="28" width="46" height="3" rx="1.5" fill="#1f8f8a"/></svg>
       <div>
-        <b id="updateHeadline">Card sets nearly complete: 41 more located</b>
-        <div class="notice" id="notice">Updated 7 December 2026: 41 more trading card locations – Nine1Nine Dancers, Jack of Hearts Dancers, Ed Comics Universe and Liberty City Wrath are now complete, and Right Wing: America’s Hero is up to 34 of 36, with colours added to its older cards. We also found 10 more Cocaine Flamingos (now 80 of 125) and only five cards are left to locate.</div>
+        <b id="updateHeadline">45 more Cocaine Flamingos located</b>
+        <div class="notice" id="notice">Updated 9 December 2026: 45 more Cocaine Flamingo spots added across Vice City, Hamlet, Southside, Ambrosia, Watson Bay, Grassrivers, Waning Sands and Bonanza, so the flamingo list now has an entry for every one of the 125. We also located four more trading cards (Diddler and The Ratster in Maroon, plus two Right Wing cards) – only one card is left to find.</div>
       </div>
     </div>
   </div>
@@ -1175,7 +1175,56 @@ const CATEGORIES = [
     { id:"col-690", name:"Cocaine Flamingo: Grayson front yard", region:"Leonida", note:"Grayson, Lummox County \u2013 front yard of the house just north-east of Ledford Motorcycle Workshop" },
     { id:"col-691", name:"Cocaine Flamingo: Meerwunder containers (1 of 2)", region:"Leonida", note:"Featherstone Islands, Lummox County \u2013 on the sand west of the Meerwunder wreck's containers" },
     { id:"col-692", name:"Cocaine Flamingo: Meerwunder containers (2 of 2)", region:"Leonida", note:"Featherstone Islands, Lummox County \u2013 a few steps north of the first, also west of the containers" },
-    { id:"col-693", name:"Cocaine Flamingo: Little Hardin lighthouse hollow", region:"Leonida", note:"Little Hardin Island, Leonard County \u2013 small rocky hollow by the water, south of the lighthouse on the north tip" }
+    { id:"col-693", name:"Cocaine Flamingo: Little Hardin lighthouse hollow", region:"Leonida", note:"Little Hardin Island, Leonard County \u2013 small rocky hollow by the water, south of the lighthouse on the north tip" },
+    { id:"col-694", name:"Cocaine Flamingo: Key Lento birdbath", region:"Leonida", note:"Key Lento, Mariana County \u2013 front yard of a house west of Nifty Threads Island Wear, beside a birdbath" },
+    { id:"col-695", name:"Cocaine Flamingo: Corsair Key south tip", region:"Leonida", note:"Corsair Key, Mariana County \u2013 in the swampy shallows at the island's southern tip, among real flamingos" },
+    { id:"col-696", name:"Cocaine Flamingo: Gullet Marsh in the water", region:"Grassrivers", note:"Grassrivers, Mariana County \u2013 middle of the swamp north of Gullet Marsh, lying in the water near decoy flamingos" },
+    { id:"col-697", name:"Cocaine Flamingo: Gullet Marsh box", region:"Grassrivers", note:"Grassrivers, Mariana County \u2013 same swamp north of Gullet Marsh, standing inside a box near the decoys" },
+    { id:"col-698", name:"Cocaine Flamingo: Watson Bay pit by Globe Oil", region:"Leonida", note:"Watson Bay, Mariana County \u2013 down in a pit behind the boarded-up house south-east of Globe Oil" },
+    { id:"col-699", name:"Cocaine Flamingo: Watson Bay deck by Pay 'n' Spray", region:"Leonida", note:"Watson Bay, Mariana County \u2013 on the little deck between two buildings on the waterside road, west of Pay 'n' Spray" },
+    { id:"col-700", name:"Cocaine Flamingo: Watson Bay flag house", region:"Leonida", note:"Watson Bay, Mariana County \u2013 in front of the house with flags on its balcony, north of Jim's Mini Mart" },
+    { id:"col-701", name:"Cocaine Flamingo: Grassrivers pond cave", region:"Grassrivers", note:"Grassrivers, Mariana County \u2013 in the cave between two small ponds, north-west of the Animal Crackers race start at Big Pine" },
+    { id:"col-702", name:"Cocaine Flamingo: Tortoise Head swamp canals", region:"Leonida", note:"South Vice-Dale County \u2013 canal swamp west of Tortoise Head (T.H.) Power Station; north tip of the sixth narrow strip counting from the east, near two islets (watch for alligators)" },
+    { id:"col-703", name:"Cocaine Flamingo: Hamlet green house", region:"Leonida", note:"Hamlet, Vice-Dale County \u2013 in front of the green house just west of Hamlet Police Department" },
+    { id:"col-704", name:"Cocaine Flamingo: Hamlet L-shaped house", region:"Leonida", note:"Hamlet, Vice-Dale County \u2013 south-east corner of the eastern L-shaped house of three, west of Ramon's Groceries" },
+    { id:"col-705", name:"Cocaine Flamingo: Hamlet BMX yard", region:"Leonida", note:"West Hamlet, Vice-Dale County \u2013 in the empty rubbish-strewn yard by the BMX Stunt Run race start" },
+    { id:"col-706", name:"Cocaine Flamingo: Bluegrass container", region:"Leonida", note:"Bluegrass, Vice-Dale County \u2013 inside a shipping container by the white gazebos, west of Phil's Ammu-Nation" },
+    { id:"col-707", name:"Cocaine Flamingo: Peacock Bay stone church", region:"Vice City", note:"Peacock Bay, Vice-Dale County \u2013 yard of the stone church north of Peacock Estates, by the pond ringed with decoy flamingos" },
+    { id:"col-708", name:"Cocaine Flamingo: Southside house by Empe\u00f1os", region:"Vice City", note:"Southside, Vice-Dale County \u2013 in front of a house on the east side of the road, north-west of the Joyeria Empe\u00f1os pawn shop" },
+    { id:"col-709", name:"Cocaine Flamingo: Southside lot by Reggie's", region:"Vice City", note:"Southside, Vice-Dale County \u2013 rubbish-filled empty corner lot north of Reggie's Family Soul Food" },
+    { id:"col-710", name:"Cocaine Flamingo: Southside by Kamar Devon centre", region:"Vice City", note:"Southside, Vice-Dale County \u2013 in front of the house just north of the Kamar Devon Community Center" },
+    { id:"col-711", name:"Cocaine Flamingo: Peacock Bay across from Colossus", region:"Vice City", note:"Peacock Bay, Vice-Dale County \u2013 in front of the house opposite the Colossus WAiNK scan, south-east of Los Bollos" },
+    { id:"col-712", name:"Cocaine Flamingo: Catalan Key aquarium (1 of 2)", region:"Vice City", note:"Catalan Key, Vice-Dale County \u2013 inside the aquarium grounds, north side of the long flamingo pond, by a green cart" },
+    { id:"col-713", name:"Cocaine Flamingo: Catalan Key aquarium (2 of 2)", region:"Vice City", note:"Catalan Key, Vice-Dale County \u2013 second one at the same green cart by the aquarium's flamingo pond" },
+    { id:"col-714", name:"Cocaine Flamingo: Gloriana Key beach", region:"Vice City", note:"Gloriana Key, Vice-Dale County \u2013 on the beach in the bay south of the water treatment plant, among decoys on the ground" },
+    { id:"col-715", name:"Cocaine Flamingo: Tequesta rock fountain", region:"Vice City", note:"Tequesta, Vice-Dale County \u2013 on top of the rock water feature outside the square building, east of Fleeca" },
+    { id:"col-716", name:"Cocaine Flamingo: Salton angular building", region:"Vice City", note:"Salton, Vice-Dale County \u2013 inside the angular riverside building east of Vice City Firearms; force the back garage door" },
+    { id:"col-717", name:"Cocaine Flamingo: West Vice-Dale construction site", region:"Leonida", note:"West Vice-Dale County \u2013 north-east corner of the building site north-east of Pay 'n' Spray, near a couple of decoys" },
+    { id:"col-718", name:"Cocaine Flamingo: Downtown orange tents", region:"Vice City", note:"Downtown, Vice-Dale County \u2013 east side of the orange tent structures south of the Top Fun Drones start" },
+    { id:"col-719", name:"Cocaine Flamingo: Balsero market electrical box", region:"Vice City", note:"Balsero flea market, Vice-Dale County \u2013 in the plant area by the electrical box on the south fence, south of Cuban Food Counter" },
+    { id:"col-720", name:"Cocaine Flamingo: Balsero market hallway shelf", region:"Vice City", note:"Balsero flea market, Vice-Dale County \u2013 on a shelf in the passage leading to the outer wall, west of Crown Jewels" },
+    { id:"col-721", name:"Cocaine Flamingo: La Perle lawn decorations", region:"Vice City", note:"La Perle, Vice-Dale County \u2013 front yard full of lawn ornaments, south-east of Aunt Zola's Soul Food" },
+    { id:"col-722", name:"Cocaine Flamingo: Balsero bridge walkway", region:"Vice City", note:"Balsero, Vice-Dale County \u2013 lying on the wooden walkway under the bridge to La Perle, west of Drip Drops" },
+    { id:"col-723", name:"Cocaine Flamingo: La Perle warehouse yard", region:"Vice City", note:"La Perle, Vice-Dale County \u2013 along the north wall of the warehouse yard north-east of Zak's Liquor, with other flamingos" },
+    { id:"col-724", name:"Cocaine Flamingo: Ocean Beach balcony by Callus", region:"Vice City", note:"Ocean Beach, Vice-Dale County \u2013 on a balcony west of the Callus shoe store; take the stairs on the building's east side" },
+    { id:"col-725", name:"Cocaine Flamingo: Port Gellhorn green house", region:"Port Gellhorn", note:"Port Gellhorn, Kelly County \u2013 at the corner of the green house north of Moses' shop" },
+    { id:"col-726", name:"Cocaine Flamingo: Port Gellhorn purple trailer", region:"Port Gellhorn", note:"Port Gellhorn, Kelly County \u2013 in front of the purple trailer west of Dunk's Trailer" },
+    { id:"col-727", name:"Cocaine Flamingo: Ambrosia blue farmhouse", region:"Ambrosia", note:"Ambrosia, Kelly County \u2013 corner of the blue house on the north side of the farm, east of the Top Fun Drones start" },
+    { id:"col-728", name:"Cocaine Flamingo: Ambrosia flag-covered hall", region:"Ambrosia", note:"Ambrosia, Kelly County \u2013 inside the flag-draped building with shop stalls, west of The Thirsty Wolf" },
+    { id:"col-729", name:"Cocaine Flamingo: Ambrosia Buddy Krever house", region:"Ambrosia", note:"Ambrosia, Kelly County \u2013 front corner of the house next to the one with the Buddy Krever garage flag, south-east of Captain Starling's Barber Shop" },
+    { id:"col-730", name:"Cocaine Flamingo: Ambrosia opposite the bikers", region:"Ambrosia", note:"Ambrosia, Kelly County \u2013 front yard facing the arch-roofed building where Final Chapter bikers hang out, south of Biff's Gun Supply" },
+    { id:"col-731", name:"Cocaine Flamingo: Ambrosia green townhouse", region:"Ambrosia", note:"Ambrosia, Kelly County \u2013 in front of a green townhouse on the east side of the curved road, south-west of Biff's Gun Supply" },
+    { id:"col-732", name:"Cocaine Flamingo: Belville big house lawn", region:"Leonida", note:"Belville, Leonard County \u2013 front lawn of the large enterable house north of Empowered Electronics" },
+    { id:"col-733", name:"Cocaine Flamingo: Waning Sands row of houses", region:"Leonida", note:"Waning Sands, Leonard County \u2013 middle of the top-right row of rectangular houses (east side), south-east of Alpha Sports" },
+    { id:"col-734", name:"Cocaine Flamingo: Waning Sands pink house flower beds", region:"Leonida", note:"South-east Waning Sands, Leonard County \u2013 behind the same pink house as the garage flamingo, among the pink flower bushes" },
+    { id:"col-735", name:"Cocaine Flamingo: Little Hardin second hollow", region:"Leonida", note:"Little Hardin Island, Leonard County \u2013 a second rocky hollow by the water just north of the first, south of the lighthouse" },
+    { id:"col-736", name:"Cocaine Flamingo: Moreau shore by ranger station", region:"Leonida", note:"Moreau, Lummox County \u2013 on the shore east of the ranger station, east of Buck Creek Country Store, among decoys" },
+    { id:"col-737", name:"Cocaine Flamingo: Bonanza pier rocks", region:"Leonida", note:"Bonanza, Lummox County \u2013 on the rocks by the pier north-west of town, opposite the robbery spot, near other flamingos" },
+    { id:"col-738", name:"Cocaine Flamingo: Bonanza south islet", region:"Leonida", note:"Bonanza, Lummox County \u2013 west tip of the small island on the southern edge, south-west of town, apart from other flamingos" },
+    { id:"col-739", name:"The Legends of Ratface card: Diddler (Maroon)", region:"Leonida", note:"Cornfield east of Capri, Mariana County \u2013 on the wall of the watchtower in the corn maze" },
+    { id:"col-740", name:"The Legends of Ratface card: The Ratster (Maroon)", region:"Leonida", note:"East Lummox County, just east of Lake Tallaloko \u2013 in the drainage/water-works maintenance building by the runoff" },
+    { id:"col-741", name:"Right Wing: America's Hero card: Right Wing Monster Truck (White)", region:"Leonida", note:"Bluegrass, Vice-Dale County \u2013 on the sofa on a house's front patio in the north of Bluegrass" },
+    { id:"col-742", name:"Right Wing: America's Hero card: Right Wing vs Left Wing (Blue)", region:"Leonida", note:"Watson Bay, Mariana County \u2013 on a barrel at the back of Beachie's Bar" }
   ] },
   { key:"vehicles",     title:"Vehicles",              items: [
     { id:"veh-01", name:"Granforma Zorrusso", region:"Leonida", note:"Randy's Wish List \u2013 given to you during the Chapter 3 mission Clonin' Keys, Makin' GS" },
