@@ -222,7 +222,8 @@ module.exports = function extras(h) {
     slug: "map", title: "GTA 6 Interactive Map: Cocaine Flamingos, Cards, Stunt Jumps & More",
     description: `Unofficial interactive GTA 6 map – Cocaine Flamingos, trading cards, stunt jumps, garages, bank jobs, WAiNK scans and shipwrecks by county, synced with your checklist.`,
     ogType: "website", ctaHash: "", ld: [crumbsLD("Map", `${SITE}/map/`)],
-    head: `<style>${MAP_CSS}</style>`,
+    head: `<style>${MAP_CSS}
+.mapinfo{max-width:760px;margin-top:28px}.mapinfo h2{margin:22px 0 8px}.mapinfo ul{padding-left:20px}.mapinfo li{margin:6px 0}.mapinfo p{margin:8px 0}</style>`,
     content: `
   <div class="crumbs"><a href="/">Leonida Tracker</a> › Map</div>
   <h1>GTA 6 map: collectibles and locations</h1>
@@ -246,6 +247,23 @@ module.exports = function extras(h) {
       <div id="mlist"></div>
     </section>
   </div>
+  <section class="mapinfo">
+    <h2>What's on the map</h2>
+    <ul>
+${GROUPS.map(g => { const n = mapItems.filter(i => i.group === g.key); const p = n.filter(i => i.county).length; return `      <li><b>${esc(g.label)}</b> – ${n.length} on our list, ${p} with a confirmed county</li>`; }).join("\n")}
+    </ul>
+    <p>Everything here comes from the same list as the checklist, so the numbers match. New locations are added as they're confirmed – usually every day.</p>
+    <h2>How to use it</h2>
+    <ul>
+      <li><b>Pick what you're hunting</b> with the buttons at the top. Turn off the ones you've finished to keep it tidy.</li>
+      <li><b>Tap a county</b> to list everything in it. Doing one county at a time saves a lot of driving.</li>
+      <li><b>Tick an item</b> and it's ticked in the checklist too. Your ticks stay on your device – there's no account.</li>
+      <li><b>Yellow pins are missable.</b> Do those first, because they can't be collected later in the story.</li>
+    </ul>
+    <h2>Why pins show the area, not the exact spot</h2>
+    <p>This is our own drawing of Leonida's counties, not Rockstar's map, and it isn't to scale. Rather than guess at exact coordinates, each pin goes in the county its location is confirmed in, and the note under each item describes where to look – a landmark, street or building. Items whose county hasn't been confirmed yet are listed separately rather than placed somewhere they might not be.</p>
+    <p>Found something that's missing or in the wrong place? <a href="/tell-us/?page=map">Tell us</a> and we'll check it.</p>
+  </section>
   <script>${MAP_JS}</script>`
   }) });
 
@@ -312,14 +330,14 @@ module.exports = function extras(h) {
     description: "Spotted something we missed or got wrong? Let us know and we'll check it against our sources.",
     content: `
   <h1>Tell us what we missed</h1>
-  <p class="lead">Spotted a location we haven't got, or something that's wrong? Tell us and we'll check it before adding it. No account needed.</p>
+  <p class="lead">Spotted a location we haven't got, or something that's wrong? Got a question? Send it here – no account needed. Leave an email if you'd like a reply.</p>
   <form name="feedback" method="POST" action="/tell-us/thanks/" data-netlify="true" netlify-honeypot="company" class="box" style="max-width:620px">
     <input type="hidden" name="form-name" value="feedback">
     <p style="display:none"><label>Leave this empty <input name="company"></label></p>
     <input type="hidden" name="page" id="pageField">
     <p><label><b>What's it about?</b><br>
       <select name="type" style="width:100%;margin-top:6px;padding:10px;border:2px solid var(--ink);border-radius:10px;font:16px Figtree,sans-serif">
-        <option>A location we're missing</option><option>Something that's wrong</option><option>A cheat code</option><option>Something else</option>
+        <option>A location we're missing</option><option>Something that's wrong</option><option>A cheat code</option><option>A question or something else</option>
       </select></label></p>
     <p style="margin-top:12px"><label><b>Details</b><br>
       <textarea name="details" required rows="6" style="width:100%;margin-top:6px;padding:10px;border:2px solid var(--ink);border-radius:10px;font:16px Figtree,sans-serif" placeholder="What is it and where? A landmark or nearby street helps."></textarea></label></p>
@@ -440,6 +458,73 @@ module.exports = function extras(h) {
     if (\$("sk").value) go();
   })();
   </script>`
+  }) });
+
+
+  /* ---------------- About ---------------- */
+  const totals = CATEGORIES.map(c => [c.title, realItems(c).length]).filter(([, n]) => n);
+  const totalAll = totals.reduce((s, [, n]) => s + n, 0);
+  pages.push({ slug: "about", sitemap: true, html: shell({
+    slug: "about", title: "About Leonida Tracker", ogType: "website",
+    description: "Who runs Leonida Tracker, how the GTA 6 lists are checked and kept up to date, and how the site is paid for.",
+    ld: [crumbsLD("About", `${SITE}/about/`)],
+    content: `
+  <div class="crumbs"><a href="/">Leonida Tracker</a> › About</div>
+  <h1>About Leonida Tracker</h1>
+  <p class="lead">Leonida Tracker is a free checklist for finishing GTA 6 – every mission, collectible, activity and trophy in one place, with your ticks saved on your own device.</p>
+  <h2>Who runs it</h2>
+  <p>It's a one-person fan project, run by Simon, a GTA player based in the UK. It started because keeping track of a 100% run across notes, videos and half a dozen websites was a pain, and a single list you can tick off seemed simpler.</p>
+  <p>It's unofficial. It isn't made, approved or supported by Rockstar Games or Take-Two Interactive, and it doesn't use any of their artwork – the maps and pictures on the site are drawn for it.</p>
+  <h2>What's on it</h2>
+  <p>There are ${totalAll.toLocaleString("en-GB")} items on the checklist right now:</p>
+  <ul>${totals.map(([t, n]) => `<li>${esc(t)}: ${n.toLocaleString("en-GB")}</li>`).join("")}</ul>
+  <p>Alongside the checklist there's a <a href="/map/">map</a> that shares your ticks, <a href="/guides/">guides</a> for the bigger collections, and a list of missable items so you don't lock yourself out of 100%.</p>
+  <h2>How the lists are checked</h2>
+  <ul>
+    <li><b>Two sources before anything goes in.</b> A location or requirement is only added when at least two independent sources agree, or one source shows it clearly.</li>
+    <li><b>Unconfirmed means unconfirmed.</b> If a location isn't verified yet, the item is marked that way. We don't guess.</li>
+    <li><b>Updated every day.</b> New confirmed items, fixes and corrections are added daily, and the date at the bottom of each page shows the last update.</li>
+    <li><b>Corrections are welcome.</b> If something is wrong or missing, <a href="/tell-us/">tell us</a> and it's checked and fixed, usually within a day.</li>
+  </ul>
+  <h2>How it's paid for</h2>
+  <p>The checklist, map and guides are free, with no account and no paywall, and they'll stay that way. The site is paid for by Amazon affiliate links on the <a href="/gta-6-best-setup/">setup page</a> (we earn a small commission if you buy something, at no extra cost to you), by <a href="https://ko-fi.com/simonjwarner" rel="noopener">coffees on Ko-fi</a>, and in future by ads that won't get in the way of the checklist.</p>
+  <h2>Contact</h2>
+  <p>The quickest way to reach us is the <a href="/tell-us/">contact form</a>. Leave an email address if you'd like a reply. How we handle your data is explained in the <a href="/privacy/">privacy policy</a>.</p>`
+  }) });
+
+  /* ---------------- Privacy policy ---------------- */
+  pages.push({ slug: "privacy", sitemap: true, html: shell({
+    slug: "privacy", title: "Privacy policy", ogType: "website",
+    description: "What Leonida Tracker stores, what it doesn't, and how cookies from Google and Amazon are used.",
+    ld: [crumbsLD("Privacy policy", `${SITE}/privacy/`)],
+    content: `
+  <div class="crumbs"><a href="/">Leonida Tracker</a> › Privacy policy</div>
+  <h1>Privacy policy</h1>
+  <p class="lead">The short version: your checklist stays on your device, we don't ask for an account, and our own visitor counter stores no cookies and nothing that identifies you.</p>
+  <p class="note">Last updated 10 December 2026.</p>
+  <h2>Who we are</h2>
+  <p>Leonida Tracker (leonida-tracker.com) is an unofficial GTA 6 fan site run by one person in the UK. You can contact us through the <a href="/tell-us/">contact form</a>.</p>
+  <h2>Your checklist progress</h2>
+  <p>When you tick an item, it's saved in your browser's local storage on your own device. It isn't sent to us. You can clear it at any time with the reset button in the tracker or by clearing your browser's site data.</p>
+  <h2>Sync between devices (optional)</h2>
+  <p>If you choose to turn on sync, the list of item codes you've ticked is stored on our host, Netlify, under a random sync code. No name, email address or account is attached to it. Anyone who has your code can see and change that list, so only share it with your own devices. To have a sync list deleted, send us the code through the contact form.</p>
+  <h2>Counting visits</h2>
+  <p>To see which pages are useful, each page view is added to a daily total. We record the page visited, the website that linked to it (the site name only), the type of device (phone, tablet, desktop or console) and the country, which our host works out from the connection. We don't store IP addresses, use cookies or create any identifier for you, so the totals can't be linked to a person. If your browser sends a Do Not Track signal, the visit isn't counted.</p>
+  <h2>The contact form</h2>
+  <p>If you send us a message, we receive what you write, the page you came from and your email address if you give one. We use it only to check your report and reply, and we delete it when it's no longer needed. The form is handled by Netlify.</p>
+  <h2>Hosting and fonts</h2>
+  <p>The site is hosted by <a href="https://www.netlify.com/privacy/" rel="noopener">Netlify</a>, whose servers process technical data such as IP addresses to deliver pages and keep the service secure. Fonts are loaded from <a href="https://policies.google.com/privacy" rel="noopener">Google Fonts</a>, so Google receives your IP address when a page loads.</p>
+  <h2>Advertising (Google AdSense)</h2>
+  <p>The site includes Google AdSense code so that ads can be shown in future. Ads are not showing yet, and before they are, visitors in the UK and EEA will be asked for consent.</p>
+  <p>Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the internet. You can opt out of personalised advertising in <a href="https://adssettings.google.com/" rel="noopener">Google's Ads Settings</a>, or opt out of some third-party vendors' cookies at <a href="https://www.aboutads.info/" rel="noopener">aboutads.info</a>. Google explains <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how it uses data from sites that use its services</a>.</p>
+  <h2>Amazon affiliate links</h2>
+  <p>As an Amazon Associate we earn from qualifying purchases. Links to Amazon on this site include our affiliate tag. If you click one, Amazon may use cookies on its own site to credit the purchase to us. That's covered by <a href="https://www.amazon.co.uk/gp/help/customer/display.html?nodeId=201909010" rel="noopener">Amazon's privacy notice</a>. We never see who you are or what you buy.</p>
+  <h2>Ko-fi</h2>
+  <p>The Ko-fi button takes you to ko-fi.com. Any support you give is handled by Ko-fi under its own privacy policy.</p>
+  <h2>Your rights</h2>
+  <p>Under UK data protection law you can ask what personal data we hold about you, and ask us to correct or delete it. Because we hold almost nothing that identifies anyone, in practice this means messages sent through the contact form and sync lists. Contact us through the form. If you're unhappy with how we've handled your data, you can complain to the <a href="https://ico.org.uk/" rel="noopener">Information Commissioner's Office</a>.</p>
+  <h2>Changes</h2>
+  <p>If this policy changes – for example when ads start showing – we'll update it here and change the date at the top.</p>`
   }) });
 
   return { pages, files };

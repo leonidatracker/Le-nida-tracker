@@ -25,6 +25,7 @@
     {{bycounty:CAT:PATTERN}}      tables grouped by the county named in each note
     {{cardsets}}                  every trading-card set with its confirmed card locations
     {{route:CAT:TITLE::PATTERN}}  loop diagram of matching items in data order (schematic, not to scale)
+    {{missables}}                 every item marked missable, grouped by list
   Guide meta can also have "stats": { "cards": [[value, label], ...], "verified": [found, total, label] }
   and "icon" (flamingo, card, bank, stunt, garage, trophy, flag, tips, lotus, book, people, car, check, alert, pad).
 */
@@ -189,6 +190,11 @@ function tiers() {
   const parts = order.filter(o => counts[o]).map(o => `${counts[o]} ${o}`);
   return parts.length > 1 ? parts.slice(0, -1).join(", ") + " and " + parts.at(-1) : parts.join("");
 }
+// Every item marked missable, grouped by list.
+function missables() {
+  return CATEGORIES.map(c => [c, realItems(c).filter(isMissable)]).filter(([, l]) => l.length)
+    .map(([c, l]) => `<h3>${esc(c.title)} (${l.length})</h3>${tableHTML(l)}`).join("") || `<p class="note">Nothing confirmed as missable yet.</p>`;
+}
 function render(text) {
   return String(text).replace(/\{\{([^}]+)\}\}/g, (_, tok) => {
     const [name, cat, ...rest] = tok.split(":");
@@ -202,6 +208,7 @@ function render(text) {
       case "bycounty": return byCounty(itemsMatching(cat, pattern));
       case "cardsets": return cardSets();
       case "route": { const [title, ...rest] = pattern.split("::"); return routeHTML({ cat, title, pattern: rest.join("::") }); }
+      case "missables": return missables();
       case "tiers": return tiers();
       case "updated": return prettyDate;
       default: throw new Error("Unknown guide token: {{" + tok + "}}");
@@ -376,6 +383,7 @@ const STYLE = `
   footer{background:var(--ink);color:#d9ecea;margin-top:40px;padding:24px 0 40px;font-size:14px}
   footer a{color:var(--sun)}
   footer p+p{margin-top:8px}
+  .flinks a{margin-right:16px;display:inline-block;padding:6px 0}
 `;
 const navLinks = active => live.map(({ cat, page }) =>
   `<a href="/${page.slug}/"${page.slug === active ? ' aria-current="page"' : ""}>${esc(cat.title)}</a>`).join("") +
@@ -421,7 +429,8 @@ ${content}
 <footer><div class="wrap">
   <p><b>Leonida Tracker is an unofficial fan site.</b> It isn't affiliated with, endorsed by or connected to Rockstar Games or Take-Two Interactive. Game titles and trademarks belong to their owners.</p>
   <p>Lists are compiled from multiple sources and checked before being added. Last updated ${esc(prettyDate)}.</p>
-  <p>As an Amazon Associate I earn from qualifying purchases. Visits are counted anonymously – no cookies, nothing personal.</p>
+  <p>As an Amazon Associate I earn from qualifying purchases. Our visit counter uses no cookies and stores nothing personal.</p>
+  <p class="flinks"><a href="/about/">About</a> <a href="/privacy/">Privacy policy</a> <a href="/tell-us/">Contact</a></p>
 </div></footer>
 ${noindex ? "" : HIT_SNIPPET}
 </body>
