@@ -1157,3 +1157,45 @@ Headline "45 more Cocaine Flamingos located"; flamingo entries 125/125, cards 47
 - Possible extras: PowerPyx, The Click and gta6-life all give Key Lento 5 flamingos, but we have 9 (col-131–135 match; col-133 Sunset Dr lawn, col-139 hydrant, col-220 blue house, col-221 purple porch came from GTA6Bugs/Game-Checklists/Push Square and aren't on either full list). Featherstone col-142–147 are generic and not matched spot by spot. Not removed – ids stay; worth a manual look.
 - Ulysses Whitlock (Bronze): PowerPyx Vice City Flamingos page couldn't be read; Dexerto card pages showed no spot text. Still missing.
 - Dexerto flamingo page lists only 8 (Belpoint); gtaside.com uses PowerPyx's numbering (not independent); gta6-life gives county counts only (cites IGN's Dec 2 guide, not found); games.gg and Game-Checklists failed.
+
+## 2026-12-10 run
+
+### col-743 Vice City Flamingos card: Ulysses Whitlock (Bronze)
+Last missing card. Spot agrees on four pages: small storeroom between Nola and Oscar's Seafood, Beacon Circle, central Capri, card on the noticeboard. County: PowerPyx (and ActuGaming summary) say Mariana County, matching our 33 other Capri entries; NoobFeed says Kelly County (outvoted). NoobFeed and Beebom look related to each other.
+- https://powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations
+- https://www.theclick.gg/gta-6-vice-city-flamingos-card-locations/
+- https://beebom.com/gta-6-vice-city-flamingos-collectible-card-locations/
+- https://www.noobfeed.com/articles/gta-6-all-vice-city-flamingos-collectible-card-locations
+
+### veh-20 to veh-23 (Randy's Wish List, cars 19–22)
+AlcastHQ and KeenGamer both say 22 cars and list the same four missing from ours; GTABoss names all four (Neon crossed off, no spot) and confirms Waxman Island / Leaf Links / Dalton Island for the other three.
+- veh-20 Pfister Neon: Ocean View Poolside Bar, Ocean Beach (AlcastHQ, KeenGamer); Capri driveways as alternative (both).
+- veh-21 Invetero Coquette D10: western docks of Waxman Island (AlcastHQ, KeenGamer, GTABoss); red container detail from KeenGamer.
+- veh-22 Declasse '64 Mamba GT: guarded Leaf Links mansion, side job ¡Dale Mamba! (all three).
+- veh-23 Truffade Thrax: Dalton Island Club car park, side job Mansion Thrax (all three).
+- https://alcasthq.com/?p=89035
+- https://www.keengamer.com/articles/guides/gta-6-all-randys-wish-list-car-locations-and-rewards/
+- https://www.gtaboss.gg/gta-6/guides/gta-6-randys-wish-list
+
+### act-373 Pool opponent: The Rusty Anchor (new) and act-57, act-58, act-60, act-62 (spots/counties)
+PowerPyx, games.gg and TheGamesWiki all list 7 opponents including The Rusty Anchor (Key Lento, Chapter 1 story table; opponent not always present). FinalBoss lists the other 6. Kowaachobee (act-62): Buckskin Swamp off the highway, west side – all four; Kelly County per PowerPyx and TheGamesWiki. Skeeter's: south edge of Hamlet, Vice-Dale (PowerPyx, TheGamesWiki). Zotico's: west edge of Balsero, Vice-Dale (TheGamesWiki; PowerPyx just "Vice City"; FinalBoss). Jacob's Tavern: east Millport by the Pay 'n' Spray, Lummox County (PowerPyx, TheGamesWiki, FinalBoss).
+- https://powerpyx.com/gta-6-all-pool-opponent-locations
+- https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-play-pool-and-find-opponents/
+- https://thegameswiki.com/gta6/wiki/pool-locations-and-opponents
+- https://finalboss.io/gta-6-golf-mini-golf-locations
+
+### act-54 (county only)
+Added "Kelly County" to King Gator Adventure Golf – Buckskin Swamp is Kelly County on PowerPyx/TheGamesWiki pool pages and in 13 existing entries.
+
+### act-92 Video game: Bang For Your Buck
+Cabinet outside Bargain World clothing store, Port Gellhorn – PowerPyx, games.gg, The Click and MagicGameWorld agree. Other cabinets not listed with exact spots.
+- https://powerpyx.com/gta-6-all-video-game-locations
+- https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-arcade-video-games-locations/
+- https://www.theclick.gg/?p=120095
+
+### Notice
+Headline "Last trading card found, 4 more cars".
+
+### Not added / to check
+- Arcade cabinets: The Click names areas (Millport, Draper Island diner, Ambrosia, Hamlet, Watson Bay, Key Lento…) and cites GTABase's map of 31 machines (15 Bang For Your Buck, 16 Street Trash III); Dexerto's table hides most rows. No exact spots matched – not added. The Click's claim of a public Street Trash III cabinet (Ramon's Groceries, Hamlet) conflicts with other pages.
+- Story mission map regions still unconfirmed (all 91).

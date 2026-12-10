@@ -231,8 +231,8 @@
     <div class="upd" id="updBanner">
       <svg viewBox="0 0 54 34" aria-hidden="true"><rect width="54" height="34" rx="6" fill="#123c47"/><path d="M11 28a16 16 0 0 1 32 0z" fill="#ff4f87"/><rect x="9" y="20" width="36" height="2" fill="#123c47"/><rect x="9" y="24" width="36" height="2.5" fill="#123c47"/><rect x="4" y="28" width="46" height="3" rx="1.5" fill="#1f8f8a"/></svg>
       <div>
-        <b id="updateHeadline">45 more Cocaine Flamingos located</b>
-        <div class="notice" id="notice">Updated 9 December 2026: 45 more Cocaine Flamingo spots added across Vice City, Hamlet, Southside, Ambrosia, Watson Bay, Grassrivers, Waning Sands and Bonanza, so the flamingo list now has an entry for every one of the 125. We also located four more trading cards (Diddler and The Ratster in Maroon, plus two Right Wing cards) – only one card is left to find.</div>
+        <b id="updateHeadline">Last trading card found, 4 more cars</b>
+        <div class="notice" id="notice">Updated 10 December 2026: the final trading card (Ulysses Whitlock, Bronze) is now located, so every card in all 18 sets has a spot. We also added the last four cars on Randy's Wish List (22 in total), a seventh pool opponent at The Rusty Anchor with exact spots for the others, and a Bang For Your Buck arcade cabinet in Port Gellhorn.</div>
       </div>
     </div>
   </div>
@@ -1224,7 +1224,8 @@ const CATEGORIES = [
     { id:"col-739", name:"The Legends of Ratface card: Diddler (Maroon)", region:"Leonida", note:"Cornfield east of Capri, Mariana County \u2013 on the wall of the watchtower in the corn maze" },
     { id:"col-740", name:"The Legends of Ratface card: The Ratster (Maroon)", region:"Leonida", note:"East Lummox County, just east of Lake Tallaloko \u2013 in the drainage/water-works maintenance building by the runoff" },
     { id:"col-741", name:"Right Wing: America's Hero card: Right Wing Monster Truck (White)", region:"Leonida", note:"Bluegrass, Vice-Dale County \u2013 on the sofa on a house's front patio in the north of Bluegrass" },
-    { id:"col-742", name:"Right Wing: America's Hero card: Right Wing vs Left Wing (Blue)", region:"Leonida", note:"Watson Bay, Mariana County \u2013 on a barrel at the back of Beachie's Bar" }
+    { id:"col-742", name:"Right Wing: America's Hero card: Right Wing vs Left Wing (Blue)", region:"Leonida", note:"Watson Bay, Mariana County \u2013 on a barrel at the back of Beachie's Bar" },
+    { id:"col-743", name:"Vice City Flamingos card: Ulysses Whitlock (Bronze)", region:"Leonida", note:"Capri, Mariana County \u2013 pinned to the noticeboard in the little storeroom squeezed between Nola and Oscar's Seafood on Beacon Circle" }
   ] },
   { key:"vehicles",     title:"Vehicles",              items: [
     { id:"veh-01", name:"Granforma Zorrusso", region:"Leonida", note:"Randy's Wish List \u2013 given to you during the Chapter 3 mission Clonin' Keys, Makin' GS" },
@@ -1245,7 +1246,11 @@ const CATEGORIES = [
     { id:"veh-16", name:"Gallivanter Baller ST-D", region:"Leonida", note:"Randy's Wish List (from Chapter 3) \u2013 driveways of the wealthy homes in Capri" },
     { id:"veh-17", name:"Vehicle scans (base models)", region:"Leonida", note:"277 base models to scan (200 count for 100%); standout vehicles don't count" },
     { id:"veh-18", name:"Grotti Carbonizzare", region:"Leonida", note:"Randy's Wish List (from Chapter 3) \u2013 car parks around North Capri" },
-    { id:"veh-19", name:"Ubermacht Cypher", region:"Leonida", note:"Randy's Wish List (from Chapter 3) \u2013 outside the Cirque de Cuisine restaurant, Ocean Beach" }
+    { id:"veh-19", name:"Ubermacht Cypher", region:"Leonida", note:"Randy's Wish List (from Chapter 3) \u2013 outside the Cirque de Cuisine restaurant, Ocean Beach" },
+    { id:"veh-20", name:"Pfister Neon", region:"Leonida", note:"Randy's Wish List (added later) \u2013 Ocean View Poolside Bar, Ocean Beach, Vice Beach; can also turn up at the big houses in Capri" },
+    { id:"veh-21", name:"Invetero Coquette D10", region:"Leonida", note:"Randy's Wish List (added later, Randy sends a tip) \u2013 western docks of Waxman Island, by a red shipping container" },
+    { id:"veh-22", name:"Declasse '64 Mamba GT", region:"Leonida", note:"Randy's Wish List \u2013 side job \u00a1Dale Mamba!: steal it from a guarded mansion in Leaf Links, Vice Beach" },
+    { id:"veh-23", name:"Truffade Thrax", region:"Leonida", note:"Randy's Wish List (last car) \u2013 side job Mansion Thrax: car park by the Dalton Island Club, Dalton Island, Vice Beach" }
   ] },
   { key:"properties",   title:"Properties & Businesses", items: [
     { id:"pro-01", name:"Mitchel Auto Center", region:"Leonida", note:"Garage, 1 space \u2013 $4,000 \u2013 central Kelly County, east of Port Gellhorn" },
@@ -1315,15 +1320,15 @@ const CATEGORIES = [
     { id:"act-51", name:"Payday loan: Payday Loans Store (Rockridge)", region:"Leonida", note:"Vice-Dale County \u2013 $5,000\u2013$15,000 \u2013 unlocks after Credit Check (Chapter 3)" },
     { id:"act-52", name:"Payday loan: Quick Buck (La Perle)", region:"Leonida", note:"Vice-Dale County \u2013 $5,000\u2013$15,000 \u2013 unlocks after Credit Check (Chapter 3)" },
     { id:"act-53", name:"Payday loan: Cash Flow", region:"Leonida", note:"Kelly County \u2013 $2,000\u2013$10,000 \u2013 unlocks after Credit Check (Chapter 3)" },
-    { id:"act-54", name:"Mini golf: King Gator Adventure Golf", region:"Leonida", note:"Course at Buckskin Swamp" },
+    { id:"act-54", name:"Mini golf: King Gator Adventure Golf", region:"Leonida", note:"Course at Buckskin Swamp, Kelly County" },
     { id:"act-55", name:"Mini golf: Frontier Adventure Golf", region:"Leonida", note:"Course at Waning Sands, Leonard County" },
     { id:"act-56", name:"Mini golf: Dino Golf Challenge", region:"Leonida", note:"Course at Frogswater, Kelly County" },
-    { id:"act-57", name:"Pool opponent: Skeeter's", region:"Leonida", note:"Bar in Hamlet" },
-    { id:"act-58", name:"Pool opponent: Zotico's", region:"Vice City", note:"Bar in Balsero" },
+    { id:"act-57", name:"Pool opponent: Skeeter's", region:"Leonida", note:"Hamlet, Vice-Dale County \u2013 bar on the south edge of town" },
+    { id:"act-58", name:"Pool opponent: Zotico's", region:"Vice City", note:"Balsero, Vice-Dale County \u2013 bar on the western edge of Balsero" },
     { id:"act-59", name:"Pool opponent: The Thirsty Wolf", region:"Leonida", note:"Bar in Belville, Leonard County" },
-    { id:"act-60", name:"Pool opponent: Jacob's Tavern", region:"Leonida", note:"Tavern in Milport" },
+    { id:"act-60", name:"Pool opponent: Jacob's Tavern", region:"Leonida", note:"Millport, Lummox County \u2013 tavern on the east side, next to the Pay 'n' Spray" },
     { id:"act-61", name:"Pool opponent: Delights Cabaret", region:"Port Gellhorn", note:"Cabaret club in Port Gellhorn" },
-    { id:"act-62", name:"Pool opponent: Kowaachobee Cafe & Bar", region:"Leonida", note:"Exact spot to be confirmed – the 7th opponent hasn't been found yet" },
+    { id:"act-62", name:"Pool opponent: Kowaachobee Cafe & Bar", region:"Leonida", note:"Buckskin Swamp, Kelly County \u2013 cafe just off the highway through the swamp; table on the west side" },
     { id:"act-63", name:"Race Challenge: Ambrosia Raceway Trial", region:"Ambrosia", note:"Time trial at Ambrosia Raceway \u2013 aim for gold" },
     { id:"act-64", name:"Race Challenge: Hamlet BMX Stunt Run", region:"Leonida", note:"Scored BMX stunt run in Hamlet \u2013 aim for gold" },
     { id:"act-65", name:"Race Challenge: Boone Speedway Trial", region:"Leonida", note:"Time trial at Boone Speedway \u2013 aim for gold" },
@@ -1353,7 +1358,7 @@ const CATEGORIES = [
     { id:"act-89", name:"Video game: Tenebrae Lux", region:"Leonida", note:"Played on the games console at home" },
     { id:"act-90", name:"Video game: Street Trash 3: Dezombifier", region:"Leonida", note:"Played on the games console at home" },
     { id:"act-91", name:"Video game: Time Jackers Rewind", region:"Leonida", note:"Played on the games console at home" },
-    { id:"act-92", name:"Video game: Bang For Your Buck", region:"Leonida", note:"Arcade cabinet game \u2013 cabinet spots to be confirmed" },
+    { id:"act-92", name:"Video game: Bang For Your Buck", region:"Leonida", note:"Arcade cabinets around Leonida \u2013 one stands outside the Bargain World clothing store, Port Gellhorn, Kelly County" },
     { id:"act-93", name:"Shooting range: 3-Point", region:"Vice City", note:"Griffin Shooting Range, north-west Vice City \u2013 3 gold medals to earn" },
     { id:"act-94", name:"Shooting range: Hook", region:"Vice City", note:"Griffin Shooting Range, north-west Vice City \u2013 3 gold medals to earn" },
     { id:"act-95", name:"Shooting range: Loop", region:"Vice City", note:"Griffin Shooting Range, north-west Vice City \u2013 3 gold medals to earn" },
@@ -1633,7 +1638,8 @@ const CATEGORIES = [
     { id:"act-369", name:"Stunt jump: US Route 628", region:"Leonida", note:"One of the 130 stunt jumps \u2013 Lummox County" },
     { id:"act-370", name:"Stunt jump: Moreau Broken Bridge", region:"Leonida", note:"One of the 130 stunt jumps \u2013 Lummox County" },
     { id:"act-371", name:"Stunt jump: Bonanza Harbor", region:"Leonida", note:"One of the 130 stunt jumps \u2013 Lummox County" },
-    { id:"act-372", name:"Stunt jump: Macalister Gold Mine", region:"Leonida", note:"One of the 130 stunt jumps \u2013 Lummox County" }
+    { id:"act-372", name:"Stunt jump: Macalister Gold Mine", region:"Leonida", note:"One of the 130 stunt jumps \u2013 Lummox County" },
+    { id:"act-373", name:"Pool opponent: The Rusty Anchor", region:"Leonida", note:"Key Lento, Mariana County \u2013 the bar table from the Chapter 1 story; the opponent isn't always there, so come back later" }
   ] },
   { key:"trophies",     title:"Trophies",              items: [
     { id:"tro-01", name:"Vice Got a Price!", region:"Leonida", note:"Platinum \u2013 unlock every other trophy" },
