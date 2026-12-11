@@ -1199,3 +1199,35 @@ Headline "Last trading card found, 4 more cars".
 ### Not added / to check
 - Arcade cabinets: The Click names areas (Millport, Draper Island diner, Ambrosia, Hamlet, Watson Bay, Key Lento…) and cites GTABase's map of 31 machines (15 Bang For Your Buck, 16 Street Trash III); Dexerto's table hides most rows. No exact spots matched – not added. The Click's claim of a public Street Trash III cabinet (Ramon's Groceries, Hamlet) conflicts with other pages.
 - Story mission map regions still unconfirmed (all 91).
+
+## 2026-12-11 run
+
+### col-744 to col-758 Bret's Target Decks (15) and col-29 note
+Animals per deck agree on PowerPyx, xboxplay.games and gta.wiki (wiki names 6 decks only but lists every animal); deck names from PowerPyx + xboxplay (deck 1 "Venison" per PowerPyx + gta.wiki; xboxplay's "Venom" outvoted). Unlock after Chapter 2 "Veteran Hunted", Jason only, one deck at a time: all pages. Raccoon/opossum at night: PowerPyx + xboxplay. SMS-01 after deck 9: PowerPyx + gta.wiki. Karin Rebel after deck 15: PowerPyx, xboxplay, gta.wiki.
+- Locations only where two agree: deck 3 Buckskin Swamp (xboxplay; The Droid Guy citing Push Square; PowerPyx "swamp areas"); deck 12 Gullet Marsh / Pelican River (PowerPyx, xboxplay); deck 13 Belpoint Island (all); deck 14 north of Belville (PowerPyx, gta.wiki, xboxplay NW Belville); deck 15 near Emerald Springs (PowerPyx, xboxplay; gta.wiki's Howe Dairy outvoted). Counties from existing tracker entries.
+- https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/
+- https://xboxplay.games/gta-6/gta-6-all-15-target-decks-bret-vogel-locations-reward-77719
+- https://gta.wiki/wiki/Bret%27s_Hunting_Decks
+- https://thedroidguy.com/gta-6-brets-target-decks-1303885
+
+### col-759 to col-771 Magazines, books & comics (13 of 27)
+Titles have several copies; one spot per title where two pages agree. Games.gg and FinalBoss look derived from each other, so each needed PowerPyx or gta.wiki as well.
+- col-759 Orca, col-768 Ashes of Glory, col-770 (2nd copy) Lethal By Design: Jason's house in Chapter 1 – games.gg/FinalBoss + gta.wiki; other copies on PowerPyx and gta.wiki, so not flagged missable. col-770 main spot (Ocean Beach 3rd floor): PowerPyx + gta.wiki.
+- col-760 Remote Strike (Ajax Gym trauma room, Ch4): games.gg/FinalBoss + gta.wiki.
+- col-761 RX Men: PowerPyx, games.gg, FinalBoss, gta.wiki. col-762 Off the Hook (Key Lento 247 rack): PowerPyx + gta.wiki.
+- col-763 BOMBAZO! (Ron Stop'n'Snack, Washington Beach): games.gg/FinalBoss + gta.wiki.
+- col-764 Law and Litigation (Hamlet apartment): PowerPyx + gta.wiki.
+- col-765 Two Pricks in the Bush, col-766 Passion B.C. (Bayside apartment until end of Ch3): games.gg/FinalBoss + gta.wiki. PowerPyx gives other copies, so not flagged missable.
+- col-767 Ratface (Little Cuba Ron Stop'n'Snack): PowerPyx + gta.wiki. col-769 Children of Wizard Wang (Dr Froogal, Stockyard): PowerPyx + gta.wiki. col-771 The Johnsons (Alpha store, Gellhorn): PowerPyx + games.gg/FinalBoss.
+- https://powerpyx.com/gta-6-all-magazines-books-comics-locations
+- https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-magazines-books-comics-locations/
+- https://gta.wiki/w/Magazines%2C_Books_%26_Comics
+- https://finalboss.io/gta-6-magazine-book-comic-locations
+
+### Notice
+Headline "Bret's 15 hunts and 13 magazine spots".
+
+### Not added / to check
+- Magazines with conflicting spots on every page: Dicked Down in Deep Space, Special Friends Force, Body Copy, Driveshaft, PÊCHE, High Rollerz, Lights Camera Affirmative Action, Endowed, Help Me Help You Help Me, 11:59, Foiled (gta.wiki member says missable after the Cellerica missions – unconfirmed), Manly Gaze, The Cowboy's Prayer is to Die Young, Trigger Happy.
+- Target deck cash rewards: PowerPyx only (The Droid Guy copies it). Locations for decks 1, 2, 4–11: sources disagree or are vague.
+- Patches: 8 Dec hotfix (930.087.001) is fixes only – no new content.

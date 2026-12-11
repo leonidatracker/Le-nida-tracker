@@ -232,8 +232,8 @@
     <div class="upd" id="updBanner">
       <svg viewBox="0 0 54 34" aria-hidden="true"><rect width="54" height="34" rx="6" fill="#123c47"/><path d="M11 28a16 16 0 0 1 32 0z" fill="#ff4f87"/><rect x="9" y="20" width="36" height="2" fill="#123c47"/><rect x="9" y="24" width="36" height="2.5" fill="#123c47"/><rect x="4" y="28" width="46" height="3" rx="1.5" fill="#1f8f8a"/></svg>
       <div>
-        <b id="updateHeadline">Last trading card found, 4 more cars</b>
-        <div class="notice" id="notice">Updated 10 December 2026: the final trading card (Ulysses Whitlock, Bronze) is now located, so every card in all 18 sets has a spot. We also added the last four cars on Randy's Wish List (22 in total), a seventh pool opponent at The Rusty Anchor with exact spots for the others, and a Bang For Your Buck arcade cabinet in Port Gellhorn.</div>
+        <b id="updateHeadline">Bret's 15 hunts and 13 magazine spots</b>
+        <div class="notice" id="notice">Updated 11 December 2026: all 15 of Bret's Target Decks now have their own entries, with the animals each hunt needs and spots for the three unique Snapmatic animals. We also added confirmed spots for 13 of the 27 magazines, books and comics, including the copies in Jason's house and the Bayside apartment that are only there for part of the story.</div>
       </div>
     </div>
   </div>
@@ -513,7 +513,7 @@ const CATEGORIES = [
     { id:"col-26", name:"WAiNK Curiosities", region:"Leonida", note:"35 to scan \u2013 locations to follow" },
     { id:"col-27", name:"WAiNK Sculptures", region:"Leonida", note:"23 to scan \u2013 locations to follow" },
     { id:"col-28", name:"Kenton's treasure sets", region:"Leonida", note:"7 treasure sets \u2013 5 shipwrecks plus 2 open-water dive sites, 41 treasures (5 sets count for 100%; all 7 needed for every Underwater Discovery)" },
-    { id:"col-29", name:"Bret's Target Decks", region:"Leonida", note:"15 to collect" },
+    { id:"col-29", name:"Bret's Target Decks", region:"Leonida", note:"15 to collect \u2013 unlock after the Chapter 2 mission Veteran Hunted (Jason only); each deck has its own entry" },
     { id:"col-30", name:"Standard issue weapons", region:"Leonida", note:"66 to collect (50 count for 100%)" },
     { id:"col-31", name:"Animals studied", region:"Leonida", note:"255 species (100 count for 100%)" },
     { id:"col-32", name:"Book Swap: The Wizard's Ruin: Loud Clap of the Night", region:"Leonida", note:"Watson Bay, Mariana County" },
@@ -1227,7 +1227,35 @@ const CATEGORIES = [
     { id:"col-740", name:"The Legends of Ratface card: The Ratster (Maroon)", region:"Leonida", note:"East Lummox County, just east of Lake Tallaloko \u2013 in the drainage/water-works maintenance building by the runoff" },
     { id:"col-741", name:"Right Wing: America's Hero card: Right Wing Monster Truck (White)", region:"Leonida", note:"Bluegrass, Vice-Dale County \u2013 on the sofa on a house's front patio in the north of Bluegrass" },
     { id:"col-742", name:"Right Wing: America's Hero card: Right Wing vs Left Wing (Blue)", region:"Leonida", note:"Watson Bay, Mariana County \u2013 on a barrel at the back of Beachie's Bar" },
-    { id:"col-743", name:"Vice City Flamingos card: Ulysses Whitlock (Bronze)", region:"Leonida", note:"Capri, Mariana County \u2013 pinned to the noticeboard in the little storeroom squeezed between Nola and Oscar's Seafood on Beacon Circle" }
+    { id:"col-743", name:"Vice City Flamingos card: Ulysses Whitlock (Bronze)", region:"Leonida", note:"Capri, Mariana County \u2013 pinned to the noticeboard in the little storeroom squeezed between Nola and Oscar's Seafood on Beacon Circle" },
+    { id:"col-744", name:"Target deck 1: Adrenal Glands and Venison", region:"Leonida", note:"Bret's first hunt: a whitetail doe and a whitetail buck. The decks unlock after the Chapter 2 mission Veteran Hunted (Jason only) and arrive one at a time" },
+    { id:"col-745", name:"Target deck 2: Hog Endocrine Glands", region:"Leonida", note:"Bret's hunt: a Leonida wild white tom, an eastern spotted skunk and a wild boar" },
+    { id:"col-746", name:"Target deck 3: Cane Toad Venom Glands", region:"Leonida", note:"Bret's hunt: a cane toad, a nutria and a Nile monitor \u2013 swamp animals, found around Buckskin Swamp, Kelly County" },
+    { id:"col-747", name:"Target deck 4: Rattlesnake Venom and an Armadillo Shell", region:"Leonida", note:"Bret's hunt: a golden fox, an eastern diamondback rattlesnake and a nine-banded armadillo" },
+    { id:"col-748", name:"Target deck 5: Black Fur and Predator Glands", region:"Leonida", note:"Bret's hunt: a northern black coyote, a black fox and a Leonida black panther" },
+    { id:"col-749", name:"Target deck 6: Crocodile Meat and Cottonmouth Glands", region:"Leonida", note:"Bret's hunt: an American crocodile, a Leonida cottonmouth and a marsh rabbit" },
+    { id:"col-750", name:"Target deck 7: White Fur and Feathers", region:"Leonida", note:"Bret's hunt: a northern albino raccoon (only out at night), a Canada goose and a North American white river otter" },
+    { id:"col-751", name:"Target deck 8: Boar Meat and Bear Meat", region:"Leonida", note:"Bret's hunt: a Gloriana opossum (comes out at night), a spotted wild boar and an American black bear" },
+    { id:"col-752", name:"Target deck 9: Turtle Shells and Iguana Genes", region:"Leonida", note:"Bret's hunt: a Gulf Coast box turtle, a blue axanthic iguana and a Leonida black bobcat \u2013 finishing it brings the SMS-01 rifle" },
+    { id:"col-753", name:"Target deck 10: Musk Glands and Gator Skin", region:"Leonida", note:"Bret's hunt: a round-tailed muskrat, a mosaic mottled duck and an albino American alligator" },
+    { id:"col-754", name:"Target deck 11: Iguana Glands and Turtle Meat", region:"Leonida", note:"Bret's hunt: a super red iguana, a softshell turtle and a piebald whitetail buck" },
+    { id:"col-755", name:"Target deck 12: Rare Pelts and Rarer Glands", region:"Leonida", note:"Bret's hunt: a northern silver coyote, a soot-spotted cottontail rabbit and an albino spectacled caiman \u2013 look around Gullet Marsh and the Pelican River" },
+    { id:"col-756", name:"Target deck 13: Snapmatic Panther", region:"Leonida", note:"Belpoint, Mariana County \u2013 Bret's unique panther, on Belpoint Island west of Capri (boat or helicopter)" },
+    { id:"col-757", name:"Target deck 14: Snapmatic Coyote", region:"Leonida", note:"Belville, Leonard County \u2013 Bret's unique coyote, in the fields north of Belville" },
+    { id:"col-758", name:"Target deck 15: Snapmatic White Fox", region:"Leonida", note:"Emerald Springs, Kelly County \u2013 Bret's unique white fox, near Emerald Springs; the last deck, rewarded with Bret's Karin Rebel truck" },
+    { id:"col-759", name:"Reading: Orca: A Whole Different Animal", region:"Leonida", note:"Key Lento, Mariana County \u2013 living room of Jason's house during Chapter 1; other copies turn up later in the game" },
+    { id:"col-760", name:"Reading: Remote Strike", region:"Vice City", note:"Washington Beach, Vice-Dale County \u2013 trauma room of the Ajax Gym, reachable from Chapter 4" },
+    { id:"col-761", name:"Reading: RX Men", region:"Leonida", note:"Key Lento, Mariana County \u2013 magazine rack in the Key Lento 247 store" },
+    { id:"col-762", name:"Reading: Off the Hook", region:"Leonida", note:"Key Lento, Mariana County \u2013 magazine rack in the Key Lento 247 store" },
+    { id:"col-763", name:"Reading: BOMBAZO!", region:"Vice City", note:"Washington Beach, Vice-Dale County \u2013 magazine rack in Ron Stop'n'Snack" },
+    { id:"col-764", name:"Reading: Law and Litigation in Leonida", region:"Leonida", note:"Hamlet, Vice-Dale County \u2013 coffee table in a messy apartment one floor up (first on the left), in the block west of Mariana's Cafeteria" },
+    { id:"col-765", name:"Reading: Two Pricks in the Bush", region:"Vice City", note:"Vice City \u2013 table in front of the TV in the Bayside apartment; that copy is only there until the end of Chapter 3" },
+    { id:"col-766", name:"Reading: Passion B.C.", region:"Vice City", note:"Vice City \u2013 beside the bath in the Bayside apartment; that copy is only there until the end of Chapter 3" },
+    { id:"col-767", name:"Reading: Ratface", region:"Vice City", note:"Little Cuba, Vice City \u2013 magazine rack in Ron Stop'n'Snack" },
+    { id:"col-768", name:"Reading: Ashes of Glory", region:"Leonida", note:"Key Lento, Mariana County \u2013 by the bed in Jason's house during Chapter 1; other copies turn up later in the game" },
+    { id:"col-769", name:"Reading: Children of Wizard Wang", region:"Vice City", note:"Stockyard, Vice-Dale County \u2013 table at the back of the Dr Froogal clothing store" },
+    { id:"col-770", name:"Reading: Lethal By Design", region:"Vice City", note:"Ocean Beach, Vice-Dale County \u2013 third-floor apartment in the square block north of the park (another copy sits in Jason's house in Chapter 1)" },
+    { id:"col-771", name:"Reading: The Johnsons", region:"Port Gellhorn", note:"Gellhorn, Kelly County \u2013 magazine rack at the Alpha store" }
   ] },
   { key:"vehicles",     title:"Vehicles",              items: [
     { id:"veh-01", name:"Granforma Zorrusso", region:"Leonida", note:"Randy's Wish List \u2013 given to you during the Chapter 3 mission Clonin' Keys, Makin' GS" },
