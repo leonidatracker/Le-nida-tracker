@@ -1231,3 +1231,21 @@ Headline "Bret's 15 hunts and 13 magazine spots".
 - Magazines with conflicting spots on every page: Dicked Down in Deep Space, Special Friends Force, Body Copy, Driveshaft, PÊCHE, High Rollerz, Lights Camera Affirmative Action, Endowed, Help Me Help You Help Me, 11:59, Foiled (gta.wiki member says missable after the Cellerica missions – unconfirmed), Manly Gaze, The Cowboy's Prayer is to Die Young, Trigger Happy.
 - Target deck cash rewards: PowerPyx only (The Droid Guy copies it). Locations for decks 1, 2, 4–11: sources disagree or are vague.
 - Patches: 8 Dec hotfix (930.087.001) is fixes only – no new content.
+
+## 2026-12-12 run
+
+### col-772 to col-798 Underwater discoveries (27) and col-23 note
+All 33 names agree on PowerPyx (county headings only, 25 Nov), The Click (8 Dec), Gfinity (8 Dec) and NeonLightsMedia (10 Dec; same groupings and wording as The Click, so possibly derived from it). The 6 Kenton wrecks (col-54 to col-59) are among the 33, so only the other 27 were added. Counties: PowerPyx + The Click (29 Mariana, BURG 3 and Selfie Circle Kelly, Kraken Vice-Dale, BURG 2 Leonard). Spots only where The Click and Gfinity agree; where they differ only the shared part is used (Wrecked Galleon "far south", Coral Farm/Downed Private Jet "south of Mile Zero", Sailboat Wreck, Sunken Fighter Plane, Capri Sound Carcass). Underwater Hotel and Trolley Car Reefs: The Click and Gfinity give different spots – county only. Selfie Circle: Gfinity says Vice-Dale off Vice Beach; PowerPyx, The Click and Neon say Kelly County near Wild Hog Point – the latter used. Yellow surface platforms for BURG 1/2/4: The Click + Gfinity. col-23: all 33 needed for 100% (PowerPyx, The Click); dives after Island Dreams (Gfinity, FinalBoss, The Click).
+- https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+- https://www.theclick.gg/gta-6-underwater-discoveries-locations/
+- https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide
+- https://www.neonlightsmedia.com/blog/gta-6-underwater-discoveries
+- https://finalboss.io/gta-6-kenton-underwater-discoveries (mechanics only; lists 6 wrecks)
+
+### Notice
+Headline "All 33 underwater discoveries listed".
+
+### Not added / to check
+- The Click says the Underwater Discoveries challenge needs 25 – single source.
+- Underwater discoveries aren't a map group (map code not touched), so they show on the checklist only.
+- Remaining magazines (14 of 27), arcade cabinets and story mission regions not re-checked this run.
