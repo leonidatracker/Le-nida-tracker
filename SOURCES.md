@@ -1249,3 +1249,24 @@ Headline "All 33 underwater discoveries listed".
 - The Click says the Underwater Discoveries challenge needs 25 – single source.
 - Underwater discoveries aren't a map group (map code not touched), so they show on the checklist only.
 - Remaining magazines (14 of 27), arcade cabinets and story mission regions not re-checked this run.
+
+## 2026-12-13 run
+
+### col-799 to col-832 Luxury watches (34) and col-24 note
+Total of 34 agrees on KeenGamer (8 Dec), Beebom (3 Dec), GameBoost (10 Dec), Stealthy Gaming (5 Dec) and thegameswiki (7 Dec); Dexerto's "33 so far" (map only, no text) outvoted. Each spot needed KeenGamer or Beebom plus GameBoost or thegameswiki (Stealthy partly cites Beebom, so not counted alone). Wearer (Jason/Lucia) only where two agree; left out for the Octane 'Elite' (Lucia on KeenGamer, Jason elsewhere). Where pages use different colour names for the same watch, the item is named by model plus place (Dalton Island, VCIA, Kamar Devon, Catalan Key, VR gamer's house). Key Valuable / illegal-op links: KeenGamer, GameBoost, thegameswiki. Belpoint yacht code 731997: KeenGamer + Beebom. Millport container needs the Cut-Off Tool from Chapter 3: KeenGamer, Beebom, Stealthy. Halifax alternative for the Octane 'Elite' (Dubious Provenance): KeenGamer + Beebom. Ambrosia VR gamer's house: thegameswiki + GameBoost + KeenGamer (which also gives Key Lento as an alternate spawn, with Beebom). col-24: 79 styles = 34 watches + magazine styles (thegameswiki; 79 from existing entry). Counties from existing tracker entries.
+- https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/
+- https://beebom.com/gta-6-luxury-watches-locations/
+- https://gameboost.com/blog/all-gta-6-watches-locations
+- https://stealthygaming.com/gta-6-luxury-watches/
+- https://thegameswiki.com/gta6/wiki/luxury-watches
+- https://www.dexerto.com/wikis/gta-6/watch-locations/ (count only)
+
+### Notice
+Headline "All 34 luxury watches located".
+
+### Not added / to check
+- Marbelle Hotel safe code 955214: Beebom only (Stealthy repeats it and says PowerPyx puts the code on the roof).
+- Gene encounter (col-832) may be lost with the wrong dialogue choice – KeenGamer only, so not flagged missable. Terminal E watch reachable in Doggie Bag – KeenGamer only.
+- Watches needed for 100% (GameBoost says 25 of them within 70 of 79 styles) – single source.
+- Luxury watches aren't a map group (map code not touched), so they show on the checklist only.
+- Patches: nothing new since the 8 Dec hotfix found. Magazines, arcade cabinets and mission regions not re-checked this run.

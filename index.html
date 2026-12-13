@@ -232,8 +232,8 @@
     <div class="upd" id="updBanner">
       <svg viewBox="0 0 54 34" aria-hidden="true"><rect width="54" height="34" rx="6" fill="#123c47"/><path d="M11 28a16 16 0 0 1 32 0z" fill="#ff4f87"/><rect x="9" y="20" width="36" height="2" fill="#123c47"/><rect x="9" y="24" width="36" height="2.5" fill="#123c47"/><rect x="4" y="28" width="46" height="3" rx="1.5" fill="#1f8f8a"/></svg>
       <div>
-        <b id="updateHeadline">All 33 underwater discoveries listed</b>
-        <div class="notice" id="notice">Updated 12 December 2026: every one of the 33 Underwater Discoveries is now on the checklist. 27 new entries cover the BURG facilities, sunken planes, wrecks, carcasses and reefs, with the area and county for each; the other six are Kenton's shipwrecks, which were already listed.</div>
+        <b id="updateHeadline">All 34 luxury watches located</b>
+        <div class="notice" id="notice">Updated 13 December 2026: all 34 luxury watches are now on the checklist, each with its area, county and exact spot, plus who can wear it. Eight are Key Valuables picked up during illegal operations, and finding 10 and 20 unlocks the Move Time Forward and Pause Time of Day cheats.</div>
       </div>
     </div>
   </div>
@@ -508,7 +508,7 @@ const CATEGORIES = [
     { id:"col-21", name:"Cocaine Flamingos", region:"Leonida", note:"125 to find \u2013 locations to follow" },
     { id:"col-22", name:"Unique radio playlists", region:"Leonida", note:"2 to unlock \u2013 details to follow" },
     { id:"col-23", name:"Underwater Discoveries", region:"Leonida", note:"33 to find (all 33 needed for 100%) \u2013 27 are listed as Underwater discovery items, and the other 6 are Kenton's shipwrecks. Finding one logs it; dives open up after the Chapter 1 mission Island Dreams" },
-    { id:"col-24", name:"Styles (tattoos & luxury watches)", region:"Leonida", note:"79 to collect \u2013 locations to follow" },
+    { id:"col-24", name:"Styles (tattoos & luxury watches)", region:"Leonida", note:"79 to collect \u2013 34 are luxury watches (each listed as a Luxury watch item); the rest are styles from magazines" },
     { id:"col-25", name:"WAiNK Landmarks", region:"Leonida", note:"31 to scan \u2013 locations to follow" },
     { id:"col-26", name:"WAiNK Curiosities", region:"Leonida", note:"35 to scan \u2013 locations to follow" },
     { id:"col-27", name:"WAiNK Sculptures", region:"Leonida", note:"23 to scan \u2013 locations to follow" },
@@ -1283,6 +1283,40 @@ const CATEGORIES = [
     { id:"col-796", name:"Underwater discovery: Selfie Circle", region:"Leonida", note:"Near Wild Hog Point, Kelly County" },
     { id:"col-797", name:"Underwater discovery: Kraken Sculpture", region:"Leonida", note:"Far offshore south of Gloriana Key, Vice-Dale County" },
     { id:"col-798", name:"Underwater discovery: BURG Facility 2", region:"Leonida", note:"East of Little Hardin Island, Leonard County \u2013 dive down from the yellow platform on the surface" },
+    { id:"col-799", name:"Luxury watch: Novak Laurent Alc\u00e1zar", region:"Leonida", note:"Dolphin Dr, northern Key Lento, Mariana County \u2013 bedroom of the yellow party house with lizard decorations (Lucia)" },
+    { id:"col-800", name:"Luxury watch: B&G Ark Royal Quantum (Titanium & Black)", region:"Leonida", note:"Watson Bay, Mariana County \u2013 Key Valuable on the upstairs desk by the security monitors in the La Polilla Negra safehouse (Jason)" },
+    { id:"col-801", name:"Luxury watch: Crowex Octane 'Elite'", region:"Leonida", note:"Bobcat Key, Mariana County \u2013 Key Valuable on the table in the upstairs office of Palmer Fisheries (La Polilla Negra op); Benedict Halifax can also hand it over in the Chapter 3 mission Dubious Provenance" },
+    { id:"col-802", name:"Luxury watch: B&G Ark Royal Ashore Chrono (Platinum & Blue)", region:"Leonida", note:"Ravella Dr, southern Capri, Mariana County \u2013 small round table by the window in the upstairs bedroom of a white villa (Lucia)" },
+    { id:"col-803", name:"Luxury watch: Novak Laurent Argonaut (Steel)", region:"Leonida", note:"Clovis Way, north-west Capri, Mariana County \u2013 on the master bed of the pale yellow house with a circular drive (Jason)" },
+    { id:"col-804", name:"Luxury watch: Crowex Ambassador (Platinum & Diamond)", region:"Leonida", note:"Coconut Cove Ct, western Capri, Mariana County \u2013 TV stand in the upstairs bedroom of the big white waterfront house (Jason)" },
+    { id:"col-805", name:"Luxury watch: B&G Ark Royal Ashore (White Gold & Emerald)", region:"Leonida", note:"Coconut Cove Ct, western Capri, Mariana County \u2013 bedside table upstairs in a white waterfront villa (Lucia)" },
+    { id:"col-806", name:"Luxury watch: B&G Ark Royal Ashore (Steel Blue)", region:"Leonida", note:"South end of Belpoint, Mariana County \u2013 safe inside the cabin of the capsized yacht; reach it by boat or jet ski, code 731997 (Jason)" },
+    { id:"col-807", name:"Luxury watch: Crowex Octane 'Orca'", region:"Port Gellhorn", note:"Kingpin Bowling, southern Port Gellhorn, Kelly County \u2013 Key Valuable on the small round table by the east door of the back office (Kolt & Associates op, first visited in Chapter 2) (Jason)" },
+    { id:"col-808", name:"Luxury watch: Crowex Ambassador 'Sprunk'", region:"Leonida", note:"Wooden cabin west of Lake Tallaloko, Lummox County \u2013 upstairs bedside table (Jason)" },
+    { id:"col-809", name:"Luxury watch: Novak Laurent Haute Grandeur (Platinum & Lacquered Blue)", region:"Leonida", note:"Container yard in north-east Millport, Lummox County \u2013 inside the closed container on top of a stack; needs the Cut-Off Tool from Chapter 3 and a way up (Jason)" },
+    { id:"col-810", name:"Luxury watch: B&G Ark Royal Ashore (Rose Gold & Black)", region:"Leonida", note:"Mamey Circle, southern Waning Sands, Leonard County \u2013 bedroom dresser in a white villa (Lucia)" },
+    { id:"col-811", name:"Luxury watch: B&G Ark Royal Quantum (Titanium & Blue)", region:"Vice City", note:"Delamore Dr, Leaf Links, Vice-Dale County \u2013 corner cabinet in the garage of the gated mansion (Jason)" },
+    { id:"col-812", name:"Luxury watch: Crowex Octane 'Kaleidoscope'", region:"Vice City", note:"Casanova Island by the Rialto Causeway, Vice-Dale County \u2013 round table in the upstairs bedroom of a waterfront mansion (Jason)" },
+    { id:"col-813", name:"Luxury watch: B&G Ark Royal Ashore Chrono (Rose Gold & Blue)", region:"Vice City", note:"Neptune Circle, southern Vespucci Island, Vice-Dale County \u2013 table in the upstairs bedroom of a modern white villa (Lucia)" },
+    { id:"col-814", name:"Luxury watch: Crowex Ambassador (Gold & Diamond)", region:"Vice City", note:"Neptune Circle, north-west Vespucci Island, Vice-Dale County \u2013 corner of the TV stand in the upstairs bedroom (Lucia)" },
+    { id:"col-815", name:"Luxury watch: Crowex Submerge 'Ratface'", region:"Vice City", note:"Luxx Artemis Heights, Koko Blvd, south-west Ocean Beach, Vice-Dale County \u2013 penthouse roof terrace, by the couch and shopping bags (Jason)" },
+    { id:"col-816", name:"Luxury watch: Novak Laurent Haute Grandeur (Platinum & Lacquered Green)", region:"Vice City", note:"Condatis building, Koko Blvd, Ocean Beach, Vice-Dale County \u2013 small couch on the roof terrace (Jason)" },
+    { id:"col-817", name:"Luxury watch: B&G Ark Royal Ashore (Dalton Island)", region:"Vice City", note:"South-east Dalton Island near the Catterline Residence, Vice Beach, Vice-Dale County \u2013 small clearing in the bushes by the beach (Lucia)" },
+    { id:"col-818", name:"Luxury watch: Crowex Ambassador (Rose Gold)", region:"Vice City", note:"Terminal E, Port Vice City, Vice-Dale County \u2013 table in the baggage storage room (Lucia)" },
+    { id:"col-819", name:"Luxury watch: Crowex Ambassador 'Breakfast'", region:"Vice City", note:"Abandoned Marbelle Hotel, NW 8th St, Crosstown, Vice-Dale County \u2013 safe in the back stairwell (Lucia)" },
+    { id:"col-820", name:"Luxury watch: Novak Laurent Argonaut (Rose Gold)", region:"Vice City", note:"Augie's Accounting, eastern Rockridge, Vice-Dale County \u2013 safe on a cabinet in the main office behind reception (Jason)" },
+    { id:"col-821", name:"Luxury watch: Crowex Ambassador (Gold)", region:"Vice City", note:"Casa Guardia, Little Cuba, Vice-Dale County \u2013 Key Valuable on a table on the third-floor indoor balcony, north end (Guardia Brothers op) (Lucia)" },
+    { id:"col-822", name:"Luxury watch: Novak Laurent Haute Grandeur (Yellow Gold & Opaline White)", region:"Vice City", note:"Farmacia Tu Salud, Little Cuba, Vice-Dale County \u2013 bedside safe in the apartment on the left (Jason)" },
+    { id:"col-823", name:"Luxury watch: B&G Ark Royal Ashore (White Gold & Sapphire)", region:"Vice City", note:"Saber Shipping, Balsero, Vice-Dale County \u2013 Key Valuable on the sideboard of the upstairs office, through the roof door (Guardia Brothers op) (Jason)" },
+    { id:"col-824", name:"Luxury watch: Crowex Submerge (Yellow Gold & Green)", region:"Vice City", note:"Level-Headed Machining, Balsero, Vice-Dale County \u2013 hidden in the Domestobot in the back room; use the middle-finger gesture to open it (Lucia)" },
+    { id:"col-825", name:"Luxury watch: Crowex Octane 'Midas'", region:"Vice City", note:"Leonida Carrier Warehouse, Balsero, Vice-Dale County \u2013 Key Valuable on the desk in the garage office (Lucia)" },
+    { id:"col-826", name:"Luxury watch: Crowex Octane 'Plutus'", region:"Vice City", note:"Park Apartments east of VCIA, Vice-Dale County \u2013 vanity table in a top-floor apartment bedroom (Lucia)" },
+    { id:"col-827", name:"Luxury watch: B&G Ark Royal Ashore (VCIA)", region:"Vice City", note:"VCIA main terminal, Vice-Dale County \u2013 tables in the restricted back room behind the Lost & Found counter (Jason)" },
+    { id:"col-828", name:"Luxury watch: Novak Laurent Argonaut (Kamar Devon)", region:"Vice City", note:"Kamar Devon Community Center, Southside, Vice-Dale County \u2013 Key Valuable on the table with the TV and games console (PTT Youngin$ op) (Lucia)" },
+    { id:"col-829", name:"Luxury watch: B&G Ark Royal Ashore (Rose Gold & Blue)", region:"Vice City", note:"Southside Trap House off SW 3rd Ave, Vice-Dale County \u2013 Key Valuable on the kitchen counter (PTT Youngin$ op) (Jason)" },
+    { id:"col-830", name:"Luxury watch: Novak Laurent Argonaut (Catalan Key)", region:"Vice City", note:"End of Ocean Sound Rd, southern Catalan Key, Vice-Dale County \u2013 outdoor couch on the upper pool balcony at the back of the mansion; drop down from the roof (Jason)" },
+    { id:"col-831", name:"Luxury watch: B&G Ark Royal Quantum (VR gamer's house)", region:"Ambrosia", note:"Reservoir St, eastern Ambrosia, Kelly County \u2013 safe in the hallway of the VR gamer's house; this encounter can turn up near the Key Lento marina instead (Lucia)" },
+    { id:"col-832", name:"Luxury watch: Novak Laurent Haute Grandeur (Platinum & Lacquered Red)", region:"Vice City", note:"Ocean Beach, Vice-Dale County \u2013 reward from Gene, a random encounter after midnight: drive him home and choose to cover for him (Lucia)" },
   ] },
   { key:"vehicles",     title:"Vehicles",              items: [
     { id:"veh-01", name:"Granforma Zorrusso", region:"Leonida", note:"Randy's Wish List \u2013 given to you during the Chapter 3 mission Clonin' Keys, Makin' GS" },
