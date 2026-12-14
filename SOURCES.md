@@ -1270,3 +1270,22 @@ Headline "All 34 luxury watches located".
 - Watches needed for 100% (GameBoost says 25 of them within 70 of 79 styles) – single source.
 - Luxury watches aren't a map group (map code not touched), so they show on the checklist only.
 - Patches: nothing new since the 8 Dec hotfix found. Magazines, arcade cabinets and mission regions not re-checked this run.
+
+## 2026-12-14 run
+
+### act-127 to act-150, act-154 to act-161 Smash 'n' Grab neighbourhoods (32 of 35; ids unchanged)
+Neighbourhood added to the note where two independent pages agree: KeenGamer (20 jewellery stores, 29 Nov), The Click (all 35 by neighbourhood, 6 Dec; credits PowerPyx and Mobalytics, which give county/region only, so its neighbourhoods are its own) and allthings.how (26 Nov). All three agree on Key Lento, Capri, Peacock Bay, Tequesta, Downtown (4), Decor District (3), Ocean Beach (Rococo Rich, Legendary Custom), Belville. Balsero (The Jewelry Place, Crown Jewels): KeenGamer + The Click. Pawn shops: The Click + allthings.how (Down Town Pawn: Click "Crosstown / Rockridge", allthings "Crosstown" – Crosstown used). All That Glitters / Peacock on the Downtown waterfront: KeenGamer + The Click ("Shoreline"). Skala / Kowalski: The Click + allthings say Waning Sands, KeenGamer an Evergreen mall just west of it – written as "Waning Sands area". Regions set to Vice City / Port Gellhorn / Ambrosia where Mobalytics' region table agrees and matching the tracker's existing use; counties unchanged (PowerPyx, FinalBoss, TheGamesWiki).
+- https://www.keengamer.com/articles/guides/all-20-jewelry-store-locations-in-gta-6/
+- https://www.theclick.gg/gta-6-smash-and-grab-locations/
+- https://www.theclick.gg/gta-6-pawn-shop-locations/
+- https://allthings.how/gta-6-smash-and-grab-locations/
+- https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-smash-n-grabs-map-locations
+- https://powerpyx.com/gta-6-all-smash-n-grabs-locations
+
+### Notice
+Headline "32 Smash 'n' Grab stores pinpointed".
+
+### Not added / to check
+- Akoya Jewelers (Vice Beach / Ocean Beach / Oldby Island), Marshal's (Vice Beach / Washington Beach / Oldby Island), Casa De Empeno (Ocean Beach / Vice Beach): every page differs – county only.
+- Patches: nothing since the 8 Dec update (1.003.001); all patches so far are fixes only (Insider Gaming, tbreak, gamertagmythras).
+- Magazines, arcade cabinets, unique races and story mission regions not re-checked this run.
