@@ -1289,3 +1289,12 @@ Headline "32 Smash 'n' Grab stores pinpointed".
 - Akoya Jewelers (Vice Beach / Ocean Beach / Oldby Island), Marshal's (Vice Beach / Washington Beach / Oldby Island), Casa De Empeno (Ocean Beach / Vice Beach): every page differs – county only.
 - Patches: nothing since the 8 Dec update (1.003.001); all patches so far are fixes only (Insider Gaming, tbreak, gamertagmythras).
 - Magazines, arcade cabinets, unique races and story mission regions not re-checked this run.
+
+## Cheats and trophies pages (14 Dec 2026)
+Cheat and trophy names, unlocks, codes and tiers come from the existing data (sources above). Extra claims on /gta-6-cheats/ and /gta-6-trophies/:
+- Cheats turn off trophies/achievements for the session: https://www.trueachievements.com/news/gta-6-cheat-codes · https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes · https://xboxplay.games/gta-6/gta-6-cheats-do-they-disable-trophies-achievements-77431
+- Saving blocked while a cheat is active: TrueAchievements, GTABase and xboxplay say yes; Beebom says you can still save, so the page says "most guides report".
+- Cheats only usable after the story: https://mixed-news.com/en/gta-6-cheats-finish-story-save-game-restrictions/ · https://gtaboom.com/gta-6-cheats-9nd6
+- Positive Mental Attitude possibly missable (Jason's House, Chapter 1): https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap · https://www.neonlightsmedia.com/blog/gta-6-trophy-list · https://meowdb.com/gta6/trophies (some guides say nothing is missable, so it's labelled "possibly").
+- No online trophies: PowerPyx (above) · https://alcasthq.com/gta-6-trophy-list/
+- Left unconfirmed: whether cheats affect 100% completion; whether any trophy needs a cheat (one source only); per-cheat effects beyond the cheat's name.

@@ -107,20 +107,33 @@ const PAGES = {
   },
   cheats: {
     slug: "gta-6-cheats", noun: "cheats", h1: "GTA 6 cheats and how to unlock them",
-    title: n => `GTA 6 Cheats: All ${n} Codes and How to Unlock Each One`,
-    intro: n => `All ${n} cheats in Grand Theft Auto VI, with the button code where it's been found and the challenge that unlocks each one. Cheats only work once you've finished the story, and using one turns off saving and trophies for that session.`,
+    heading: n => `GTA 6 cheats: all ${n} cheats and how to unlock them`,
+    title: n => `GTA 6 Cheats: All ${n} Cheats and How to Unlock Them`,
+    intro: n => `All ${n} cheats in Grand Theft Auto VI, grouped by type, with the button code and the challenge that unlocks each one. Cheats only work once you've finished the story, and using one turns off trophies for that session.`,
     faq: n => [
-      [`How many cheats are in GTA 6?`, `There are ${n} cheats: player, combat, vehicle spawn, world and screen-filter cheats. Each one is unlocked by its own challenge.`],
+      [`How many cheats are in GTA 6?`, `There are ${n} cheats: player, wanted level, weapon and combat, vehicle spawn, world and screen-filter cheats. Each one is unlocked by its own challenge.`],
       [`How do you enter cheats in GTA 6?`, `Finish the story first. Then press Up on the D-pad to open the phone, hold L1 (LB on Xbox), press R1 (RB), and enter the code on the D-pad.`],
-      [`Do cheats disable trophies in GTA 6?`, `Yes. Using any cheat turns off trophies, achievements and saving for that play session, so save first and reload a clean save afterwards.`],
-      [`Can you keep the money from the $250,000 cheat?`, `No. Saving is blocked while a cheat is active, so the cash never makes it into a normal save.`]
-    ]
+      [`Do cheats disable trophies in GTA 6?`, `Yes. Using any cheat turns off trophies and achievements for the rest of that play session. Most guides also report that saving is blocked until you quit, so save first and reload a clean save afterwards.`],
+      [`Do cheats affect 100% completion?`, `Unconfirmed. We haven't found two reliable sources that say whether progress made with a cheat active counts towards 100%. As saving is reported to be blocked while a cheat is on, the safe answer is to do your 100% run without cheats.`],
+      [`Do you need cheats for any trophy?`, `Unconfirmed. No trophy on our list mentions cheats, but we haven't found two sources that confirm it either way.`]
+    ],
+    head: () => `<style>${CHEAT_CSS}</style>`,
+    body: items => cheatsBody(items)
   },
   trophies: {
     slug: "gta-6-trophies", noun: "trophies", h1: "GTA 6 trophies and achievements",
-    title: n => `GTA 6 Trophy & Achievement List: All ${n} Trophies`,
-    intro: n => `The full Grand Theft Auto VI trophy and achievement list – ${n} in total, including the Platinum – with a short note on how to unlock each one. Track them in the checklist and watch your completion percentage climb.`,
-    faq: n => [[`How many trophies are in GTA 6?`, `GTA 6 has ${n} trophies on our list, including the Platinum trophy for unlocking all of the others.`]]
+    heading: n => `GTA 6 trophies: all ${n} and how to get the Platinum`,
+    title: n => `GTA 6 Trophies: All ${n} and How to Get the Platinum`,
+    intro: n => `The full Grand Theft Auto VI trophy and achievement list – all ${n}, including the Platinum – grouped by type, with what each one asks for, which checklist counts towards it, and a roadmap to the Platinum.`,
+    faq: n => [
+      [`How many trophies are in GTA 6?`, `${n} in total: ${tiers()}. On Xbox the same list is ${n} achievements.`],
+      [`Is there a Platinum trophy in GTA 6?`, `Yes – Vice Got a Price!, for unlocking every other trophy. That includes A Long Road for reaching 100% completion.`],
+      [`Are any GTA 6 trophies missable?`, `Possibly one. Most trophy guides say Positive Mental Attitude can be missed, because it needs every meditation spot and Jason's House on Key Lento is only available in Chapter 1. A few guides say nothing is missable, so do that meditation in Chapter 1 to be safe.`],
+      [`Do cheats affect trophies in GTA 6?`, `Yes. Using a cheat turns off trophies and achievements for the rest of that play session. Load a save made before the cheat, or restart the game, to earn them again.`],
+      [`Are there online trophies?`, `No. Every trophy is earned in the single-player game.`]
+    ],
+    head: () => `<style>${CHEAT_CSS}</style>`,
+    body: items => trophiesBody(items)
   }
 };
 const fallbackPage = c => ({
@@ -251,7 +264,7 @@ const THUMB_ICONS = {
   alert: '<path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17h.01"/>',
   pad: '<rect x="3" y="7" width="18" height="10" rx="5"/><path d="M8 10v4M6 12h4"/><path d="M15 11h.01M17 13h.01"/>'
 };
-const thumbIconFor = slug => [["flamingo","flamingo"],["card","card"],["bank","bank"],["stunt","stunt"],["garage","garage"],["trophy","trophy"],["mission","flag"],["beginner","tips"],["meditation","lotus"],["book","book"],["strangers","people"],["randy","car"],["100-percent","check"],["chapter-1","alert"],["cheat","pad"],["setup","pad"]].find(([k]) => slug.includes(k))?.[1] || "check";
+const thumbIconFor = slug => [["flamingo","flamingo"],["card","card"],["bank","bank"],["stunt","stunt"],["garage","garage"],["trophy","trophy"],["trophies","trophy"],["mission","flag"],["beginner","tips"],["meditation","lotus"],["book","book"],["strangers","people"],["randy","car"],["100-percent","check"],["chapter-1","alert"],["cheat","pad"],["setup","pad"]].find(([k]) => slug.includes(k))?.[1] || "check";
 function thumbSVG(icon, size = 64) {
   return `<svg class="thumb" width="${size}" height="${size}" viewBox="0 0 64 64" aria-hidden="true"><rect x="1.5" y="1.5" width="61" height="61" rx="12" fill="#ffcf3d" stroke="#123c47" stroke-width="3"/><path d="M3 30h58v20H3z" fill="#ff8a3d"/><path d="M12 50a20 20 0 0 1 40 0z" fill="#ff4f87"/><path d="M3 50h58v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6z" fill="#123c47"/><circle cx="32" cy="27" r="16" fill="#fffbf2" stroke="#123c47" stroke-width="2.5"/><g transform="translate(20 15)" fill="none" stroke="#123c47" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${THUMB_ICONS[icon] || THUMB_ICONS.check}</g></svg>`;
 }
@@ -291,7 +304,8 @@ const SHARE_JS = `document.querySelectorAll(".share-guide").forEach(b => b.addEv
   catch (e) { if (e && e.name !== "AbortError") msg.textContent = url; }
 }));`;
 // Guides shown in "Popular guides" on the homepage, in this order (missing slugs are skipped).
-const POPULAR = ["gta-6-cocaine-flamingo-locations", "gta-6-collectible-cards", "gta-6-bank-robbery-locations", "gta-6-stunt-jumps", "gta-6-garages-prices", "what-to-do-before-finishing-chapter-1-gta-6", "gta-6-beginner-tips", "gta-6-100-percent-completion-checklist"];
+const popList = sl => { const l = live.find(l => l.page.slug === sl); return l && { slug: sl, h1: l.page.heading ? l.page.heading(l.items.length) : l.page.h1, icon: thumbIconFor(sl) }; };
+const POPULAR = ["gta-6-cheats", "gta-6-trophies", "gta-6-cocaine-flamingo-locations", "gta-6-collectible-cards", "gta-6-bank-robbery-locations", "gta-6-stunt-jumps", "gta-6-garages-prices", "what-to-do-before-finishing-chapter-1-gta-6", "gta-6-beginner-tips", "gta-6-100-percent-completion-checklist"];
 
 // Anonymous visit counter (same snippet as index.html); not added to private/noindex pages
 const HIT_SNIPPET = `<script>
@@ -430,6 +444,7 @@ ${content}
   <p><b>Leonida Tracker is an unofficial fan site.</b> It isn't affiliated with, endorsed by or connected to Rockstar Games or Take-Two Interactive. Game titles and trademarks belong to their owners.</p>
   <p>Lists are compiled from multiple sources and checked before being added. Last updated ${esc(prettyDate)}.</p>
   <p>As an Amazon Associate I earn from qualifying purchases. Our visit counter uses no cookies and stores nothing personal.</p>
+  <p class="flinks"><b>Guides:</b> <a href="/gta-6-cheats/">Cheats</a> <a href="/gta-6-trophies/">Trophies</a> <a href="/gta-6-100-percent-completion-checklist/">100% checklist</a> <a href="/what-to-do-before-finishing-chapter-1-gta-6/">Missables</a> <a href="/map/">Map</a> <a href="/guides/">All guides</a></p>
   <p class="flinks"><a href="/about/">About</a> <a href="/privacy/">Privacy policy</a> <a href="/tell-us/">Contact</a></p>
 </div></footer>
 ${noindex ? "" : HIT_SNIPPET}
@@ -451,6 +466,155 @@ const faqLD = faq => faq.length ? [{
 const faqHTML = faq => faq.length ? `<section class="box faq"><h2>Quick answers</h2>${faq.map(([q, a]) => `<h3>${q}</h3><p>${a}</p>`).join("")}</section>` : "";
 
 /* ---------- 7. Category list pages ---------- */
+/* ---------- 7a. "Track it as you play" box – the same on every list and guide page ---------- */
+// t = { cat, find, href, label }: cat opens that checklist tab, find pre-fills its search box (/?find=X#cat).
+function trackHref(t) { return t.href || `/${t.find ? "?find=" + encodeURIComponent(t.find) : ""}${t.cat ? "#" + t.cat : ""}`; }
+function trackBox(t = {}) {
+  const noun = t.cat ? (PAGES[t.cat] ? PAGES[t.cat].noun : catByKey(t.cat).title.toLowerCase()) : "";
+  const label = t.label || (t.cat ? `Track ${noun} in the checklist` : "Open the tracker");
+  return `<div class="box track">
+    <h2>Track it as you play</h2>
+    <p>Tick things off in the free checklist as you go. Your progress saves on your device – no sign-up.</p>
+    <a class="cta" href="${esc(trackHref(t))}">${esc(label)}</a>
+  </div>`;
+}
+// Which checklist holds most items matching a search, so a link opens the right tab.
+function catForFind(find) {
+  let best = null, bestN = 0;
+  for (const c of CATEGORIES) { const n = realItems(c).filter(i => (i.name + " " + i.note).toLowerCase().includes(find.toLowerCase())).length; if (n > bestN) { best = c.key; bestN = n; } }
+  return best;
+}
+
+/* ---------- 7b. Cheats page body: grouped, searchable list ---------- */
+const CHEAT_CSS = `
+.fbar{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.fbar input{flex:1 1 220px;min-height:48px;padding:10px 12px;border:2px solid var(--ink);border-radius:12px;font:16px Figtree,sans-serif;background:var(--shell)}
+.chipset{display:flex;flex-wrap:wrap;gap:8px}
+.chipset button{min-height:44px;padding:8px 14px;border:2px solid var(--ink);border-radius:999px;background:var(--shell);font:700 15px Figtree,sans-serif;color:var(--ink);cursor:pointer}
+.chipset button[aria-pressed="true"]{background:var(--ink);color:var(--shell)}
+.cgroup h2{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.cgroup h2 small{font:400 15px Figtree,sans-serif;color:var(--ink-soft)}
+.cgroup>p{margin:4px 0 10px}
+.clist{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.clist li{background:var(--shell);border:2px solid var(--ink);border-radius:14px;padding:12px 14px}
+.clist .cn{font-weight:800;font-size:17px}
+.clist .cu,.clist .cc{display:block;margin-top:4px;font-size:15px;overflow-wrap:anywhere}
+.clist kbd{display:inline-block;min-width:26px;margin:2px 2px 0 0;padding:2px 6px;border:2px solid var(--ink);border-radius:6px;background:#fff;font:700 15px Figtree,sans-serif;text-align:center}
+.clist .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px;font-size:15px}
+.clist .links a{display:inline-block;padding:6px 0}
+.tier{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;font:700 12px Figtree,sans-serif;border:2px solid var(--ink);vertical-align:2px}
+.tier.Platinum{background:#e6f3f2}.tier.Gold{background:var(--sun)}.tier.Silver{background:#e8e8e8}.tier.Bronze{background:#f4c7a1}
+.flag{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;font:700 12px Figtree,sans-serif;background:#fff0b3;border:2px solid var(--ink);vertical-align:2px}
+.noresult{display:none;margin:12px 0}
+.steps{padding-left:22px}.steps li{margin:8px 0}`;
+const FILTER_JS = `(function(){
+  var q=document.getElementById("fq"),chips=document.querySelectorAll(".chipset button"),g="",none=document.getElementById("noresult");
+  function run(){var t=(q.value||"").trim().toLowerCase(),shown=0;
+    document.querySelectorAll(".cgroup").forEach(function(sec){var n=0;
+      sec.querySelectorAll("li[data-s]").forEach(function(li){var ok=(!g||sec.dataset.g===g)&&(!t||li.dataset.s.indexOf(t)>-1);li.hidden=!ok;if(ok)n++;});
+      sec.hidden=!n;shown+=n;});
+    none.style.display=shown?"none":"block";}
+  q.addEventListener("input",run);
+  chips.forEach(function(b){b.addEventListener("click",function(){g=b.dataset.g;chips.forEach(function(c){c.setAttribute("aria-pressed",c===b?"true":"false");});run();});});
+})();`;
+function filterBar(groups, placeholder) {
+  return `<div class="fbar"><input type="search" id="fq" placeholder="${esc(placeholder)}" aria-label="${esc(placeholder)}"></div>
+  <div class="chipset" role="group" aria-label="Show"><button type="button" data-g="" aria-pressed="true">All</button>${groups.map(g => `<button type="button" data-g="${g.key}" aria-pressed="false">${esc(g.title)}</button>`).join("")}</div>
+  <p class="noresult note" id="noresult">Nothing matches – try another word.</p>`;
+}
+function groupItems(items, groups) {
+  const out = groups.map(g => ({ ...g, items: [] })), other = { key: "other", title: "Other", desc: "", items: [] };
+  for (const i of items) (out.find(g => g.test(i)) || other).items.push(i);
+  return [...out, other].filter(g => g.items.length);
+}
+const CHEAT_GROUPS = [
+  { key: "wanted", title: "Wanted level", desc: "Push your wanted or heat level up.", test: i => /^Player cheat/.test(i.note) && /Wanted|Heat/.test(i.name) },
+  { key: "player", title: "Player", desc: "Money, armour, Focus and other boosts for your character.", test: i => /^Player cheat/.test(i.note) },
+  { key: "combat", title: "Weapons and combat", desc: "Ammo, explosive weapons and other combat cheats.", test: i => /^Combat cheat/.test(i.note) },
+  { key: "vehicle", title: "Vehicles", desc: "Each one spawns the vehicle it's named after.", test: i => /^Vehicle spawn/.test(i.note) },
+  { key: "world", title: "World", desc: "Time of day and weather.", test: i => /^World cheat/.test(i.note) },
+  { key: "filter", title: "Screen filters", desc: "Change how the game looks.", test: i => /^Screen filter/.test(i.note) }
+];
+function cheatsBody(items) {
+  const groups = groupItems(items, CHEAT_GROUPS);
+  const withCode = items.filter(i => i.code).length;
+  const unlockOf = i => ((/unlock:\s*(.*)$/i.exec(i.note || "") || [])[1] || "").trim();
+  return `
+  <h2>How to use cheats</h2>
+  <ol class="steps">
+    <li><b>Finish the story.</b> Cheats can't be used until the credits have rolled.</li>
+    <li><b>Unlock the cheat.</b> Each one has its own challenge, listed below. Story-only cheats unlock when you finish the story.</li>
+    <li><b>Save first.</b> A cheat turns off trophies for the rest of that session, and most guides say saving is blocked too.</li>
+    <li><b>Enter the code.</b> Press Up on the D-pad to open the phone, hold L1 (LB on Xbox), press R1 (RB), then enter the code on the D-pad.</li>
+  </ol>
+  <p>${withCode} of ${items.length} codes are confirmed. Search for a cheat or pick a type:</p>
+  ${filterBar(groups, "Search cheats, e.g. ammo or Banshee")}
+  ${groups.map(g => `<section class="cgroup" data-g="${g.key}">
+    <h2>${esc(g.title)} <small>${g.items.length} cheats</small></h2>${g.desc ? `<p>${esc(g.desc)}</p>` : ""}
+    <ul class="clist">${g.items.map(i => `<li data-s="${esc((i.name + " " + unlockOf(i)).toLowerCase())}">
+      <span class="cn">${esc(i.name)}</span>
+      <span class="cu"><b>Unlock:</b> ${esc(unlockOf(i) || "not yet confirmed")}</span>
+      <span class="cc"><b>Code:</b> ${i.code ? i.code.split(" ").map(k => `<kbd>${esc(k)}</kbd>`).join("") : "<i>not found yet</i>"}</span>
+      <span class="links"><a href="/#${i.id}">Tick it off in the tracker</a></span>
+    </li>`).join("")}</ul>
+  </section>`).join("")}
+  <h2>Cheats and the rest of the checklist</h2>
+  <p>Many cheats unlock from things you'll be doing anyway on the way to 100% – shooting range medals, challenges, stunt jumps and collectibles. Work through the <a href="/gta-6-missions/">story missions</a> first, then use the <a href="/gta-6-collectibles/">collectibles</a> and <a href="/gta-6-side-activities/">side activities</a> lists. Keep cheats away from your trophy save – see the <a href="/gta-6-trophies/">trophy list</a>.</p>
+  <script>${FILTER_JS}</script>`;
+}
+
+/* ---------- 7c. Trophies page body: grouped list + Platinum roadmap ---------- */
+const tnum = i => +i.id.replace(/\D/g, "");
+const TROPHY_GROUPS = [
+  { key: "platinum", title: "Platinum", desc: "", test: i => tnum(i) === 1 },
+  { key: "story", title: "Story", desc: "These come naturally as you play the main story.", test: i => tnum(i) >= 2 && tnum(i) <= 13 },
+  { key: "collect", title: "Collectibles and completion", desc: "The long ones. They overlap heavily with 100% completion.", test: i => [14, 28, 30, 31, 35, 42, 54].includes(tnum(i)) },
+  { key: "side", title: "Side activities and characters", desc: "Races, challenges, robberies and side characters' missions.", test: i => [15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 29, 32, 34, 39, 40, 41, 43, 46, 47, 52].includes(tnum(i)) },
+  { key: "misc", title: "Miscellaneous", desc: "One-offs – most are quick once you know what to do.", test: () => true }
+];
+// Checklist that counts towards a trophy. Only added where the trophy clearly maps to items we track.
+const TROPHY_LINKS = {
+  2: { cat: "missions" }, 3: { cat: "missions" }, 4: { cat: "missions" }, 5: { cat: "missions" }, 6: { cat: "missions" }, 7: { cat: "missions" },
+  8: { cat: "missions" }, 9: { cat: "missions" }, 10: { cat: "missions" }, 11: { cat: "missions" }, 12: { cat: "missions" }, 13: { cat: "missions" },
+  14: { href: "/", label: "The whole checklist" }, 17: { find: "Shooting Range" }, 18: { find: "Drone race" }, 25: { find: "Strangers & Freaks" },
+  28: { find: "Meditation:" }, 30: { find: "card set" }, 31: { find: "WAiNK" }, 40: { find: "Bank job" }, 43: { find: "Gang operation" }, 54: { cat: "properties" }
+};
+function trophyLink(i) {
+  const t = TROPHY_LINKS[tnum(i)]; if (!t) return "";
+  const cat = t.cat || (t.find ? catForFind(t.find) : null);
+  if (!t.href && !cat) return "";
+  const label = t.label || (t.find ? `${t.find.replace(/:$/, "")} in the ${catByKey(cat).title} checklist` : `${catByKey(cat).title} checklist`);
+  return `<a href="${esc(trackHref({ ...t, cat }))}">Counts towards it: ${esc(label)}</a>`;
+}
+function trophiesBody(items) {
+  const groups = groupItems(items, TROPHY_GROUPS);
+  const tierOf = i => ["Platinum", "Gold", "Silver", "Bronze"].find(o => (i.note || "").startsWith(o)) || "";
+  const req = i => { const r = (i.note || "").replace(/^(Platinum|Gold|Silver|Bronze)\s*[–-]\s*/, ""); return r.charAt(0).toUpperCase() + r.slice(1); };
+  const missable = i => tnum(i) === 28;
+  return `
+  <p>${esc(tiers())}. Every trophy is earned in the single-player game.</p>
+  <h2>Roadmap to the Platinum</h2>
+  <ol class="steps">
+    <li><b>Missables first.</b> In Chapter 1, meditate at Jason's House on Key Lento – it's the one spot for Positive Mental Attitude that most guides say you can miss. The <a href="/what-to-do-before-finishing-chapter-1-gta-6/">Chapter 1 guide</a> covers everything else to do before moving on.</li>
+    <li><b>Play the story.</b> ${items.filter(i => tnum(i) >= 2 && tnum(i) <= 13).length} trophies come from story missions and chapters, and many activities only open up as the story goes on.</li>
+    <li><b>Collectibles and side activities.</b> Go county by county with the <a href="/map/">map</a> – flamingos, cards, WAiNK spots, races, robberies and Strangers &amp; Freaks.</li>
+    <li><b>Clean-up.</b> Mop up the one-off trophies and whatever's left for A Long Road (100%). The tracker shows exactly what's still to do.</li>
+  </ol>
+  <p>For more detail on each stage, see the <a href="/gta-6-trophy-guide-platinum-roadmap/">full trophy guide and roadmap</a> and the <a href="/gta-6-100-percent-completion-checklist/">100% checklist guide</a>.</p>
+  <h2>All ${items.length} trophies</h2>
+  ${filterBar(groups, "Search trophies, e.g. bank or meditate")}
+  ${groups.map(g => `<section class="cgroup" data-g="${g.key}">
+    <h2>${esc(g.title)} <small>${g.items.length} ${g.items.length === 1 ? "trophy" : "trophies"}</small></h2>${g.desc ? `<p>${esc(g.desc)}</p>` : ""}
+    <ul class="clist">${g.items.map(i => `<li data-s="${esc((i.name + " " + req(i)).toLowerCase())}">
+      <span class="cn">${esc(i.name)}${tierOf(i) ? `<span class="tier ${tierOf(i)}">${tierOf(i)}</span>` : ""}${missable(i) ? '<span class="flag">Possibly missable</span>' : ""}</span>
+      <span class="cu">${esc(req(i))}</span>
+      <span class="links"><a href="/#${i.id}">Tick it off in the tracker</a>${trophyLink(i)}</span>
+    </li>`).join("")}</ul>
+  </section>`).join("")}
+  <h2>Cheats and trophies</h2>
+  <p>Using any cheat turns off trophies for the rest of that session. Keep cheats for a separate save – the <a href="/gta-6-cheats/">cheats list</a> shows what each one needs.</p>
+  <script>${FILTER_JS}</script>`;
+}
+
 function categoryPage({ cat, page, items }) {
   const n = items.length, url = `${SITE}/${page.slug}/`, faq = page.faq(n);
   const related = guides.filter(g => (g.related || []).includes(page.slug));
@@ -459,18 +623,14 @@ function categoryPage({ cat, page, items }) {
     itemListElement: items.slice(0, 200).map((i, idx) => ({ "@type": "ListItem", position: idx + 1, name: i.name }))
   }, crumbsLD(cat.title, url), ...faqLD(faq)];
   return shell({
-    slug: page.slug, title: page.title(n), description: page.intro(n).slice(0, 155), ld, ctaHash: cat.key,
+    slug: page.slug, title: page.title(n), description: page.intro(n).slice(0, 155), ld, ctaHash: cat.key, head: page.head ? page.head() : "",
     content: `
   <div class="crumbs"><a href="/">Leonida Tracker</a> › ${esc(cat.title)}</div>
-  <h1>${esc(page.h1)} (${n})</h1>
+  <h1>${esc(page.heading ? page.heading(n) : `${page.h1} (${n})`)}</h1>
   <p class="lead">${esc(page.intro(n))}</p>
   <div class="meta"><span class="pill">${n} ${esc(page.noun)}</span><span class="pill">Updated ${esc(prettyDate)}</span></div>
-  ${tableHTML(items)}
-  <div class="box">
-    <h2>Track your progress</h2>
-    <p>Tick these off as you play – your progress saves on your device, no sign-up. Filter by region, search, and hide what you've finished.</p>
-    <a class="cta" href="/#${esc(cat.key)}">Track ${esc(page.noun)}</a>
-  </div>
+  ${page.body ? page.body(items) : tableHTML(items)}
+  ${trackBox({ cat: cat.key })}
   ${related.length ? `<section class="box"><h2>Related guides</h2><div class="glist">${related.map(g => `<a href="/${g.slug}/">${thumbSVG(g.icon || thumbIconFor(g.slug), 44)}<span class="gtext"><b>${esc(g.h1)}</b><span>${esc(g.description)}</span></span></a>`).join("")}</div></section>` : ""}
   ${faqHTML(faq.map(([q, a]) => [esc(q), esc(a)]))}`
   });
@@ -514,11 +674,7 @@ function guidePage(g) {
     <span class="share-msg" aria-live="polite"></span>
   </div>
   <p class="tellus">Found a location we missed, or something that's wrong? <a href="/tell-us/?page=${encodeURIComponent(g.slug)}">Tell us</a> and we'll check it.</p>
-  <div class="box">
-    <h2>Track it as you play</h2>
-    <p>Leonida Tracker is a free GTA 6 checklist – tick things off as you go, and your progress saves on your device. No sign-up.</p>
-    <a class="cta" href="/${g.cat ? "#" + esc(g.cat) : ""}">Open the tracker</a>
-  </div>
+  ${trackBox(g.track || { cat: g.cat })}
   ${rel.length ? `<section class="box"><h2>Related</h2><div class="glist">${rel.map(r => `<a href="${r.href}">${thumbSVG(thumbIconFor(r.href), 44)}<span class="gtext"><b>${esc(r.title)}</b><span>${esc(r.sub)}</span></span></a>`).join("")}</div></section>` : ""}
   ${faqHTML(faq)}
   ${AD_SLOT("end of guide")}
@@ -551,7 +707,7 @@ const about = `
   <section class="panel" id="about">
     <h3>About this GTA 6 checklist</h3>
     <p>Leonida Tracker is a free GTA 6 100% checklist. It currently tracks ${countOf("missions")} story missions, ${countOf("trophies")} trophies, all ${countOf("cheats")} cheats and their unlock challenges, ${countOf("collectibles")} collectible entries, ${countOf("vehicles")} vehicles, ${countOf("properties")} properties and ${countOf("activities")} side activities and locations. Everything is checked against more than one source before it's added, and the lists are updated daily (last update ${esc(prettyDate)}).</p>
-    ${guides.length ? `<p style="margin-top:10px"><b>Popular guides:</b></p><div class="poplist">${POPULAR.map(sl => guides.find(g => g.slug === sl)).filter(Boolean).map(g => `<a href="/${g.slug}/">${thumbSVG(g.icon || thumbIconFor(g.slug), 40)}<span>${esc(g.h1)}</span></a>`).join("")}<a href="/guides/">${thumbSVG("check", 40)}<span>All ${guides.length} guides</span></a></div>` : ""}
+    ${guides.length ? `<p style="margin-top:10px"><b>Popular guides:</b></p><div class="poplist">${POPULAR.map(sl => guides.find(g => g.slug === sl) || popList(sl)).filter(Boolean).map(g => `<a href="/${g.slug}/">${thumbSVG(g.icon || thumbIconFor(g.slug), 40)}<span>${esc(g.h1)}</span></a>`).join("")}<a href="/guides/">${thumbSVG("check", 40)}<span>All ${guides.length} guides</span></a></div>` : ""}
     <p style="margin-top:10px">Leonida Tracker is an unofficial fan site. It isn't affiliated with, endorsed by or connected to Rockstar Games or Take-Two Interactive.</p>
     ${homeFaq.map(([q, a]) => `<p style="margin-top:10px"><b>${esc(q)}</b><br>${esc(a)}</p>`).join("")}
   </section>`;
@@ -595,7 +751,7 @@ fs.writeFileSync(path.join(OUT, "llms.txt"), `# Leonida Tracker
 The interactive tracker is at ${SITE}/ (progress saves in the browser, no account). Every list and guide below is plain HTML.
 
 ## Lists
-${live.map(({ cat, page, items }) => `- [${page.h1} (${items.length})](${SITE}/${page.slug}/): ${page.intro(items.length)}`).join("\n")}
+${live.map(({ cat, page, items }) => `- [${page.heading ? page.heading(items.length) : page.h1 + " (" + items.length + ")"}](${SITE}/${page.slug}/): ${page.intro(items.length)}`).join("\n")}
 
 ## Guides
 ${guides.map(g => `- [${g.h1}](${SITE}/${g.slug}/): ${g.description}`).join("\n")}

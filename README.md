@@ -42,3 +42,9 @@ AdSense rejected the site for "low-value content" (new site, low traffic). Chang
 - Map page: "What's on the map", "How to use it" and "Why pins show the area" sections, with counts built from the data.
 - New guide token {{missables}}; used in the 100% guide, which also has "A sensible order". Missions guide has "Does the story lock anything out?".
 - A one-off scheduled reminder fires 14 Jan 2027 to decide whether to request an AdSense review. When ads go live, update /privacy/ ("Ads are not showing yet") and turn on a UK/EEA consent message.
+
+## Cheats, trophies and track boxes (14 Dec 2026)
+- /gta-6-cheats/ and /gta-6-trophies/ (same URLs as before) now have grouped, searchable lists built from the data (`cheatsBody`, `trophiesBody` in build.js), a how-to / Platinum roadmap section and verified FAQs. Groups: CHEAT_GROUPS, TROPHY_GROUPS; trophy → checklist links: TROPHY_LINKS (only shown when the search actually finds items).
+- Every list and guide page ends with the same `trackBox()`. Guides can set `"track": {cat, find, label}` or `{href, label}` in their meta.
+- Tracker links: `/?find=Text#category` opens that list with the search box filled in; `/#missables` opens the missables list.
+- Homepage popular guides can now include list pages (cheats and trophies are first). Every footer has a Guides row.

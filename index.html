@@ -333,6 +333,7 @@
     <p><b>Leonida Tracker is an unofficial fan site.</b> It isn't affiliated with, endorsed by or connected to Rockstar Games or Take-Two Interactive. Game titles and trademarks belong to their owners.</p>
     <p>As an Amazon Associate I earn from qualifying purchases.</p>
     <p>Your progress is stored only in your browser. Our visit counter uses no cookies and stores nothing personal.</p>
+    <p class="flinks"><b>Guides:</b> <a href="/gta-6-cheats/">Cheats</a> <a href="/gta-6-trophies/">Trophies</a> <a href="/gta-6-100-percent-completion-checklist/">100% checklist</a> <a href="/what-to-do-before-finishing-chapter-1-gta-6/">Missables</a> <a href="/map/">Map</a> <a href="/guides/">All guides</a></p>
     <p class="flinks"><a href="/about/">About</a> <a href="/privacy/">Privacy policy</a> <a href="/tell-us/">Contact</a></p>
   </div>
 </footer>
@@ -2031,6 +2032,7 @@ $("tabs").addEventListener("click", e => {
 window.addEventListener("hashchange", () => {
   const k = location.hash.slice(1);
   if (CATEGORIES.some(c => c.key === k)) { current = k; renderAll(); }
+  else if (k === "missables") openMissables();
   else if (k) goToItem(k);
 });
 const startKey = location.hash.slice(1);
@@ -2245,7 +2247,13 @@ if (PRO.enabled) $("proHooks").classList.remove("pro-hook");
 $("notice").title = "Tap to read the full update";
 $("notice").addEventListener("click", () => $("notice").classList.toggle("open"));
 renderAll();
-{ const h = location.hash.slice(1); if (h && !CATEGORIES.some(c => c.key === h)) goToItem(h); }
+/* /#missables opens the "before you move on" list; /?find=X#collectibles opens a list with its search box filled in (used by guide pages) */
+function openMissables(){ const d = $("mustdo"); if (!d) return; d.open = true; d.scrollIntoView({ block: "start" }); }
+{ const h = location.hash.slice(1);
+  if (h === "missables") openMissables();
+  else if (h && !CATEGORIES.some(c => c.key === h)) goToItem(h);
+  else if (h) { const f = new URLSearchParams(location.search).get("find");
+    if (f) { $("search").value = f.slice(0, 60); renderList(); const c = document.querySelector(".controls"); if (c) c.scrollIntoView({ block: "start" }); } } }
 </script>
 <script>
 /* Anonymous visit counter – no cookies, nothing personal (see netlify/functions/hits.mjs) */
