@@ -1298,3 +1298,57 @@ Cheat and trophy names, unlocks, codes and tiers come from the existing data (so
 - Positive Mental Attitude possibly missable (Jason's House, Chapter 1): https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap · https://www.neonlightsmedia.com/blog/gta-6-trophy-list · https://meowdb.com/gta6/trophies (some guides say nothing is missable, so it's labelled "possibly").
 - No online trophies: PowerPyx (above) · https://alcasthq.com/gta-6-trophy-list/
 - Left unconfirmed: whether cheats affect 100% completion; whether any trophy needs a cheat (one source only); per-cheat effects beyond the cheat's name.
+
+## 2026-12-15 run
+
+### col-833 to col-845 Magazines, books & comics (13 more; 26 of 27) and col-19 note
+Each title has several copies, which is why earlier runs saw conflicts; a spot is used only where two unrelated pages give the same copy. ScreenHype (SH), GTABoss (GB), PowerPyx (PP) and Bloxodes/games.gg (BX, counted as one) are the base; Sortiraparis repeats spots from the others, so it isn't counted.
+- col-833 Dicked Down, col-834 Special Friends Force, col-835 Body Copy, col-838 Lights Camera, col-840 Help Me, col-842 Foiled (Belville garage): SH + BX (Foiled town also GB). col-836 PÊCHE: SH + GB (Peacock Estates only). col-837 High Rollerz: SH + BX + GB. col-839 Endowed: SH + GB. col-841 11:59: SH + games.gg (+ GB for the park). col-843 Manly Gaze: PP + SH (county Kelly per PP, GB and our other entries; SH says Lummox). col-844 Cowboy's Prayer: SH + Push Square (as quoted by The Droid Guy); BX puts it in an unnamed building in the same town. col-845 Trigger Happy: SH + games.gg; Millport copy PP + GB.
+- https://www.screenhype.co.uk/all-magazines-books-comics-locations-in-gta-6/
+- https://www.gtaboss.gg/gta-6/collectibles/magazines-books-comics
+- https://powerpyx.com/gta-6-all-magazines-books-comics-locations
+- https://bloxodes.com/wiki/gta-6/magazines-books-and-comics
+- https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-magazines-books-comics-locations/
+- https://thedroidguy.com/gta-6-magazines-books-comics-locations-1295275
+
+### col-846 to col-873 Style magazines (28) and col-24 note
+All 28 names and spots agree on at least two of Space4Games, Push Square, GameSpot and KeenGamer (28 = 13 Jason + 15 Lucia on all four). Counties from GameSpot headings. 34 watches + 28 + 17 = the 79 styles.
+- https://space4games.com/en/games-en/gta-6-style-magazine-locations/
+- https://www.pushsquare.com/guides/gta-6-magazine-style-locations
+- https://www.gamespot.com/articles/gta-6-magazine-styles-jason-lucia/
+- https://www.keengamer.com/articles/guides/gta-6-all-magazine-style-locations/
+
+### col-874 to col-890 Tattoo magazines (17)
+Beebom, games.gg and Push Square agree on all 17; counties from games.gg, checked against our other entries. Hovercraft (col-882): Beebom + Push Square say southernmost Sandbars island; county left out (games.gg only). Which character gets which tattoo: Push Square only, so left out.
+- https://beebom.com/gta-6-tattoo-magazine-locations/
+- https://games.gg/grand-theft-auto-vi/guides/all-tattoo-magazine-locations-gta-6/
+- https://www.pushsquare.com/guides/gta-6-magazine-style-locations
+
+### mis-* areas (86 of 91)
+Area used where gta6map.io (own "Starts in" data) agrees with Space4Games / GTA6GPS / vice-city.app (these three look related, so counted as one). Where only the county or city agrees, only that is given: mis-06, mis-44, mis-74, mis-77, mis-89; mis-26 and mis-02 are county only (MapMaster + Space4Games). mis-43: Lucia's start agrees on all; Jason's from the Space4Games group. mis-35: Capri agrees, Bayside start doesn't.
+- https://gta6map.io/mission
+- https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/
+- https://gta6gps.com/guides/missions
+- https://vice-city.app/missions
+- https://mapmaster.io/games/grand-theft-auto-6/guides/Story%20Mission
+
+### act-76 to act-88 Unique races: names and areas
+All 40 names agree on CutsceneWire (from TechWiser; misses Rallycross Loop), eGamersWorld and GTA6Bible. Venue areas: Tech4Gamers, GTA6Walk (PowerPyx), Duuro.
+- https://cutscenewire.com/games/gta-6/side-content/gta-6-all-40-unique-race-locations-and-how-to-unlock-them/
+- https://egamersworld.com/blog/all-40-gta-6-race-locations-and-which-ones-actuall-a8BxmnA-mL
+- https://gta6bible.com/all-unique-races-and-race-challenges-in-gta-6/
+- https://gta.tech4gamers.com/gta-6/guides/race-locations/
+- https://www.gta6walk.com/activities/races/
+- https://duuro.net/blog/gta-6-street-races
+
+### Notice
+Headline "All 45 style and tattoo magazines located".
+
+### Not added / to check
+- Driveshaft (last of the 27): ScreenHype, PowerPyx and GTABoss all give different copies.
+- Missions still without an area: Prologue (Hamlet Prison / Southside / Kelly), Clean Up After Donnie, Welcome to Vice City, Tyrone (one source each), The End of the Road (Key Lento / Balsero).
+- Starlet Motel style magazine (col-862): Space4Games says Chapter 2 only, KeenGamer says you can go back, so not flagged.
+- Race payouts: CutsceneWire and eGamersWorld match but may share TechWiser as a source. Redshaw's and Ranchers exact spots: eGamersWorld only.
+- Arcade cabinets: 31 machines per GTABase; still no exact spots matched.
+- Style and tattoo magazines aren't a map group (map code not touched), so they show on the checklist only.
+- Patches: nothing after 8 December found (pages read were copies from 14 December).
