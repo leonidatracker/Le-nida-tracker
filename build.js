@@ -182,7 +182,7 @@ function cardSets() {
     const name = set.name.replace(/ card set$/, "");
     const total = +((/(\d+)/.exec(set.note || "") || [])[1] || 0);
     const found = coll.filter(i => i.name.startsWith(name + " card: "));
-    return `<h3>${esc(name)} – ${total} cards</h3><p class="note" style="margin:2px 0 6px">${found.length} of ${total} locations confirmed${found.length < total ? "; the rest are not yet verified and will be added once they are." : "."}</p>${found.length ? tableHTML(found) : ""}`;
+    return `<h3>${esc(name)} – ${total} cards</h3><p class="note" style="margin:2px 0 6px">${Math.min(found.length, total)} of ${total} locations confirmed${found.length < total ? "; the rest are not yet verified and will be added once they are." : "."}</p>${found.length ? tableHTML(found) : ""}`;
   }).join("");
 }
 function chapters() {

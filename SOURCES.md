@@ -1352,3 +1352,22 @@ Headline "All 45 style and tattoo magazines located".
 - Arcade cabinets: 31 machines per GTABase; still no exact spots matched.
 - Style and tattoo magazines aren't a map group (map code not touched), so they show on the checklist only.
 - Patches: nothing after 8 December found (pages read were copies from 14 December).
+
+## Guide: gta-6-luxury-watch-locations (15 Dec 2026)
+Names, spots, wearers, safes and Key Valuables come from the tracker data (col-799 to col-832); cheat unlocks from che-43 and che-44. Facts beyond the data, each on at least two of these pages: can't be sold to fences or pawn shops (Beebom, GTABase, SVG); Yasmani only takes the specific watches he asks you to steal (Beebom, SVG); worn from the safehouse wardrobe > Accessories > Watches, and each watch fits only one character (Beebom, GTABase); any 70 of the 79 Discovered Styles count for 100% (PowerPyx, GTABase, GamesFuze), so at least 25 watches (70 - 45 magazines); shop-bought watches are separate (GTABase, KeenGamer, thegameswiki); cheats only after the story (GTABase, SVG); progress menu path (PowerPyx, GTABase); Dalton Island watch is a morning event (KeenGamer, PowerPyx) and solo only (PowerPyx, Stealthy Gaming); no watch trophy (trophy data, Stealthy Gaming).
+Left out: whether it matters who picks a watch up (GTABase says no, SVG says yes); Gene watch missable by dialogue choice (KeenGamer only); sale prices.
+- https://beebom.com/gta-6-sell-watches/
+- https://www.gtabase.com/gta-6/articles/can-you-sell-luxury-watches-in-gta-6
+- https://www.svg.com/2343039/gta-6-watches-use-explained/
+- https://www.powerpyx.com/gta-6-all-styles-locations/
+- https://www.powerpyx.com/gta-6-all-luxury-watches-locations/
+- https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist
+- https://gamesfuze.com/locations/gta-6-how-to-get-a-luxury-watch-locations/
+- https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/
+- https://thegameswiki.com/gta6/wiki/luxury-watches
+- https://stealthygaming.com/gta-6-luxury-watches/
+
+### Existing guides corrected (15 Dec 2026)
+- Trading cards: showed "483 of 480" because Narcos, Manatees and Corkers each hold one extra entry (possible duplicates, see 7 Dec run – still to check; ids unchanged). Now says all 480 are listed; "card locations to follow" removed from the 18 set notes.
+- Cocaine Flamingos: "still to come" wording removed, as all 125 are listed.
+- 100% checklist: added the 70 of 79 styles rule.
