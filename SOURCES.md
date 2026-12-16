@@ -1371,3 +1371,47 @@ Left out: whether it matters who picks a watch up (GTABase says no, SVG says yes
 - Trading cards: showed "483 of 480" because Narcos, Manatees and Corkers each hold one extra entry (possible duplicates, see 7 Dec run – still to check; ids unchanged). Now says all 480 are listed; "card locations to follow" removed from the 18 set notes.
 - Cocaine Flamingos: "still to come" wording removed, as all 125 are listed.
 - 100% checklist: added the 70 of 79 styles rule.
+
+## 2026-12-16 run
+
+### veh-24 to veh-304 (all 281 standout vehicles)
+By set: Ultra-Luxe veh-24 to veh-42; Street Racer veh-43 to veh-59; Stock Car veh-60 to veh-66; Race Bikes veh-67 to veh-77; Demolition Derby veh-78 to veh-83; Mudder veh-84 to veh-89; Donks veh-90 to veh-94; Lowriders veh-95 to veh-99; Hot Rods veh-100 to veh-109; Ripped & Shredded veh-110 to veh-122; Retro veh-123 to veh-142; All-Terrain veh-143 to veh-159; DriveShaft Famous veh-160 to veh-167; Chopper veh-168 to veh-174; Topper veh-175 to veh-180; Blinged Up veh-181 to veh-195; Girlypop veh-196 to veh-211; Patriot veh-212 to veh-223; Swamp Style veh-224 to veh-233; Leonida Man veh-234 to veh-263; Fine Art veh-264 to veh-280; Law & Order veh-281 to veh-285; Clout Chaser veh-286 to veh-293; Pedal Power veh-294 to veh-299; Throwback veh-300 to veh-304.
+Names, the 25 sets and the 281 total match on AlcastHQ and tracker.gg; All Things How lists the same 281 by area. Areas were kept only where at least two of the pages below agree (some lists may paraphrase the in-game Progress menu, so exact spots lean on the player-made lists: gta6info, vicecitydb, Leonida Players, Sweat School, GTA6Pros). Counties from tracker.gg and existing tracker data. Not needed for 100% (AlcastHQ; matches the veh-17 note).
+- https://alcasthq.com/gta-6-standout-vehicles/
+- https://tracker.gg/gta6/standout-vehicles
+- https://tracker.gg/gta6/map/standout-vehicles
+- https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/
+- https://gta6info.app/map/rare-vehicles
+- https://vicecitydb.org/collectibles/standout-vehicles
+- https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list
+- https://www.gta6pros.com/vehicles/standouts
+- https://sweatschool.app/gta-6/collectibles/unique-vehicles/
+- https://gtaplaybook.com/gta6/answers/standout-vehicles/
+- https://thegameswiki.com/gta6/wiki/standout-vehicles
+- https://everyeasteregg.com/guides/hidden-vehicles
+- https://gtaculture.com/guides/gta-6-rare-cars-locations
+- https://openleonida.com/guides/gta-vi-rare-cars-locations/
+
+Garage codes (at least two sources each): veh-31 1010 (tracker.gg, gta6info, openleonida); veh-148 6156 (tracker.gg, GTA6Pros); veh-130 092319 (tracker.gg, EveryEasterEgg); veh-210 92665 (tracker.gg, EveryEasterEgg, GTA Playbook).
+
+Spot not settled (the note says so): veh-244 and veh-261 (not found yet); veh-248 (Waning Sands or Vice Beach); veh-53 (Stockyard or Vespucci Island); veh-120 (Balsero, Bayside or Crosstown).
+Majority used: veh-59 Crosstown (tracker.gg says La Perle); veh-91 Rockridge (tracker.gg says Balsero); veh-288 Stockyard (tracker.gg says La Perle).
+
+### col-891 Driveshaft (last of the 27 magazines); col-19 note updated
+Xero Food Mart, Southside: PowerPyx and Sortiraparis. Dolos Exotic Car Rental copy: Sortiraparis and GTASixMap.
+- https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+- https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/359173-magazines-books-and-comics-in-gta-6-all-known-locations
+- https://www.gtasixmap.com/guides/magazines
+
+### Notice
+Headline "All 281 standout vehicles added".
+
+### Not added / to check
+- Codes on tracker.gg only: Applesauce Bobcat 360782, Emancipator Stallion 120113. Andrew Node's Thrax keypad code: GTACulture only.
+- Vanessa's Growler, Moses' Sultan, 1010 Cheetah and Sal's Chino are called missable by one site each, so not flagged.
+- Rare vehicles that aren't standouts (Penumbra FF, Hauners Ridgway, '95 Hellion, Wyman's wrecks) not added.
+- Arcade machines: WikiGTAVI lists 31 by area, GTASixMap 42; venues named for only a handful, so still not added.
+- Edition-only garages (Paradise, Shore Court, GTA+ Crosstown): still skipped, not everyone can get them.
+- Patches: none found after 8 December (tbreak, updated 14 December); no patch so far adds content.
+- Standout vehicles aren't a map group (map code not touched), so they show on the checklist only.
+- WAiNK scans, bank jobs, gang operations, drone races and Smash 'n' Grabs are complete and were not re-checked this run. Mission areas still missing for five missions.
