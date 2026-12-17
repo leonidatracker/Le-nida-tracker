@@ -1415,3 +1415,75 @@ Headline "All 281 standout vehicles added".
 - Patches: none found after 8 December (tbreak, updated 14 December); no patch so far adds content.
 - Standout vehicles aren't a map group (map code not touched), so they show on the checklist only.
 - WAiNK scans, bank jobs, gang operations, drone races and Smash 'n' Grabs are complete and were not re-checked this run. Mission areas still missing for five missions.
+
+## 2026-12-17 run
+
+### act-374 to act-384 (11 more Strangers & Freaks); act-24, act-26, tro-25 notes
+act-374 Kenton, act-375 Cal, act-376 Alvan West, act-377 Bret Vogel, act-378 Papa Audacity, act-379 Dr. Merle, act-380 Freddie, act-381 Dodos Rising, act-382 Scarlet, act-383 Shayna, act-384 Jose Bermudez.
+Names, mission counts and chapters: KeenGamer and games.gg agree (Everything Edinburgh and AlcastHQ back most of them). The eight strands that count for the trophy are the same on all four; The Droid Guy confirms only four of them. Race Against Yago timed/missable: games.gg, KeenGamer, finalboss, Everything Edinburgh. Yasmani 7 missions: KeenGamer list, games.gg, Everything Edinburgh (AlcastHQ lists 4).
+- https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/
+- https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/
+- https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/
+- https://alcasthq.com/gta-6-strangers-and-freaks/
+- https://everythingedinburgh.com/games/gaming/gta-6-strangers-and-freaks/
+- https://thedroidguy.com/gta-6-strangers-and-freaks-trophy-1296339
+- https://finalboss.io/gta-6-strangers-and-freaks
+Locations:
+- Alvan West: https://powerpyx.com/gta-6-missing-person-return-to-the-trophy-room-walkthrough · https://beebom.com/gta-6-serial-killer-missing-persons-quest/
+- Papa Audacity: https://powerpyx.com/gta-6-the-unknown-stuntman-walkthrough · https://www.pushsquare.com/guides/gta-6-the-unknown-stuntman-papa-walkthrough
+- Dr. Merle: https://www.videogameschronicle.com/guide/gta-6-the-final-flush-guide/ · https://www.pushsquare.com/guides/gta-6-the-final-flush-dr-merle-meet-at-franks-waffles-walkthrough
+- Freddie: https://powerpyx.com/gta-6-retest-freddies-defenses-walkthrough · KeenGamer walkthrough above
+- Dodos Rising: https://www.keengamer.com/articles/guides/gta-6-dodos-rising-questline-walkthrough/ · https://www.gtaboom.com/gta-6-check-out-the-protest-airport-dodos-rising-eb1b · https://xboxplay.games/gta-6/gta-6-how-to-join-dodos-rising-sister-of-the-sea-77464
+- Scarlet: https://www.powerpyx.com/?p=380594 · https://criticalhits.com.br/dicas/grand-theft-auto-vi-como-completar-a-missao-scarlet-sun/ (chapter differs: any vs 2, so left out)
+- Shayna: https://www.videogameschronicle.com/guide/gta-6-this-is-a-free-call-from-walkthrough-how-to-pick-up-shayna · https://powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough
+- Jose Bermudez: https://games.gg/grand-theft-auto-vi/guides/president-russo-brainwash-missions-grand-theft-auto-6-walkthrough/ · https://beatcopgame.com/gta-6-project-rumba-brainwashing-mission-guide/ · https://www.gtaboom.com/gta-6-russo-bunker-easter-egg-jose-bermudez-17ac
+- Kenton (Key Lento): KeenGamer, AlcastHQ. Bret (Lummox County): KeenGamer, finalboss.
+
+### act-385 Ring the Bell!, act-386 Bad Driver! (optional missions)
+- https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-ring-the-bell-mission-cal-rusty-anchor-rewards/
+- https://gtabase.com/gta-6/missions/ring-the-bell
+- https://powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough
+- https://games.gg/grand-theft-auto-vi/guides/missable-missions-cutoff-points-grand-theft-auto-6/
+- https://beatcopgame.com/gta-6-chapter-4-missables-and-items-to-get-before-it-ends/
+GTABase is inconsistent about whether these count for 100%, so the guides now say nothing missable is "confirmed as" needed for 100%.
+
+### act-387 to act-391 (hidden missions)
+All named on the KeenGamer list, plus: Circles of Hell act-387 and UFO act-388 (FandomWire, VGC; BGR for the UFO), By Invitation Only act-389 (The Tab, AlcastHQ), Manhunt act-390 (VGC, PowerPyx), Mushroom trip act-391 (VGC).
+- https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/
+- https://fandomwire.com/gta-6-secret-side-missions-for-max-health-stamina-focus/
+- https://www.bgr.com/2327465/gta-6-missable-side-quests-explained/
+- https://thetab.com/2026/12/14/five-secret-quests-and-hidden-missions-in-gta-6-that-most-people-completely-miss
+- https://powerpyx.com/gta-6-hyde-island-kidnapping-easter-egg/
+- https://www.videogameschronicle.com/guide/gta-6-manhunt-mission-how-to-find-hyde-island-and-kill-the-hunter/
+
+### col-892 to col-896 (playlist posters); col-22 note
+All four pages give the same two playlists and five posters. The Vault poster is "entrance" on two and "first stairs" on two; the note covers both.
+- https://powerpyx.com/gta-6-all-unique-playlist-collectible-locations
+- https://www.pushsquare.com/guides/gta-6-unique-playlist-locations
+- https://pcgamer.com/games/grand-theft-auto/gta-6-unique-playlists/
+- https://www.keengamer.com/articles/guides/gta-6-all-secret-radio-stations-and-how-to-unlock-them/
+
+### tro-49 Bad Luck, I Guess
+No longer PowerPyx only. Four pages match; Mobalytics differs (allows a vehicle). No page shows proof of the unlock.
+- https://www.videogameschronicle.com/guide/gta-6-bad-luck-i-guess-trophy-guide-how-to-rob-the-payday-loans-store/
+- https://insider-gaming.com/bad-luck-i-guess-gta-6-trophy
+- https://games.gg/grand-theft-auto-vi/guides/how-to-unlock-bad-luck-i-guess-achievement-in-gta-6/
+- https://prodigygamers.com/2026/11/25/gta-6-bad-luck-i-guess-trophy-achievement-guide/
+
+### Other notes changed
+- veh-244, veh-261 (from the Papa Audacity missions): https://powerpyx.com/gta-6-leonida-man-standout-vehicle-locations/ · https://www.keengamer.com/articles/guides/gta-6-papa-audacity-missions-and-best-time-to-sell-dacitycoin/
+- veh-210 missable: https://www.keengamer.com/articles/guides/gta-6-chapter-3-guide-all-missables-and-things-to-do-before-the-cartel-heist/ · games.gg missables page above · https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710 (KeenGamer says until Ocean Beach, the others before The Cartel Heist; safer one used)
+- mis-35 start and missable parts: https://powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough · https://thedroidguy.com/gta-6-dubious-provenance-mission-1294121 · games.gg and KeenGamer above
+- mis-91 Tyrone (La Perle): https://www.videogameschronicle.com/guide/gta-6-tyrone-mission-walkthrough-where-to-find-tyrone · https://nerdschalk.com/speak-with-tyrone-gta-6/
+- mis-12 (swamps south-west of Hamlet, ends in Key Lento): https://beebom.com/gta-6-clean-up-after-donnie-mission/ · https://gamingpromax.com/gta-6-clean-up-after-donnie-walkthrough/ · https://metaforge.app/gta-6/gta-6-clean-up-after-donnie-walkthrough (county of the swamp itself is disputed, so not given)
+- act-92 second cabinet (The Rusty Anchor): https://mapmaster.io/games/grand-theft-auto-6/guides/Arcade%20Machine · https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/videojuegos-arcade
+- col-20, col-21, col-25, col-26, col-27: "locations to follow" was out of date; every item in those sets is already listed.
+
+### Not added / to check
+- Arcade cabinets: about 30 exist but most venues are named by one site or none (Gator Plaza: allthings.how only; The Thirsty Wolf, Paradise Motel, Southwind Ammu-Nation: MapMaster only).
+- One source only: Alan's Request, No Paws Clause, Killer Karen, Marbelle Hotel safe, Gliding Man. Capri satanic ritual (VGC, The Tab): not on the mission lists, left out.
+- Wyman's cars: Ultimate Edition only, skipped.
+- 1010 Cheetah (veh-31) and Caught Slipping (mis-48): games.gg and xboxplay hint they can be lost, but cutoffs are vague, so not flagged.
+- Possible duplicate cards (col-176 Reggie Pierce, one extra in Narcos and Corkers) still open.
+- Missions still without an area: Prologue, Welcome to Vice City, The End of the Road.
+- Patches: newest found is still 8 December (1.003.001), fixes only.
