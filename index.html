@@ -232,8 +232,8 @@
     <div class="upd" id="updBanner">
       <svg viewBox="0 0 54 34" aria-hidden="true"><rect width="54" height="34" rx="6" fill="#123c47"/><path d="M11 28a16 16 0 0 1 32 0z" fill="#ff4f87"/><rect x="9" y="20" width="36" height="2" fill="#123c47"/><rect x="9" y="24" width="36" height="2.5" fill="#123c47"/><rect x="4" y="28" width="46" height="3" rx="1.5" fill="#1f8f8a"/></svg>
       <div>
-        <b id="updateHeadline">11 more side questlines added</b>
-        <div class="notice" id="notice">Updated 17 December 2026: 11 more Strangers &amp; Freaks are in the Side activities list, so all eight that count for the trophy are now listed, plus 2 optional and 5 hidden missions. We've also added the 5 posters that unlock both secret radio playlists and how to get the Bad Luck, I Guess trophy. New missable warnings: Race Against Yago, Shayna's call, Ring the Bell!, Bad Driver!, Dubious Provenance and Vanessa's Growler.</div>
+        <b id="updateHeadline">Every story mission now has an area</b>
+        <div class="notice" id="notice">Updated 18 December 2026: the last three story missions without a location (Prologue, Welcome to Vice City and The End of the Road) now show where they start, so every mission has an area on the map. We've also added No Paws Clause, the hidden fox-costume encounter in Crosstown, to the Side activities list.</div>
       </div>
     </div>
   </div>
@@ -393,7 +393,7 @@ function placeholders(prefix, label, count, note){
 
 const CATEGORIES = [
   { key:"missions",     title:"Story Missions",        items: [
-    { id:"mis-01", name:"Prologue", region:"Leonida", note:"Chapter 1 (Just Like Paradise) \u2013 map region to be confirmed" },
+    { id:"mis-01", name:"Prologue", region:"Leonida", note:"Chapter 1 (Just Like Paradise) \u2013 starts in the prison at Hamlet, Vice-Dale County" },
     { id:"mis-02", name:"Gone Fishing", region:"Leonida", note:"Chapter 1 (Just Like Paradise) \u2013 starts in Mariana County" },
     { id:"mis-03", name:"Gear Up", region:"Leonida", note:"Chapter 1 (Just Like Paradise) \u2013 starts in Key Lento, Mariana County" },
     { id:"mis-04", name:"Lab Fees", region:"Leonida", note:"Chapter 1 (Just Like Paradise) \u2013 starts in Key Lento, Mariana County" },
@@ -426,7 +426,7 @@ const CATEGORIES = [
     { id:"mis-30", name:"Coffee Break", region:"Port Gellhorn", note:"Chapter 2 (Paradise Lost) \u2013 starts at the Starlet Motel, Gellhorn, Kelly County" },
     { id:"mis-31", name:"Afternoon Delight", region:"Port Gellhorn", note:"Chapter 2 (Paradise Lost) \u2013 starts in Port Gellhorn, Kelly County" },
     { id:"mis-32", name:"Checking Out", region:"Port Gellhorn", note:"Chapter 2 (Paradise Lost) \u2013 starts at the Starlet Motel, Gellhorn, Kelly County" },
-    { id:"mis-33", name:"Welcome to Vice City", region:"Leonida", note:"Chapter 3 \u2013 map region to be confirmed" },
+    { id:"mis-33", name:"Welcome to Vice City", region:"Vice City", note:"Chapter 3 \u2013 follows straight on from Checking Out; head to the Jack of Hearts club in Crosstown, Vice-Dale County" },
     { id:"mis-34", name:"Dealer's Choice", region:"Vice City", note:"Chapter 3 \u2013 starts in Crosstown, Vice-Dale County" },
     { id:"mis-35", name:"Dubious Provenance", region:"Leonida", note:"Chapter 3 \u2013 starts at the Bayside apartment; the later parts are in Capri, Mariana County. Parts 2 and 3 are optional and missable \u2013 call Halifax about the statue before The Cartel Heist" },
     { id:"mis-36", name:"Mami Knows Best", region:"Vice City", note:"Chapter 3 \u2013 starts in Peacock Bay, Vice-Dale County" },
@@ -483,7 +483,7 @@ const CATEGORIES = [
     { id:"mis-83", name:"VC Baby", region:"Vice City", note:"Chapter 5 (Top of the World, Ma) \u2013 starts in Tequesta Retreat, Vice-Dale County" },
     { id:"mis-84", name:"Operation Savage Glory", region:"Vice City", note:"Chapter 5 (Top of the World, Ma) \u2013 starts in Tequesta Retreat, Vice-Dale County" },
     { id:"mis-85", name:"Protective Custody", region:"Vice City", note:"Chapter 5 (Top of the World, Ma) \u2013 starts in Downtown Vice City, Vice-Dale County" },
-    { id:"mis-90", name:"The End of the Road", region:"Leonida", note:"Chapter 5 (Top of the World, Ma) \u2013 map region to be confirmed" }
+    { id:"mis-90", name:"The End of the Road", region:"Leonida", note:"Chapter 5 (Top of the World, Ma) \u2013 starts at Brian's place in Key Lento, Mariana County, straight after Protective Custody" }
   ] },
   { key:"collectibles", title:"Collectibles",          items: [
     { id:"col-01", name:"Vice City Flamingos card set", region:"Leonida", note:"24 cards" },
@@ -2094,7 +2094,8 @@ const CATEGORIES = [
     { id:"act-388", name:"Hidden mission: UFO abduction", region:"Leonida", note:"East of Port Gellhorn, Kelly County \u2013 at night from Chapter 2, look for an abandoned car with flashing lights" },
     { id:"act-389", name:"Hidden mission: By Invitation Only", region:"Leonida", note:"Capri, Mariana County \u2013 from Chapter 3 \u2013 a run-in with the Capri police" },
     { id:"act-390", name:"Hidden mission: Manhunt", region:"Leonida", note:"Hyde Island, northern Lummox County \u2013 take a boat there and explore on foot" },
-    { id:"act-391", name:"Hidden mission: Mushroom trip", region:"Leonida", note:"Lake Tallaloko, Lummox County \u2013 a hallucination obstacle course" }
+    { id:"act-391", name:"Hidden mission: Mushroom trip", region:"Leonida", note:"Lake Tallaloko, Lummox County \u2013 a hallucination obstacle course" },
+    { id:"act-392", name:"Strangers & Freaks: Chase (No Paws Clause)", region:"Vice City", note:"Miramar Drive, Crosstown, Vice-Dale County \u2013 1 unmarked mission, from Chapter 3, between 9pm and 4am \u2013 help a man in a fox costume get away from the police; the encounter is random, so if he's shot before you help, try again another night" }
   ] },
   { key:"trophies",     title:"Trophies",              items: [
     { id:"tro-01", name:"Vice Got a Price!", region:"Leonida", note:"Platinum \u2013 unlock every other trophy" },

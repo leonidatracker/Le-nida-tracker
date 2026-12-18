@@ -1487,3 +1487,32 @@ No longer PowerPyx only. Four pages match; Mobalytics differs (allows a vehicle)
 - Possible duplicate cards (col-176 Reggie Pierce, one extra in Narcos and Corkers) still open.
 - Missions still without an area: Prologue, Welcome to Vice City, The End of the Road.
 - Patches: newest found is still 8 December (1.003.001), fixes only.
+
+## 18 Dec 2026
+
+### mis-01 Prologue (starts in the Hamlet prison, Vice-Dale County)
+Hamlet's county as in earlier mission notes (mis-11, mis-49).
+- https://www.powerpyx.com/gta-6-prologue-walkthrough/ ("Hamlet Prison")
+- https://gta.wiki/w/Prologue (Hamlet Correctional Facility)
+
+### mis-33 Welcome to Vice City (straight after Checking Out; Jack of Hearts, Crosstown)
+Region set to Vice City, as for the other Crosstown missions.
+- https://gta.wiki/w/Missions_in_GTA_VI (Jack of Hearts in Crosstown)
+- https://meowdb.com/gta6/missions/welcome-to-vice-city (Jack of Hearts in Crosstown)
+- https://www.videogameschronicle.com/guide/gta-6-welcome-to-vice-city-mission-walkthrough/ and https://metaforge.app/gta-6/gta-6-welcome-to-vice-city-walkthrough (start after Checking Out; no neighbourhood)
+
+### mis-90 The End of the Road (Brian's place, Key Lento)
+- https://www.powerpyx.com/gta-6-the-end-of-the-road-walkthrough/ ("Mariana County > Key Lento")
+- https://gtaboom.com/gta-6-end-of-the-road-walkthrough-18a2 (Brian's hangar in Key Lento)
+- https://www.videogameschronicle.com/guide/gta-6-the-end-of-the-road-walkthrough/ (Brian's, Leonida Keys)
+
+### act-392 Strangers & Freaks: Chase (No Paws Clause)
+All three agree: Miramar Drive, Crosstown; Chapter 3 on; 9pm–4am; random encounter. Not flagged missable (Beat Cop contradicts itself; GTABase/KeenGamer say it's random and can recur). Cash reward differs ($15,000 GTABase vs $12,500 Beat Cop), so left out. Trophy status not stated.
+- https://www.gtabase.com/gta-6/strangers/no-paws-clause
+- https://www.keengamer.com/articles/guides/gta-6-no-paws-clause-furry-mission-walkthrough-location-and-furry-dw-9/
+- https://beatcopgame.com/gta-6-furry-mission/
+
+### Not added / to check
+- Arcade cabinets: re-checked LibertyCity, Dexerto, xboxplay, PowerPyx, games.gg – still only the Bargain World cabinet is named; no change.
+- Alan's Request, Killer Karen, Gliding Man, Marbelle Hotel safe: still one source or none.
+- Patches: newest is still 1.003.001 (8 Dec), fixes only.
