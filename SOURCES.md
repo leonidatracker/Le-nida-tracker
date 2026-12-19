@@ -1516,3 +1516,21 @@ All three agree: Miramar Drive, Crosstown; Chapter 3 on; 9pm–4am; random encou
 - Arcade cabinets: re-checked LibertyCity, Dexerto, xboxplay, PowerPyx, games.gg – still only the Bargain World cabinet is named; no change.
 - Alan's Request, Killer Karen, Gliding Man, Marbelle Hotel safe: still one source or none.
 - Patches: newest is still 1.003.001 (8 Dec), fixes only.
+
+## 19 Dec 2026
+
+### act-393 Strangers & Freaks: Alan (Alan's Request)
+Both place it in Key Lento and call it a hidden/random encounter (find Alan's wife Janet). Chapter, character and trophy status aren't given, so left out. Key Lento's county as in other notes (Mariana).
+- https://www.giga.de/games/gta-6-alans-frau-janet-roten-truck-finden-loesung--01M822JRGP04FVBGBS0X89J8NJ
+- https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/
+
+### col-788 Underwater discovery: Underwater Hotel (west of Key Lento)
+Two lists say west of Key Lento; gta.wiki puts it off Key Lento by the Plunge Masters Deep Sea Chalet. Gfinity alone says east of Vice-Dale.
+- https://www.u7buy.com/blog/gta-6-underwater-discovery-locations/
+- https://www.neonlightsmedia.com/blog/gta-6-underwater-discoveries
+- https://gta.wiki/w/Plunge_Masters_Deep_Sea_Chalet
+
+### Not added / to check
+- Trolley Car Reefs (col-789): sources disagree (u7buy west of Key Lento, Neon Lights north of Maroon Key, Gfinity east of Vice-Dale), so still unconfirmed.
+- Killer Karen, Gliding Man: not found on KeenGamer, PowerPyx, ConquestCapped or GIGA. Marbelle Hotel safe not re-checked.
+- Patches: 1.004 still not out (German sites on 17 Dec say no update before Christmas); newest is 1.003.001 (8 Dec).
