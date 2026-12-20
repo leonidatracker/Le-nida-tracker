@@ -1534,3 +1534,24 @@ Two lists say west of Key Lento; gta.wiki puts it off Key Lento by the Plunge Ma
 - Trolley Car Reefs (col-789): sources disagree (u7buy west of Key Lento, Neon Lights north of Maroon Key, Gfinity east of Vice-Dale), so still unconfirmed.
 - Killer Karen, Gliding Man: not found on KeenGamer, PowerPyx, ConquestCapped or GIGA. Marbelle Hotel safe not re-checked.
 - Patches: 1.004 still not out (German sites on 17 Dec say no update before Christmas); newest is 1.003.001 (8 Dec).
+
+## 20 Dec 2026
+
+### act-394 to act-418 Base jumps (all 25)
+PowerPyx, GamertagMythras and TheGamesWiki give the same 25 names and the same counties (22 Vice-Dale, Providence Canyon in Kelly, Mount Kalaga and Kalaga Outcrop in Lummox). Neighbourhoods are only given where GamertagMythras's district agrees with AllThingsHow's area list (Downtown 5, Tequesta 7, Ocean Beach, Bluegrass, Manifest Canyon, Mount Kalaga National Park also on TheGamesWiki); Bayside/Little Cuba/Washington Beach counts disagree, so those notes give the county only. AllThingsHow's list (Dawson Dam x2, unnamed) wasn't used for names.
+- https://powerpyx.com/gta-6-all-base-jump-locations
+- https://gamertagmythras.com/blog/gta-6/gta-6-base-jump-locations
+- https://thegameswiki.com/gta6/wiki/base-jumps
+- https://allthings.how/gta-6-base-jump-locations/ (areas only)
+
+### act-419 to act-458 Knife flights (all 40)
+GamertagMythras (follows PowerPyx's order) and TheGamesWiki list the same 40 names; games.gg lists the same buildings. Vice City / Vice Beach split from GamertagMythras matches TheGamesWiki's districts; county is Vice-Dale as on PowerPyx's stunt pages. Spelling Aurum (TheGamesWiki) vs Aurium (GamertagMythras) – used Aurum and noted the other. Per-flight "fly between" details are TheGamesWiki only, so left out.
+- https://gamertagmythras.com/blog/gta-6/gta-6-knife-flight-locations
+- https://thegameswiki.com/gta6/wiki/knife-flights
+- https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-all-knife-flight-locations/
+- https://allthings.how/gta-6-knife-flight-locations/ (areas only, all Vice City)
+
+### Not added / to check
+- Under-bridge stunts (202), basketball hoops (100), challenges (80), stick-up stores: not checked this run – next candidates.
+- Trolley Car Reefs (col-789), Donk Boomazoom (veh-248), 7th Kenton wreck, 7th pool opponent: not re-checked.
+- Patches: no 1.004 found; newest still 1.003.001 (8 Dec).
