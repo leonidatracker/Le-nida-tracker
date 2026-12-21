@@ -1555,3 +1555,25 @@ GamertagMythras (follows PowerPyx's order) and TheGamesWiki list the same 40 nam
 - Under-bridge stunts (202), basketball hoops (100), challenges (80), stick-up stores: not checked this run – next candidates.
 - Trolley Car Reefs (col-789), Donk Boomazoom (veh-248), 7th Kenton wreck, 7th pool opponent: not re-checked.
 - Patches: no 1.004 found; newest still 1.003.001 (8 Dec).
+
+## 21 Dec 2026
+
+### act-459 to act-538 Challenges (all 80); act-13 note
+All Things How (updated 23 Nov) and NeonLightsMedia (14 Dec) both list all 80 with the same names in the same 8 categories of 10; PowerPyx (7 Dec) matches (Combat to Fitness read in full, the rest only in summary). gta.wiki (2 Dec) gives the same category structure and examples. Requirements paraphrased; where sources differ the majority wording is used: Throttled = 2 miles (PowerPyx + All Things How; Neon says 2 minutes); Triple Bank left general ("three-rail bank shot") because the wording differs; Double Hole In One at King Gator or Frontier (PowerPyx + All Things How), written as "mini golf"; Golf Pro says "both courses" as the sources do. act-13: 50 for One Last Thing and 70 for 100% from PowerPyx, NeonLightsMedia and gta.wiki.
+- https://allthings.how/gta-6-challenges-list/
+- https://www.neonlightsmedia.com/blog/gta-6-challenges
+- https://powerpyx.com/gta-6-all-challenges-guide
+- https://gta.wiki/w/Challenges_in_GTA_VI (structure and counts only)
+
+### act-539 to act-555 Stick-up stores (first 17); act-18 note
+Only stores named on both All Things How (33-store list and map table) and meowdb (45 stores, updated 27 Nov) where the town also agrees (from meowdb's area column or the town in both names). Counties follow the counties already used for those towns in the tracker. act-18: "50 stick-ups for 100%" from meowdb and finalboss ("50 of 91").
+- https://allthings.how/gta-6-stick-up-locations/
+- https://allthings.how/gta-6/map/stick-up/
+- https://meowdb.com/gta6/stick-ups
+- https://finalboss.io/gta-6-smash-n-grab-locations (100% count only)
+
+### Not added / to check
+- Other stick-ups: the two lists share ~14 more store names (Dutch Courage, Hank's Waffles, Hugo's Quick-Mart, Randy's Big Gas Mart, Poppers, Wells Rosa, Righto Cash & Carry, Ramon's Groceries, Sarena's, Vetiver, Zak's, XYZ Market, Three Sheets Liquor, Leonida Truck Stop) but only All Things How gives their area. Jim's Mini Mart and Frank's Waffles: All Things How only. Gamer Guides has a stick-ups map page (not read yet).
+- Challenge cheat rewards (per category at 5 and 10; all 80 unlock a jet cheat): NeonLightsMedia only.
+- Under-bridge stunts (202), basketball hoops (100): not checked this run.
+- Patches: newest still 1.003.001 (8 Dec), fixes only.
