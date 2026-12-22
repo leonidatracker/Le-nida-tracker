@@ -1577,3 +1577,20 @@ Only stores named on both All Things How (33-store list and map table) and meowd
 - Challenge cheat rewards (per category at 5 and 10; all 80 unlock a jet cheat): NeonLightsMedia only.
 - Under-bridge stunts (202), basketball hoops (100): not checked this run.
 - Patches: newest still 1.003.001 (8 Dec), fixes only.
+
+## 22 Dec 2026
+
+### act-556 to act-612 Stick-up stores (57 more, 74 of 91 now)
+Added only stores where Vice Tally's 107-store list (district + county; Game-Checklists has the same list, so counted as one source) and DiscoverLeonida's 87-store map (per-store town; GTA 6 Guides Hub shows the same community map data, so also counted as one source) give the same store name and the same town. Counties come from Vice Tally and match the counties already used for those towns in the tracker. Bunch Farms Country Store: North Kelly County from Vice Tally and All Things How (DiscoverLeonida only gives the wider Ambrosia region). 247 West Kalaga: Lummox County from Vice Tally and ALLGTA World's county breakdown. The two Balsero RON stores and the two Buckskin Swamp Xero stores are listed twice on both lists.
+- https://vicetally.com/completion/gta-6-stick-ups/
+- https://game-checklists.com/gta6/stick-ups-checklist/
+- https://discoverleonida.app/guides/stores-to-rob/
+- https://gta6guideshub.com/gta-6-map/type/store/
+- https://allthings.how/gta-6-stick-up-locations/ (Bunch Farms county)
+- https://allgtaworld.com/guides/gta-6-stick-ups (county towns only)
+- https://meowdb.com/gta6/stick-ups (names cross-check)
+
+### Not added / to check
+- Stick-ups held back: towns disagree or are too vague for Righto Cash & Carry, Wells Rosa, Quick Picks Mini Mart, Delgado & Sons, Discount Liquors, Dutch Courage, Zak's Liquor, Palmis Liquor, the unbranded Liquor Store, Corked Wine Bank, Huck's Pump N Go, Redshaw's General Store and the second Grassrivers Xero; single-source: Hamlet Convenience Store, The Lock Box Gift Shoppe, Frank's Waffles, Hank's Waffles and the fast-food places (Taco Bomb, Pollo Diablo, Peewees, Chacey's, Burger Shot, other Marbles) – it isn't confirmed which of the 107 shops are among the 91 tracked.
+- Under-bridge stunts (202), basketball hoops (100), Trolley Car Reefs (col-789): not checked this run.
+- Patches: no 1.004 found; newest still 1.003.001 (8 Dec).

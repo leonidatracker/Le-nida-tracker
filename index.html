@@ -232,8 +232,8 @@
     <div class="upd" id="updBanner">
       <svg viewBox="0 0 54 34" aria-hidden="true"><rect width="54" height="34" rx="6" fill="#123c47"/><path d="M11 28a16 16 0 0 1 32 0z" fill="#ff4f87"/><rect x="9" y="20" width="36" height="2" fill="#123c47"/><rect x="9" y="24" width="36" height="2.5" fill="#123c47"/><rect x="4" y="28" width="46" height="3" rx="1.5" fill="#1f8f8a"/></svg>
       <div>
-        <b id="updateHeadline">All 80 challenges added</b>
-        <div class="notice" id="notice">Updated 21 December 2026: all 80 challenges are now on the Side activities list, one tick each, grouped by category with what each one asks for (50 unlock One Last Thing, 70 count for 100%). We have also added the first 17 stick-up stores with their towns and counties.</div>
+        <b id="updateHeadline">57 more stick-up stores located</b>
+        <div class="notice" id="notice">Updated 22 December 2026: we have added 57 more stick-up stores, each with its town and county, so 74 of the 91 robbable stores are now on the Side activities list and the map. The rest will follow once their locations are confirmed.</div>
       </div>
     </div>
   </div>
@@ -2258,7 +2258,64 @@ const CATEGORIES = [
     { id:"act-552", name:"Stick-up: One Stop Liquor (Key Lento)", region:"Leonida", note:"Store to rob \u2013 Key Lento, Mariana County" },
     { id:"act-553", name:"Stick-up: Leonida Key Lento Mini Mart", region:"Leonida", note:"Store to rob \u2013 Key Lento, Mariana County" },
     { id:"act-554", name:"Stick-up: Xero Food Mart (Southwind)", region:"Leonida", note:"Store to rob \u2013 Southwind, Mariana County" },
-    { id:"act-555", name:"Stick-up: Xero Food Mart (Grassrivers)", region:"Grassrivers", note:"Store to rob \u2013 Grassrivers, Mariana County" }
+    { id:"act-555", name:"Stick-up: Xero Food Mart (Grassrivers)", region:"Grassrivers", note:"Store to rob \u2013 Grassrivers, Mariana County" },
+    { id:"act-556", name:"Stick-up: Randy's Big Gas Mart (Watson Bay)", region:"Leonida", note:"Store to rob \u2013 Watson Bay, Mariana County" },
+    { id:"act-557", name:"Stick-up: Poppers Convenience Store (Watson Bay)", region:"Leonida", note:"Store to rob \u2013 Watson Bay, Mariana County" },
+    { id:"act-558", name:"Stick-up: Jim's Mini Mart (Watson Bay)", region:"Leonida", note:"Store to rob \u2013 Watson Bay, Mariana County" },
+    { id:"act-559", name:"Stick-up: Xero Food Mart (Capri)", region:"Leonida", note:"Store to rob \u2013 Capri, Mariana County" },
+    { id:"act-560", name:"Stick-up: LTD Food Mart (Capri)", region:"Leonida", note:"Store to rob \u2013 Capri, Mariana County" },
+    { id:"act-561", name:"Stick-up: Three Sheets Liquor (Key Lento)", region:"Leonida", note:"Store to rob \u2013 Key Lento, Mariana County" },
+    { id:"act-562", name:"Stick-up: Leonida Truck Stop (Hamlet)", region:"Leonida", note:"Store to rob \u2013 Hamlet, Vice-Dale County" },
+    { id:"act-563", name:"Stick-up: Ramon's Groceries (Hamlet)", region:"Leonida", note:"Store to rob \u2013 Hamlet, Vice-Dale County" },
+    { id:"act-564", name:"Stick-up: Xero Food Mart (Southside)", region:"Vice City", note:"Store to rob \u2013 Southside, Vice-Dale County" },
+    { id:"act-565", name:"Stick-up: RON Stop'N'Snack (Southside)", region:"Vice City", note:"Store to rob \u2013 Southside, Vice-Dale County" },
+    { id:"act-566", name:"Stick-up: 247 (West Vice-Dale County)", region:"Leonida", note:"Store to rob \u2013 West Vice-Dale County" },
+    { id:"act-567", name:"Stick-up: 247 (Downtown)", region:"Vice City", note:"Store to rob \u2013 Downtown, Vice-Dale County" },
+    { id:"act-568", name:"Stick-up: RON Stop'N'Snack (Little Cuba)", region:"Vice City", note:"Store to rob \u2013 Little Cuba, Vice-Dale County" },
+    { id:"act-569", name:"Stick-up: Xero Food Mart (Salton)", region:"Vice City", note:"Store to rob \u2013 Salton, Vice-Dale County" },
+    { id:"act-570", name:"Stick-up: RON Stop'N'Snack (Salton)", region:"Vice City", note:"Store to rob \u2013 Salton, Vice-Dale County" },
+    { id:"act-571", name:"Stick-up: RON Stop'N'Snack (Balsero 1)", region:"Vice City", note:"Store to rob \u2013 Balsero, Vice-Dale County \u2013 one of two RON stores in Balsero" },
+    { id:"act-572", name:"Stick-up: RON Stop'N'Snack (Balsero 2)", region:"Vice City", note:"Store to rob \u2013 Balsero, Vice-Dale County \u2013 the second RON store in Balsero" },
+    { id:"act-573", name:"Stick-up: Globe Oil Food Center (Crosstown)", region:"Vice City", note:"Store to rob \u2013 Crosstown, Vice-Dale County" },
+    { id:"act-574", name:"Stick-up: Hugo's Quick-Mart (Crosstown)", region:"Vice City", note:"Store to rob \u2013 Crosstown, Vice-Dale County" },
+    { id:"act-575", name:"Stick-up: XYZ Market (Crosstown)", region:"Vice City", note:"Store to rob \u2013 Crosstown, Vice-Dale County" },
+    { id:"act-576", name:"Stick-up: Emilio's Auto Center Food Store (Rockridge)", region:"Vice City", note:"Store to rob \u2013 Rockridge, Vice-Dale County" },
+    { id:"act-577", name:"Stick-up: Rico's Convenience Store (Rockridge)", region:"Vice City", note:"Store to rob \u2013 Rockridge, Vice-Dale County" },
+    { id:"act-578", name:"Stick-up: Xero Food Mart (Rockridge)", region:"Vice City", note:"Store to rob \u2013 Rockridge, Vice-Dale County" },
+    { id:"act-579", name:"Stick-up: Blessed Food Market (La Perle)", region:"Vice City", note:"Store to rob \u2013 La Perle, Vice-Dale County" },
+    { id:"act-580", name:"Stick-up: Vetiver Minimarket (La Perle)", region:"Vice City", note:"Store to rob \u2013 La Perle, Vice-Dale County" },
+    { id:"act-581", name:"Stick-up: Xero Food Mart (La Perle)", region:"Vice City", note:"Store to rob \u2013 La Perle, Vice-Dale County" },
+    { id:"act-582", name:"Stick-up: 247 (Bayside)", region:"Vice City", note:"Store to rob \u2013 Bayside, Vice-Dale County" },
+    { id:"act-583", name:"Stick-up: RON Stop'N'Snack (Bayside)", region:"Vice City", note:"Store to rob \u2013 Bayside, Vice-Dale County" },
+    { id:"act-584", name:"Stick-up: Uncle Jack's Liquor (Bayside)", region:"Vice City", note:"Store to rob \u2013 Bayside, Vice-Dale County" },
+    { id:"act-585", name:"Stick-up: 247 (Washington Beach)", region:"Vice City", note:"Store to rob \u2013 Washington Beach, Vice-Dale County" },
+    { id:"act-586", name:"Stick-up: RON Stop'N'Snack (Washington Beach)", region:"Vice City", note:"Store to rob \u2013 Washington Beach, Vice-Dale County" },
+    { id:"act-587", name:"Stick-up: A&L Surf Mart (Vice Beach)", region:"Vice City", note:"Store to rob \u2013 Vice Beach, Vice-Dale County" },
+    { id:"act-588", name:"Stick-up: 247 (Ocean Beach)", region:"Vice City", note:"Store to rob \u2013 Ocean Beach, Vice-Dale County" },
+    { id:"act-589", name:"Stick-up: LTD Food Mart (Ocean Beach)", region:"Vice City", note:"Store to rob \u2013 Ocean Beach, Vice-Dale County" },
+    { id:"act-590", name:"Stick-up: \u00a1Superprecios! Market (Ocean Beach)", region:"Vice City", note:"Store to rob \u2013 Ocean Beach, Vice-Dale County" },
+    { id:"act-591", name:"Stick-up: One Stop Liquor (Ocean Beach)", region:"Vice City", note:"Store to rob \u2013 Ocean Beach, Vice-Dale County" },
+    { id:"act-592", name:"Stick-up: Ocean Beach Liquor", region:"Vice City", note:"Store to rob \u2013 Ocean Beach, Vice-Dale County" },
+    { id:"act-593", name:"Stick-up: 247 (Waning Sands)", region:"Leonida", note:"Store to rob \u2013 Waning Sands, Leonard County" },
+    { id:"act-594", name:"Stick-up: Xero Food Mart (Waning Sands)", region:"Leonida", note:"Store to rob \u2013 Waning Sands, Leonard County" },
+    { id:"act-595", name:"Stick-up: Alpha Convenience Store (Belville)", region:"Leonida", note:"Store to rob \u2013 Belville, Leonard County" },
+    { id:"act-596", name:"Stick-up: Xero Food Mart (Buckskin Swamp 1)", region:"Leonida", note:"Store to rob \u2013 Buckskin Swamp, Kelly County \u2013 one of two Xero stores in Buckskin Swamp" },
+    { id:"act-597", name:"Stick-up: Xero Food Mart (Buckskin Swamp 2)", region:"Leonida", note:"Store to rob \u2013 Buckskin Swamp, Kelly County \u2013 the second Xero store in Buckskin Swamp" },
+    { id:"act-598", name:"Stick-up: Xero Food Mart (South Kelly County)", region:"Leonida", note:"Store to rob \u2013 South Kelly County" },
+    { id:"act-599", name:"Stick-up: Emerald Springs Country Store", region:"Leonida", note:"Store to rob \u2013 Emerald Springs, Kelly County" },
+    { id:"act-600", name:"Stick-up: Tucker's Citrus Farms (Emerald Springs)", region:"Leonida", note:"Store to rob \u2013 Emerald Springs, Kelly County" },
+    { id:"act-601", name:"Stick-up: 247 (Emerald Springs)", region:"Leonida", note:"Store to rob \u2013 Emerald Springs, Kelly County" },
+    { id:"act-602", name:"Stick-up: Xero Food Mart (Ambrosia)", region:"Ambrosia", note:"Store to rob \u2013 Ambrosia, Kelly County" },
+    { id:"act-603", name:"Stick-up: Cane Grocery (Ambrosia)", region:"Ambrosia", note:"Store to rob \u2013 Ambrosia, Kelly County" },
+    { id:"act-604", name:"Stick-up: Ambrosia Liquors", region:"Ambrosia", note:"Store to rob \u2013 Ambrosia, Kelly County" },
+    { id:"act-605", name:"Stick-up: Bunch Farms Country Store", region:"Leonida", note:"Store to rob \u2013 North Kelly County" },
+    { id:"act-606", name:"Stick-up: Sarena's Bargain Store (Port Gellhorn)", region:"Port Gellhorn", note:"Store to rob \u2013 Port Gellhorn, Kelly County" },
+    { id:"act-607", name:"Stick-up: Dale's Shopwell (Port Gellhorn)", region:"Port Gellhorn", note:"Store to rob \u2013 Port Gellhorn, Kelly County" },
+    { id:"act-608", name:"Stick-up: Eager Beaver Express (Port Gellhorn)", region:"Port Gellhorn", note:"Store to rob \u2013 Port Gellhorn, Kelly County" },
+    { id:"act-609", name:"Stick-up: 247 (West Kalaga)", region:"Leonida", note:"Store to rob \u2013 West Kalaga, Lummox County" },
+    { id:"act-610", name:"Stick-up: 247 (Millport)", region:"Leonida", note:"Store to rob \u2013 Millport, Lummox County" },
+    { id:"act-611", name:"Stick-up: Xero Food Mart (Millport)", region:"Leonida", note:"Store to rob \u2013 Millport, Lummox County" },
+    { id:"act-612", name:"Stick-up: Trotman's Supermarket (Millport)", region:"Leonida", note:"Store to rob \u2013 Millport, Lummox County" }
   ] },
   { key:"trophies",     title:"Trophies",              items: [
     { id:"tro-01", name:"Vice Got a Price!", region:"Leonida", note:"Platinum \u2013 unlock every other trophy" },
