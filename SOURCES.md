@@ -1594,3 +1594,19 @@ Added only stores where Vice Tally's 107-store list (district + county; Game-Che
 - Stick-ups held back: towns disagree or are too vague for Righto Cash & Carry, Wells Rosa, Quick Picks Mini Mart, Delgado & Sons, Discount Liquors, Dutch Courage, Zak's Liquor, Palmis Liquor, the unbranded Liquor Store, Corked Wine Bank, Huck's Pump N Go, Redshaw's General Store and the second Grassrivers Xero; single-source: Hamlet Convenience Store, The Lock Box Gift Shoppe, Frank's Waffles, Hank's Waffles and the fast-food places (Taco Bomb, Pollo Diablo, Peewees, Chacey's, Burger Shot, other Marbles) – it isn't confirmed which of the 107 shops are among the 91 tracked.
 - Under-bridge stunts (202), basketball hoops (100), Trolley Car Reefs (col-789): not checked this run.
 - Patches: no 1.004 found; newest still 1.003.001 (8 Dec).
+
+## 23 Dec 2026
+
+### act-613 to act-776 Under-the-bridge stunts (164 of 202)
+Added only bridges where PowerPyx (all 202 named by county, read verbatim) and a second, independent guide give the same name in the same county. Mariana County (act-613 to act-647, all 35): PowerPyx and games.gg's Mariana County page (same 35 names). Vice-Dale (act-648 to act-704), Leonard (act-705 to act-733), Kelly (act-734 to act-761) and Lummox (act-762 to act-776): PowerPyx and MapMaster's under-the-bridge table (verbatim part only); games.gg also puts Hamlet Overpass, Pelican River and Catalan Key South in Vice-Dale and Terrapin Road, Emerald Bridge and Capri Bay Railroad in Kelly. Total of 202 also on All Things How and PinDrop. PinDrop gives the same names and counties as PowerPyx but follows its order, so it wasn't counted as a separate source. Notes give the county only; region "Leonida" as for the stunt jumps.
+- https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+- https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-under-the-bridge-all-mariana-county-locations/
+- https://mapmaster.io/games/grand-theft-auto-6/guides/Under%20Bridge
+- https://pindrop.gg/gta-6/checklists/under-the-bridge (cross-check only)
+- https://allthings.how/gta-6-under-the-bridge-locations/ (total only)
+
+### Not added / to check
+- Under-the-bridge, 38 held back: county disagrees (Muspachee River East and Balsero Overpass West – PowerPyx Vice-Dale, MapMaster Kelly), name disagrees (Balsero Overpass South on PowerPyx vs North on MapMaster), or only in the part of MapMaster's table that couldn't be read (Rivo Bridge, Ajax Gym/Lawton Theater, Vineyard Drive West/East, Oleander Boulevard, Washington Beach and Bonita Court footbridges, S-17 Canal Drawbridge North, Belville Canal North/Railroad, 20 Kelly bridges incl. Kalaga River, Saputka River and Draper Island ones, West Kalaga Overpass West, Kalaga Reservoir). MapMaster's county totals (Mariana 40, Vice-Dale 64, Kelly 52, Leonard 29) also differ from PowerPyx's 35/67/51/32. Gamer Guides lists 203 under its own made-up names, so it can't be matched.
+- Basketball hoops (100): PowerPyx and meowdb agree on county totals (Mariana 18, Vice-Dale 49, Leonard 14, Kelly 14, Lummox 5) but PowerPyx describes spots without place names and meowdb only numbers them; Push Square is WIP (15). Only a few could be matched (Jason's house, Key Lento; Avery Allen & Co. Aviation, Kelly) – left for a fuller list.
+- Stick-ups: remaining 17 not re-checked this run.
+- Patches: nothing newer than 1.003.001 (8 Dec) seen.
