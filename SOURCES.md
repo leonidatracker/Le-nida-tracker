@@ -1610,3 +1610,16 @@ Added only bridges where PowerPyx (all 202 named by county, read verbatim) and a
 - Basketball hoops (100): PowerPyx and meowdb agree on county totals (Mariana 18, Vice-Dale 49, Leonard 14, Kelly 14, Lummox 5) but PowerPyx describes spots without place names and meowdb only numbers them; Push Square is WIP (15). Only a few could be matched (Jason's house, Key Lento; Avery Allen & Co. Aviation, Kelly) – left for a fuller list.
 - Stick-ups: remaining 17 not re-checked this run.
 - Patches: nothing newer than 1.003.001 (8 Dec) seen.
+
+## 24 Dec 2026
+
+### act-777 to act-802 Under-the-bridge stunts (26 more, 190 of 202 now)
+Added only bridges where PowerPyx's county (read verbatim) agrees with the areas thegameswiki's under-the-bridge map gives in its own "connects" line for that bridge (read verbatim), with both ends of the span inside that county as the tracker already uses it (e.g. Port Gellhorn/Manifest Canyon/Draper Island/Frogswater/Ambrosia/Emerald Springs/North Kelly County = Kelly; Mount Kalaga National Park = Lummox; Washington Island/Oldby Island/Penmarch Isle/Catalan Island/Bayside/Washington Beach = Vice-Dale). MapMaster's table also puts all 26 in the same county (verbatim for Bonita Court Footbridge, otherwise from the part read in summary). Kelly: act-777 to act-794; Lummox: act-795 (West Kalaga Overpass West); Vice-Dale: act-796 to act-802.
+- https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+- https://thegameswiki.com/gta6/map/under-the-bridge
+- https://mapmaster.io/games/grand-theft-auto-6/guides/Under%20Bridge (cross-check)
+
+### Not added / to check
+- Under-the-bridge, last 12: spans on county borders or with disagreeing counties – North Leonard County Overpass North, Kalaga River, Kalaga River Railroad, Kalaga River Mouth (North Kelly/North Leonard), Leonida Canal (South Leonard/Emerald Springs), S-17 Canal Drawbridge North (Belville/La Perle; MapMaster says Vice-Dale), Belville Canal North and Belville Canal Railroad (Belville/Ambrosia; MapMaster says Kelly), Muspachee River East and Balsero Overpass West (PowerPyx Vice-Dale, MapMaster Kelly), Balsero Overpass South (thegameswiki and MapMaster have a Balsero Overpass North instead), Kalaga Reservoir (thegameswiki gives only Forest Mill Rd). libertycity.net's under-the-bridges page has no list.
+- Basketball hoops (100), remaining 17 stick-ups: not re-checked this run.
+- Patches: nothing newer than the 8 Dec update seen.
