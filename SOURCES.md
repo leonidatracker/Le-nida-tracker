@@ -1623,3 +1623,20 @@ Added only bridges where PowerPyx's county (read verbatim) agrees with the areas
 - Under-the-bridge, last 12: spans on county borders or with disagreeing counties – North Leonard County Overpass North, Kalaga River, Kalaga River Railroad, Kalaga River Mouth (North Kelly/North Leonard), Leonida Canal (South Leonard/Emerald Springs), S-17 Canal Drawbridge North (Belville/La Perle; MapMaster says Vice-Dale), Belville Canal North and Belville Canal Railroad (Belville/Ambrosia; MapMaster says Kelly), Muspachee River East and Balsero Overpass West (PowerPyx Vice-Dale, MapMaster Kelly), Balsero Overpass South (thegameswiki and MapMaster have a Balsero Overpass North instead), Kalaga Reservoir (thegameswiki gives only Forest Mill Rd). libertycity.net's under-the-bridges page has no list.
 - Basketball hoops (100), remaining 17 stick-ups: not re-checked this run.
 - Patches: nothing newer than the 8 Dec update seen.
+
+## 25 Dec 2026
+
+### act-803 to act-896 Basketball hoops (94 of 100)
+Added only hoops where at least two of these independent guides put the hoop at the same spot in the same town: Vandal's county-by-county list (#01–65 read verbatim, the rest in summary), PinDrop's checklist (area + county per hoop, updated 22 Dec) and The Click's area-by-area list (updated 8 Dec). MapMaster (named Key Lento, Capri, Watson Bay and Belville hoops) and PowerPyx (descriptions + county) used as cross-checks. All five agree on the county totals (Mariana 18, Vice-Dale 49, Leonard 14, Kelly 14, Lummox 5). Multi-hoop courts (prisons, Salton/Little Cuba freeway courts, Port Gellhorn and Belville courts, Ocean Beach and Washington Beach roofs) are one item per hoop. Mariana: act-803 to act-819 (17); Kelly: act-820 to act-833 (14); Vice-Dale: act-834 to act-879 (46); Leonard: act-880 to act-891 (12); Lummox: act-892 to act-896 (5). Counties for towns as already used in the tracker; Avery Allen & Co. airstrip as North Kelly County (Vandal, PinDrop).
+- https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/canastas-de-baloncesto
+- https://pindrop.gg/gta-6/checklists/basketball-hoops
+- https://www.theclick.gg/gta-6-basketball-hoop-locations/
+- https://mapmaster.io/games/grand-theft-auto-6/guides/Basketball%20Hoop (cross-check)
+- https://powerpyx.com/gta-6-all-basketball-hoop-locations (cross-check)
+- https://meowdb.com/gta6/collectibles/basketball-hoops (county totals only)
+
+### Not added / to check
+- Basketball hoops, last 6: Key Lento corner garage on Peach Palm Drive / Scuttlebutt Drive bend (sources name different streets); Downtown apartment/motel courtyard (Vandal NW 5th Street apartments vs PinDrop motel); Delamore Drive driveway (The Click only); second Vespucci Island villa; Fairview Drive x2 in Waning Sands (The Click only; Vandal has two other Waning Sands spots instead). Gamer Guides says 95 hoops and couldn't be read in full.
+- Trolley Car Reefs (col-789): PinDrop (1 km north of Maroon Key, ~25 m) and All Things How (Maroon Key) agree, but NeonLightsMedia's text says north of Maroon Key while its map caption puts it south of Key Lento – left as is; re-check next run.
+- Patches: 1.004 is not out (The Click, ViceCityPedia, GamerHeadlines, 23–24 Dec); fake 1.004 notes are circulating. Newest is still the 8 Dec fixes-only update.
+- Under-the-bridge last 12, stick-ups last 17: not re-checked this run.
