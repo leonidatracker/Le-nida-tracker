@@ -1640,3 +1640,18 @@ Added only hoops where at least two of these independent guides put the hoop at 
 - Trolley Car Reefs (col-789): PinDrop (1 km north of Maroon Key, ~25 m) and All Things How (Maroon Key) agree, but NeonLightsMedia's text says north of Maroon Key while its map caption puts it south of Key Lento – left as is; re-check next run.
 - Patches: 1.004 is not out (The Click, ViceCityPedia, GamerHeadlines, 23–24 Dec); fake 1.004 notes are circulating. Newest is still the 8 Dec fixes-only update.
 - Under-the-bridge last 12, stick-ups last 17: not re-checked this run.
+
+## 26 Dec 2026
+
+### col-789 Underwater discovery: Trolley Car Reefs (spot confirmed)
+PinDrop (1.0 km north of Maroon Key, about 25 m, Mariana County) and MapMaster (north of Maroon Key, Mariana County, in its own table) agree; All Things How (Maroon Key, 25 m) and NeonLightsMedia's text (north of Maroon Key) also agree. U7BUY (west of Key Lento) and Gfinity (east of Vice-Dale) disagree but are outnumbered.
+- https://pindrop.gg/gta-6/checklists/underwater-discoveries
+- https://mapmaster.io/games/grand-theft-auto-6/guides/Underwater%20Discovery
+- https://allthings.how/gta-6-underwater-discoveries-locations/ (cross-check)
+- https://www.neonlightsmedia.com/blog/gta-6-underwater-discoveries (cross-check)
+
+### Not added / to check
+- Stick-ups, last 17: PinDrop (90 stores) now gives towns for most held-back stores (e.g. Righto Cash & Carry – Hamlet; Wells Rosa – Peacock Bay; Quick Picks – Downtown; Delgado & Sons – Balsero; Discount Liquors – Southside; Dutch Courage – Crosstown; Zak's and Palmis Liquor – La Perle; Liquor Store – Salton; Corked Wine Bank – Ocean Beach; Huck's Pump N Go – Grayson; Redshaw's – Forest Mill Rd, Lummox; Frank's Waffles – Tequesta; Hank's Waffles – Port Gellhorn), but Gamer Guides, All Things How and meowdb give names only, and Vice Tally / DiscoverLeonida couldn't be re-read this run. Single source, so held back.
+- Basketball hoops, last 6: Push Square (still WIP, 15 listed) confirms the Key Lento garage hoop on the bend between Peach Palm Dr and Scuttlebutt Dr, but sources still disagree on that one; nothing new for the Downtown courtyard, Delamore Drive, Vespucci villa or Waning Sands hoops. GTABase's map couldn't be fetched.
+- Under-the-bridge last 12: not re-checked (border spans).
+- Patches: no 1.004 yet (The Click, GamerHeadlines, ViceCityPedia); newest is still 1.003.001.
