@@ -1655,3 +1655,22 @@ PinDrop (1.0 km north of Maroon Key, about 25 m, Mariana County) and MapMaster (
 - Basketball hoops, last 6: Push Square (still WIP, 15 listed) confirms the Key Lento garage hoop on the bend between Peach Palm Dr and Scuttlebutt Dr, but sources still disagree on that one; nothing new for the Downtown courtyard, Delamore Drive, Vespucci villa or Waning Sands hoops. GTABase's map couldn't be fetched.
 - Under-the-bridge last 12: not re-checked (border spans).
 - Patches: no 1.004 yet (The Click, GamerHeadlines, ViceCityPedia); newest is still 1.003.001.
+
+## 27 Dec 2026
+
+### act-897 to act-903 Stick-ups (7 more, 81 of 91 now)
+Added only stores where PinDrop's stick-up checklist (area per store, updated 22 Dec) and All Things How's stick-up map page (area per store) give the same neighbourhood: Righto Cash & Carry – Hamlet (act-897), Wells Rosa – Peacock Bay (act-898), Dutch Courage – Crosstown (act-899), Zak's Liquor – La Perle (act-900), Frank's Waffles – Tequesta (act-901), Hank's Waffles – Port Gellhorn (act-902). Pollo Diablo – Ocean Beach (act-903): PinDrop gives Ocean Beach, and All Things How's 91-store table lists it as "Pollo Diablo – Ocean Beach". Counties as already used in the tracker for those neighbourhoods.
+- https://pindrop.gg/gta-6/checklists/stick-ups
+- https://allthings.how/gta-6/map/stick-up/
+- https://allthings.how/gta-6-stick-up-locations/ (Pollo Diablo; total of 91)
+
+### act-152 Smash 'n' Grab: Marshal's (neighbourhood added)
+libertycity.net's Marshal's map page and KeenGamer's jewellery store list both put it in Vice Beach (Vice-Dale County); region set to Vice City like the other Vice Beach items. Id unchanged.
+- https://libertycity.net/map/gta6/634-marshals.html
+- https://www.keengamer.com/articles/guides/all-20-jewelry-store-locations-in-gta-6/
+
+### Not added / to check
+- Stick-ups, last 10: Quick Picks Mini Mart (Downtown), Delgado & Sons (Balsero), Discount Liquors (Southside), Palmis Liquor (La Perle), Liquor Store (Salton), Corked Wine Bank (Ocean Beach), Huck's Pump N Go (Grayson), Redshaw's General Store (Forest Mill Rd, Lummox) – PinDrop only; All Things How's table lists them by name only. Burger Shot – Ocean Beach is only on All Things How. meowdb (45 stores, 27 Nov) gives names only.
+- Smash 'n' Grabs: Akoya Jewelers and Casa De Empeno – only libertycity.net gives Vice Beach (KeenGamer has an "Ayoka Jewelers" in Vice Beach, possibly the same shop, unconfirmed). Left at county level.
+- Basketball hoops last 6, under-the-bridge last 12: not re-checked.
+- Patches: still no 1.004 (The Click, 24 Dec); newest is the 8 Dec fixes-only update.
