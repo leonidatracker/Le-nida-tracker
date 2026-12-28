@@ -1674,3 +1674,17 @@ libertycity.net's Marshal's map page and KeenGamer's jewellery store list both p
 - Smash 'n' Grabs: Akoya Jewelers and Casa De Empeno – only libertycity.net gives Vice Beach (KeenGamer has an "Ayoka Jewelers" in Vice Beach, possibly the same shop, unconfirmed). Left at county level.
 - Basketball hoops last 6, under-the-bridge last 12: not re-checked.
 - Patches: still no 1.004 (The Click, 24 Dec); newest is the 8 Dec fixes-only update.
+
+## 28 Dec 2026
+
+### act-904 to act-908 Stick-ups (5 more, 86 of 91 now)
+Added only where game-checklists.com's stick-up checklist (neighbourhood and county per store, updated 19 Dec) agrees with the neighbourhood PinDrop's stick-up checklist gave (recorded 26–27 Dec): Quick Picks Mini Mart – Downtown (act-904), Delgado & Sons – Balsero (act-905), Discount Liquors – Southside (act-906), Corked Wine Bank – Ocean Beach (act-907). Burger Shot – Ocean Beach (act-908): game-checklists and All Things How's 91-store table both list it, and allgtaworld names one Burger Shot in Ocean Beach.
+- https://game-checklists.com/gta6/stick-ups-checklist/
+- https://pindrop.gg/gta-6/checklists/stick-ups (couldn't be re-read today; areas as recorded on 26–27 Dec)
+- https://allthings.how/gta-6-stick-up-locations/ (Burger Shot – Ocean Beach)
+- https://allgtaworld.com/guides/gta-6-stick-ups (Burger Shot in Ocean Beach)
+
+### Not added / to check
+- Stick-ups, last 5: Palmis Liquor (PinDrop La Perle vs game-checklists "south-west of La Perle"); Huck's Pump N Go (PinDrop Grayson vs game-checklists Mount Kalaga National Park); Redshaw's General Store (both say Forest Mill Rd, Lummox, but game-checklists' entry was only seen in a summary of the page); "Liquor Store" (PinDrop Salton; game-checklists gives Vice City only). gta6hundredpercent.com and leonida.kai-janicek.de (87 stores each) give area headings only.
+- Basketball hoops, last 6: PowerPyx's full list (100, 23 Nov) gives county only. Delamore Drive and Fairview Drive hoops are still The Click only; Downtown courtyard is a motel on PinDrop but an apartment on The Click/PowerPyx; second Vespucci hoop is a villa back yard on PinDrop but a "Neptune Circle property" on The Click.
+- Patches: still no 1.004 (The Click, GamerHeadlines, ViceCityPedia; fake notes still circulating). Newest is the 8 Dec fixes-only update.
