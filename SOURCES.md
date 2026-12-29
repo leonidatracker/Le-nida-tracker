@@ -1702,3 +1702,10 @@ Muspachee River East (act-909) and Balsero Overpass West (act-910): PowerPyx lis
 - Stick-ups, last 5: All Things How (updated 25 Dec) still lists Palmis Liquor, Huck's Pump N Go, Redshaw's General Store and "Liquor Store" by name only; meowdb unchanged (27 Nov). PinDrop and game-checklists couldn't be read this run.
 - Basketball hoops, last 6: not re-checked.
 - Patches: 1.004 still not out (The Click, GamerHeadlines, ViceCityPedia, WindowsForum); newest is still the 8 Dec fixes-only update.
+
+### Guide: gta-6-smash-n-grab-locations (29 Dec 2026)
+Store list, counties, takes, unlocks, 34-of-35 for 100% and Sneakthief all come from the tracker data (sources above). Extra claims in the "How a Smash 'n' Grab works" section, each on at least two of these pages: targets listed under Map > Robberies (allthings.how, FinalBoss); smash the display cases and loot the back-room safe where there is one, as cases alone may not count (PowerPyx, FinalBoss; allthings.how also mentions the safe); back-room door opens with the snap gun (allthings.how, FinalBoss); loot is sold to a fence afterwards (PowerPyx, allthings.how, FinalBoss). None of the pages names the store that doesn't count for 100%. Not used: per-store security levels (allthings.how and KeenGamer disagree), restocking/re-robbing (allthings.how only), Sneakthief method (AlcastHQ via The Droid Guy only).
+- https://powerpyx.com/gta-6-all-smash-n-grabs-locations
+- https://allthings.how/gta-6-smash-and-grab-locations/
+- https://finalboss.io/gta-6-smash-n-grab-locations
+- https://www.keengamer.com/articles/guides/all-20-jewelry-store-locations-in-gta-6/
