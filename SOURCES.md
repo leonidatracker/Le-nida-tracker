@@ -1688,3 +1688,17 @@ Added only where game-checklists.com's stick-up checklist (neighbourhood and cou
 - Stick-ups, last 5: Palmis Liquor (PinDrop La Perle vs game-checklists "south-west of La Perle"); Huck's Pump N Go (PinDrop Grayson vs game-checklists Mount Kalaga National Park); Redshaw's General Store (both say Forest Mill Rd, Lummox, but game-checklists' entry was only seen in a summary of the page); "Liquor Store" (PinDrop Salton; game-checklists gives Vice City only). gta6hundredpercent.com and leonida.kai-janicek.de (87 stores each) give area headings only.
 - Basketball hoops, last 6: PowerPyx's full list (100, 23 Nov) gives county only. Delamore Drive and Fairview Drive hoops are still The Click only; Downtown courtyard is a motel on PinDrop but an apartment on The Click/PowerPyx; second Vespucci hoop is a villa back yard on PinDrop but a "Neptune Circle property" on The Click.
 - Patches: still no 1.004 (The Click, GamerHeadlines, ViceCityPedia; fake notes still circulating). Newest is the 8 Dec fixes-only update.
+
+## 29 Dec 2026
+
+### act-909 to act-911 Under-the-bridge stunts (3 more, 193 of 202 now)
+Muspachee River East (act-909) and Balsero Overpass West (act-910): PowerPyx lists both under its Vice-Dale County heading (read verbatim) and PinDrop's under-the-bridge checklist (county per bridge, updated 25 Dec) also gives Vice-Dale County. MapMaster's Kelly is outnumbered. Leonida Canal (act-911): PinDrop gives Kelly County, and MagicGameWorld's Leonida Canal page puts the plain "Leonida Canal" crossing (County Route 62) under Kelly County.
+- https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+- https://pindrop.gg/gta-6/checklists/under-the-bridge
+- https://www.magicgameworld.com/gta-6-leonida-canal-bridge-flights-railroad-southwest-southeast/ (act-911)
+
+### Not added / to check
+- Under-the-bridge, last 9: PinDrop gives Kelly for North Leonard County Overpass North, Kalaga River, Kalaga River Railroad and Kalaga River Mouth; Leonard for S-17 Canal Drawbridge North, Belville Canal North and Belville Canal Railroad; Lummox for Kalaga Reservoir. PowerPyx's headings for these were only seen in a summary of the page, and MagicGameWorld's Kalaga River page gives no county (calls the span North Kelly/North Leonard), so held back. Balsero Overpass South (PowerPyx) vs North (PinDrop, thegameswiki, MapMaster) still unresolved.
+- Stick-ups, last 5: All Things How (updated 25 Dec) still lists Palmis Liquor, Huck's Pump N Go, Redshaw's General Store and "Liquor Store" by name only; meowdb unchanged (27 Nov). PinDrop and game-checklists couldn't be read this run.
+- Basketball hoops, last 6: not re-checked.
+- Patches: 1.004 still not out (The Click, GamerHeadlines, ViceCityPedia, WindowsForum); newest is still the 8 Dec fixes-only update.
