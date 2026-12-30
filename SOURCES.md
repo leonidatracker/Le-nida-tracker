@@ -1709,3 +1709,20 @@ Store list, counties, takes, unlocks, 34-of-35 for 100% and Sneakthief all come 
 - https://allthings.how/gta-6-smash-and-grab-locations/
 - https://finalboss.io/gta-6-smash-n-grab-locations
 - https://www.keengamer.com/articles/guides/all-20-jewelry-store-locations-in-gta-6/
+
+## 30 Dec 2026
+
+### act-912 to act-915 Stick-ups (4 more, 90 of 91 now)
+- act-912 Palmis Liquor – La Perle: PinDrop's stick-up checklist (read in full today) and All Things How's liquor-store table (Area column, read in full today) both give La Perle. County follows the tracker's other La Perle stores.
+- act-913 "Liquor Store" – Salton: PinDrop (Westbrook Dr, Salton) and All Things How's liquor-store table (Salton) agree. PinDrop's map-link slug says Little Cuba, but its printed text says Salton, so Salton is used.
+- act-914 Huck's Pump N Go and act-915 Redshaw's General Store – Lummox County: both listed under PowerPyx's "Lummox County" heading (read verbatim). PinDrop gives Forest Mill Rd, Lummox County for Redshaw's and Grayson (a Lummox County town) for Huck's. Town/road left out of the notes because only one source gives them (game-checklists put Huck's in Mount Kalaga National Park, also Lummox County).
+- https://pindrop.gg/gta-6/checklists/stick-ups
+- https://allthings.how/gta-6-liquor-store-locations/
+- https://www.powerpyx.com/gta-6-all-convenience-stores-locations/
+
+### Not added / to check
+- Stick-ups: the earlier "last 10/last 5" lists only ever named nine stores, so one of All Things How's 91 is still unidentified in the tracker – compare names against the full 91-store table next run.
+- Under-the-bridge, last 9: PowerPyx's Kelly/Leonard/Lummox sections were again only seen in a summary (page cut at ~40k of ~123k characters). Its verbatim Vice-Dale list does use "Balsero Overpass South". libertycity.net's list doesn't render; allthings.how numbers bridges by area, no names.
+- Basketball hoops, last 6: not re-checked.
+- Patches: still no 1.004 (The Click, 24 Dec; op.gg and Insider Gaming list nothing after 1.003). Fixes only.
+- game-checklists.com couldn't be read this run.
