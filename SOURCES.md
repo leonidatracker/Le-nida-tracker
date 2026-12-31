@@ -1726,3 +1726,23 @@ Store list, counties, takes, unlocks, 34-of-35 for 100% and Sneakthief all come 
 - Basketball hoops, last 6: not re-checked.
 - Patches: still no 1.004 (The Click, 24 Dec; op.gg and Insider Gaming list nothing after 1.003). Fixes only.
 - game-checklists.com couldn't be read this run.
+
+## 31 Dec 2026
+
+### act-916 to act-923 Under-the-bridge stunts (8 more, 201 of 202 now)
+PowerPyx's page was read in full this time (all five county headings, 35+67+32+51+17 = 202) and agrees with PinDrop's under-the-bridge checklist (county per bridge, updated 25 Dec) on every one:
+- Kelly County: North Leonard County Overpass North (act-916), Kalaga River (act-917), Kalaga River Railroad (act-918), Kalaga River Mouth (act-919)
+- Leonard County: S-17 Canal Drawbridge North (act-920), Belville Canal North (act-921), Belville Canal Railroad (act-922)
+- Lummox County: Kalaga Reservoir (act-923)
+- https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/
+- https://pindrop.gg/gta-6/checklists/under-the-bridge
+
+### act-924 Stick-up: Xero Food Mart (Grassrivers 2) – 91 of 91 now
+The store missing from the tracker was the second Xero Food Mart in Grassrivers. All Things How's 91-store table (updated 25 Dec) lists "Xero Food Mart – Grassrivers" twice, and PinDrop's checklist lists a second Grassrivers Xero store with Mariana County. County matches the tracker's other Grassrivers entry (act-555).
+- https://allthings.how/gta-6-stick-up-locations/
+- https://pindrop.gg/gta-6/checklists/stick-ups
+
+### Not added / to check
+- Under-the-bridge, last one: PowerPyx has "Balsero Overpass South" (Vice-Dale #13), PinDrop "Balsero Overpass North" – same county, name still disagrees.
+- Basketball hoops, last 6: not re-checked.
+- Patches: still no 1.004 (The Click, 24 Dec; op.gg and Insider Gaming list nothing newer). Fixes only.
