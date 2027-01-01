@@ -232,8 +232,8 @@
     <div class="upd" id="updBanner">
       <svg viewBox="0 0 54 34" aria-hidden="true"><rect width="54" height="34" rx="6" fill="#123c47"/><path d="M11 28a16 16 0 0 1 32 0z" fill="#ff4f87"/><rect x="9" y="20" width="36" height="2" fill="#123c47"/><rect x="9" y="24" width="36" height="2.5" fill="#123c47"/><rect x="4" y="28" width="46" height="3" rx="1.5" fill="#1f8f8a"/></svg>
       <div>
-        <b id="updateHeadline">All 91 stick-up stores now located</b>
-        <div class="notice" id="notice">Updated 31 December 2026: the last stick-up store is in – a second Xero Food Mart in Grassrivers, Mariana County – so all 91 are now listed. Eight more under-the-bridge stunts also have their county (Kalaga River, Belville Canal and Kalaga Reservoir among them), taking that list to 201 of 202.</div>
+        <b id="updateHeadline">All 202 under-the-bridge stunts now listed</b>
+        <div class="notice" id="notice">Updated 1 January 2027: the last under-the-bridge stunt is in – Balsero Overpass North in Vice-Dale County – so all 202 are now listed. Thirteen collectibles on Ocean Beach, Washington Beach, Draper Island, Little Hardin Island and off Key Lento now show their county, so they appear on the map.</div>
       </div>
     </div>
   </div>
@@ -592,15 +592,15 @@ const CATEGORIES = [
     { id:"col-261", name:"WAiNK Curiosity: Selkie Hole", region:"Leonida", note:"Western Emerald Springs, Kelly County \u2013 scan with the WAiNK app" },
     { id:"col-48", name:"WAiNK Sculpture: Triangler Sculpture", region:"Leonida", note:"Corsair Key, Mariana County \u2013 scan with the WAiNK app" },
     { id:"col-49", name:"WAiNK Sculpture: Pixel Fountain", region:"Vice City", note:"Tequesta, Vice City \u2013 scan with the WAiNK app" },
-    { id:"col-50", name:"WAiNK Sculpture: Neptune Rises", region:"Leonida", note:"Washington Beach, Vice Beach \u2013 scan with the WAiNK app" },
-    { id:"col-51", name:"WAiNK Sculpture: Vice Museum of Art Sculpture", region:"Leonida", note:"Washington Beach, Vice Beach \u2013 scan with the WAiNK app" },
-    { id:"col-52", name:"WAiNK Sculpture: Princes Robot Bubblegum Statue", region:"Leonida", note:"Washington Beach, Vice Beach \u2013 scan with the WAiNK app" },
+    { id:"col-50", name:"WAiNK Sculpture: Neptune Rises", region:"Leonida", note:"Washington Beach, Vice Beach, Vice-Dale County \u2013 scan with the WAiNK app" },
+    { id:"col-51", name:"WAiNK Sculpture: Vice Museum of Art Sculpture", region:"Leonida", note:"Washington Beach, Vice Beach, Vice-Dale County \u2013 scan with the WAiNK app" },
+    { id:"col-52", name:"WAiNK Sculpture: Princes Robot Bubblegum Statue", region:"Leonida", note:"Washington Beach, Vice Beach, Vice-Dale County \u2013 scan with the WAiNK app" },
     { id:"col-53", name:"WAiNK Sculpture: Monument of Leonidan Supremacy", region:"Leonida", note:"Manifest Canyon, Kelly County \u2013 scan with the WAiNK app" },
     { id:"col-125", name:"WAiNK Sculpture: Gimme All Your Oil", region:"Vice City", note:"Decor District, Vice City \u2013 scan with the WAiNK app" },
     { id:"col-126", name:"WAiNK Sculpture: Grassrivers Visitor Center Statue", region:"Leonida", note:"Shoeless Keys, Mariana County \u2013 scan with the WAiNK app" },
     { id:"col-127", name:"WAiNK Sculpture: Junkyard T-Rex", region:"Leonida", note:"Lummox County (guides differ on the exact area: Mount Kalaga National Park or Tallaloko) \u2013 scan with the WAiNK app" },
     { id:"col-128", name:"WAiNK Sculpture: Fatal Incursion Plaque", region:"Leonida", note:"Key Lento, Mariana County \u2013 scan with the WAiNK app" },
-    { id:"col-129", name:"WAiNK Sculpture: Large Lure", region:"Leonida", note:"Ocean Beach, Vice Beach \u2013 scan with the WAiNK app" },
+    { id:"col-129", name:"WAiNK Sculpture: Large Lure", region:"Leonida", note:"Ocean Beach, Vice Beach, Vice-Dale County \u2013 scan with the WAiNK app" },
     { id:"col-130", name:"WAiNK Sculpture: The Wonder Whale", region:"Leonida", note:"Key Lento, Mariana County \u2013 scan with the WAiNK app" },
     { id:"col-262", name:"WAiNK Sculpture: Leonida Snow", region:"Vice City", note:"South-east Downtown Vice City, at Mariner's Hwy and Catalan Blvd \u2013 scan with the WAiNK app" },
     { id:"col-263", name:"WAiNK Sculpture: Flam Gummies", region:"Vice City", note:"Bayside, Vice City \u2013 in the water outside Panos Plaza \u2013 scan with the WAiNK app" },
@@ -618,7 +618,7 @@ const CATEGORIES = [
     { id:"col-56", name:"Kenton shipwreck: Nuestra Se\u00f1ora Lujuriosa", region:"Leonida", note:"South-west side of the hook-shaped islet off Key Lento, Mariana County \u2013 6 treasures" },
     { id:"col-57", name:"Kenton shipwreck: Urca de Cinco Torres", region:"Leonida", note:"Beside the hook-shaped islet off south-east Key Lento, Mariana County \u2013 6 treasures" },
     { id:"col-58", name:"Kenton shipwreck: Urca de Santa Sierra", region:"Leonida", note:"East of the two wrecks by the small island chain off Key Lento, Mariana County \u2013 6 treasures" },
-    { id:"col-59", name:"Kenton shipwreck: Nuestra Se\u00f1ora del Ocio", region:"Leonida", note:"East of Key Lento, past the islet north-east of Kenton's shop \u2013 the Island Dreams wreck; 10 gold doubloons. An intro wreck, not one of Kenton's 7 treasure sets" },
+    { id:"col-59", name:"Kenton shipwreck: Nuestra Se\u00f1ora del Ocio", region:"Leonida", note:"East of Key Lento, Mariana County, past the islet north-east of Kenton's shop \u2013 the Island Dreams wreck; 10 gold doubloons. An intro wreck, not one of Kenton's 7 treasure sets" },
     { id:"col-273", name:"Kenton shipwreck: Belpoint Strait (dive site)", region:"Leonida", note:"Open water off southern Belpoint, west of Bobcat Bight, Mariana County \u2013 one of Kenton's 7 sets but not a wreck; 5 relics" },
     { id:"col-274", name:"Kenton shipwreck: Bobcat Dive Site", region:"Leonida", note:"Open water just west of Bobcat Key, Mariana County \u2013 one of Kenton's 7 sets but not a wreck; 6 relics" },
     { id:"col-60", name:"Backyard Wrestling card: J.D. Wild", region:"Leonida", note:"Grayson, Lummox County \u2013 box on the rear deck of the house just north of the Pay 'n' Spray; can instead turn up in a Grassrivers shack built into a giant gator's head" },
@@ -628,7 +628,7 @@ const CATEGORIES = [
     { id:"col-64", name:"Los Santos Corkers card: Aoi Watanabe", region:"Vice City", note:"Peacock Bay, Vice City \u2013 north-west rooftop tower of the mall with Nola \u2013 Peacock Bay" },
     { id:"col-65", name:"Los Santos Corkers card: Victor Maravilla", region:"Port Gellhorn", note:"Gellhorn, Kelly County \u2013 on the fridge in the Starlet Motel kitchen; missable, as the kitchen is shut off after Chapter 2" },
     { id:"col-66", name:"Los Santos Corkers card: Franklin Turner (Bronze)", region:"Leonida", note:"Belville, Leonard County \u2013 on the counter in a break-in garage on the northern row of houses, west of Andy's house" },
-    { id:"col-67", name:"Los Santos Corkers card: Carlos Larios (Bronze)", region:"Leonida", note:"Ocean Beach, Vice Beach \u2013 on the ground in the west dugout of the baseball field in the park's north-west corner" },
+    { id:"col-67", name:"Los Santos Corkers card: Carlos Larios (Bronze)", region:"Leonida", note:"Ocean Beach, Vice Beach, Vice-Dale County \u2013 on the ground in the west dugout of the baseball field in the park's north-west corner" },
     { id:"col-68", name:"Vice City Narcos card: Kyle Lewicki", region:"Vice City", note:"Bayside, Vice City \u2013 on a bench in the back corridor of Dynamix Fitness" },
     { id:"col-69", name:"Right Wing: America's Hero card: Flamer (Red)", region:"Leonida", note:"Grayson, Lummox County \u2013 shelf on the upper walkway of the Williams Guest House in the town centre" },
     { id:"col-70", name:"Right Wing: America's Hero card: Flamer (White)", region:"Leonida", note:"Watson Bay, Mariana County \u2013 board on the side of the toilet block at the campground on the area's east edge" },
@@ -649,7 +649,7 @@ const CATEGORIES = [
     { id:"col-85", name:"Los Santos Pounders card: Maximus Goldbart (Yellow)", region:"Leonida", note:"Waning Sands, Leonard County \u2013 garage of the villa east of the Pay 'n' Spray (same spot as the Pegassi Vitello wish-list car)" },
     { id:"col-86", name:"Los Santos Pounders card: Laki Maivia (Bronze)", region:"Grassrivers", note:"Cottonmouth Lake, Grassrivers \u2013 safe in a trailer on the south-west shore; code 44017 (from the photos on the wall)" },
     { id:"col-87", name:"Liberty City Wrath card: Alvin Orlowski", region:"Vice City", note:"La Perle, Vice City \u2013 top-floor apartment just east of the Drip Drops clothes shop" },
-    { id:"col-88", name:"Liberty City Wrath card: Anthony Poke II (Red)", region:"Leonida", note:"Washington Beach, Vice Beach \u2013 board in the upstairs corridor of Ajax Gym; go up the stairs behind the treadmills or come in from the roof" },
+    { id:"col-88", name:"Liberty City Wrath card: Anthony Poke II (Red)", region:"Leonida", note:"Washington Beach, Vice Beach, Vice-Dale County \u2013 board in the upstairs corridor of Ajax Gym; go up the stairs behind the treadmills or come in from the roof" },
     { id:"col-89", name:"Liberty City Wrath card: Robbie Stine (Silver)", region:"Mount Kalaga", note:"Mount Kalaga National Park, Lummox County \u2013 office up a ladder on the smokestack building south of 247 Gas (West Kalaga)" },
     { id:"col-90", name:"Nine1Nine Dancers card: Serena (Gold)", region:"Vice City", note:"Peacock Estates, Vice City \u2013 inside the garage of the southernmost estate in the area" },
     { id:"col-91", name:"Liberty City Swingers card: Lalo Velasco (Gold)", region:"Leonida", note:"Capri, Mariana County \u2013 on a shelf in the garage of the first house east of the beach" },
@@ -660,8 +660,8 @@ const CATEGORIES = [
     { id:"col-96", name:"America's Next Top Hooker card: Chastity", region:"Vice City", note:"Decor District, Vice City \u2013 table at the back of the neon-lit garage full of robots, north-east of Stockyard Speedshop" },
     { id:"col-97", name:"America's Next Top Hooker card: Kalisha (Silver)", region:"Leonida", note:"Bonanza, Lummox County \u2013 end of the dock south-west of town" },
     { id:"col-98", name:"Vice City Club de Futbol card: Ayokunumi Kasimu", region:"Port Gellhorn", note:"Western Port Gellhorn, Kelly County \u2013 top row of the eastern bleachers at the scruffy football pitch off Gellhorn Ave, beside a backpack (another copy is in a yellow SCOOP container west of Roval Jewelry, Decor District)" },
-    { id:"col-99", name:"Vice City Club de Futbol card: Ian Harris (Silver)", region:"Leonida", note:"Ocean Beach, Vice Beach \u2013 in the orange lifeguard tower east along the sand from Ocean View Rooftop Bar" },
-    { id:"col-100", name:"Vice City Club de Futbol card: Ian Harris (Pink)", region:"Leonida", note:"Ocean Beach, Vice Beach \u2013 south-east corner flat on the top floor of the square apartment block south-west of the WHS shoe shop" },
+    { id:"col-99", name:"Vice City Club de Futbol card: Ian Harris (Silver)", region:"Leonida", note:"Ocean Beach, Vice Beach, Vice-Dale County \u2013 in the orange lifeguard tower east along the sand from Ocean View Rooftop Bar" },
+    { id:"col-100", name:"Vice City Club de Futbol card: Ian Harris (Pink)", region:"Leonida", note:"Ocean Beach, Vice Beach, Vice-Dale County \u2013 south-east corner flat on the top floor of the square apartment block south-west of the WHS shoe shop" },
     { id:"col-101", name:"Delights Dancers card: Vicki", region:"Port Gellhorn", note:"Gellhorn, Kelly County \u2013 floor by the toilet in the Starlet Motel office bathroom; missable, can't be reached after Chapter 2" },
     { id:"col-102", name:"Delights Dancers card: Harley", region:"Port Gellhorn", note:"Port Gellhorn, Kelly County \u2013 booth seat on the east wall inside Delights; still reachable after Chapter 2" },
     { id:"col-103", name:"Delights Dancers card: Tracy", region:"Vice City", note:"Salton, Vice City \u2013 rooftop room on the building east of the Hit 'n' Run Salton race start; ladder at the back" },
@@ -693,7 +693,7 @@ const CATEGORIES = [
     { id:"col-182", name:"Vice City Club de Futbol card: Badge (Silver)", region:"Mount Kalaga", note:"Mount Kalaga National Park, Lummox County \u2013 loft of the open hut near the summit (climb the ladder)" },
     { id:"col-183", name:"Vice City Club de Futbol card: Lupin de Juarez", region:"Leonida", note:"Key Lento, Mariana County \u2013 in the trailer east of The Rusty Anchor" },
     { id:"col-184", name:"Liberty City Swingers card: Garth Buxton", region:"Leonida", note:"Belville, Leonard County \u2013 wall phone box behind the Cellerica warehouse east of Brilliant Cuts" },
-    { id:"col-185", name:"Liberty City Swingers card: Seo-Jun Kim", region:"Leonida", note:"Ocean Beach, Vice Beach \u2013 top of the tall stairs at the north-west corner of the baseball stands" },
+    { id:"col-185", name:"Liberty City Swingers card: Seo-Jun Kim", region:"Leonida", note:"Ocean Beach, Vice Beach, Vice-Dale County \u2013 top of the tall stairs at the north-west corner of the baseball stands" },
     { id:"col-186", name:"Liberty City Swingers card: Juan Carlos Garcia", region:"Leonida", note:"Key Lento, Mariana County \u2013 box in a garage in the middle of the island" },
     { id:"col-187", name:"Liberty City Penetrators card: D'Angelou Miles", region:"Leonida", note:"Waning Sands, Leonard County \u2013 on the L-shaped couch on the top-floor back balcony of a tan waterfront house on Catalan Blvd, south-east of the Xero store; use the back stairs" },
     { id:"col-188", name:"Liberty City Penetrators card: Noah Marcus (Gold)", region:"Leonida", note:"Riquezas Keys, Mariana County \u2013 northern lookout on the big south-west island" },
@@ -710,15 +710,15 @@ const CATEGORIES = [
     { id:"col-199", name:"America's Next Top Hooker card: Kalvyn", region:"Vice City", note:"Crosstown, Vice City \u2013 phone box on the Big House Storage roof (another copy is in a yellow container west of Roval Jewelry, Decor District)" },
     { id:"col-200", name:"America's Next Top Hooker card: Drake (Silver)", region:"Leonida", note:"Mariana County \u2013 campsite by the sun lounger on the small island east of the Key Lento Pay 'n' Spray" },
     { id:"col-201", name:"America's Next Top Hooker card: Drake (Gold)", region:"Leonida", note:"Lummox County \u2013 in the burnt-out hut east of MacAlister Gold Mine" },
-    { id:"col-202", name:"Delights Dancers card: Amber", region:"Leonida", note:"Draper Island \u2013 yellow phone box on the north wall by the southern guard posts (another copy is west of Cafe Orquidea, Ocean Beach)" },
+    { id:"col-202", name:"Delights Dancers card: Amber", region:"Leonida", note:"Draper Island, Kelly County \u2013 yellow phone box on the north wall by the southern guard posts (another copy is west of Cafe Orquidea, Ocean Beach)" },
     { id:"col-203", name:"Delights Dancers card: Thelma", region:"Leonida", note:"Key Lento, Mariana County \u2013 control room at the top of the central tower" },
     { id:"col-204", name:"Delights Dancers card: Nicole", region:"Leonida", note:"Hamlet, Vice-Dale County \u2013 upper-right flat in the middle row of apartments south of the prison" },
     { id:"col-205", name:"Delights Dancers card: Chip", region:"Leonida", note:"North end of Watson Bay, Mariana County \u2013 on the toilet seat in the upstairs bathroom of the riverside house on the west side" },
     { id:"col-206", name:"Delights Dancers card: Cleo", region:"Mount Kalaga", note:"Mount Kalaga National Park, Lummox County \u2013 building south of Kalaga Reservoir" },
-    { id:"col-207", name:"Jack of Hearts Dancers card: Zaria 'Ri Ri' Luckett (Gold)", region:"Leonida", note:"Little Hardin Island \u2013 south shore, by the jet ski and sun lounger" },
+    { id:"col-207", name:"Jack of Hearts Dancers card: Zaria 'Ri Ri' Luckett (Gold)", region:"Leonida", note:"Little Hardin Island, Leonard County \u2013 south shore, by the jet ski and sun lounger" },
     { id:"col-208", name:"Nine1Nine Dancers card: Chrissie (Pink)", region:"Port Gellhorn", note:"Port Gellhorn, Kelly County \u2013 derelict trailer east of Pay 'n' Spray" },
     { id:"col-209", name:"Nine1Nine Dancers card: Clarissa (Silver)", region:"Leonida", note:"Capri, Mariana County \u2013 house garage on the north-west peninsula" },
-    { id:"col-210", name:"Nine1Nine Dancers card: Lavinia (Deep Red)", region:"Leonida", note:"Draper Island \u2013 office in the warehouse inside the restricted area" },
+    { id:"col-210", name:"Nine1Nine Dancers card: Lavinia (Deep Red)", region:"Leonida", note:"Draper Island, Kelly County \u2013 office in the warehouse inside the restricted area" },
     { id:"col-211", name:"Nine1Nine Dancers card: Jesenia (Gold)", region:"Vice City", note:"Vespucci Island, Vice City \u2013 upstairs dog room of the south-west mansion" },
     { id:"col-212", name:"Nine1Nine Dancers card: Georgia", region:"Leonida", note:"Key Lento, Mariana County \u2013 back room of Steven Strachan Construction, entered from behind next to the green container" },
     { id:"col-213", name:"The Legends of Ratface card: Silver Age Betrayal (Purple)", region:"Leonida", note:"Watson Bay, Mariana County \u2013 garage of the rectangular house west of Top Fun Drones" },
@@ -2627,7 +2627,8 @@ const CATEGORIES = [
     { id:"act-921", name:"Under the bridge: Belville Canal North", region:"Leonida", note:"One of the 202 under-the-bridge stunts \u2013 Leonard County" },
     { id:"act-922", name:"Under the bridge: Belville Canal Railroad", region:"Leonida", note:"One of the 202 under-the-bridge stunts \u2013 Leonard County" },
     { id:"act-923", name:"Under the bridge: Kalaga Reservoir", region:"Leonida", note:"One of the 202 under-the-bridge stunts \u2013 Lummox County" },
-    { id:"act-924", name:"Stick-up: Xero Food Mart (Grassrivers 2)", region:"Grassrivers", note:"Store to rob \u2013 Grassrivers, Mariana County \u2013 the second Xero store in Grassrivers" }
+    { id:"act-924", name:"Stick-up: Xero Food Mart (Grassrivers 2)", region:"Grassrivers", note:"Store to rob \u2013 Grassrivers, Mariana County \u2013 the second Xero store in Grassrivers" },
+    { id:"act-925", name:"Under the bridge: Balsero Overpass North", region:"Leonida", note:"One of the 202 under-the-bridge stunts \u2013 Vice-Dale County (some guides call this crossing Balsero Overpass South)" }
   ] },
   { key:"trophies",     title:"Trophies",              items: [
     { id:"tro-01", name:"Vice Got a Price!", region:"Leonida", note:"Platinum \u2013 unlock every other trophy" },

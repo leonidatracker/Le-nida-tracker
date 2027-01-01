@@ -1746,3 +1746,23 @@ The store missing from the tracker was the second Xero Food Mart in Grassrivers.
 - Under-the-bridge, last one: PowerPyx has "Balsero Overpass South" (Vice-Dale #13), PinDrop "Balsero Overpass North" – same county, name still disagrees.
 - Basketball hoops, last 6: not re-checked.
 - Patches: still no 1.004 (The Click, 24 Dec; op.gg and Insider Gaming list nothing newer). Fixes only.
+
+## 1 Jan 2027
+
+### act-925 Under the bridge: Balsero Overpass North (202 of 202 now)
+The last crossing is the fourth Balsero overpass in Vice-Dale County. Vandal's Vice-Dale list (read verbatim today) names it "Paso elevado de Balsero (norte)" next to the east, west and centre overpasses. PinDrop's under-the-bridge checklist (read 29 and 31 Dec) also calls it Balsero Overpass North in Vice-Dale County. PowerPyx lists the same county but names it "Balsero Overpass South", so the note says some guides use that name.
+- https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/vuelo-bajo-puentes
+- https://pindrop.gg/gta-6/checklists/under-the-bridge
+- https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/ (county; different name)
+
+### County added to existing notes (no other change)
+These notes named a place but no county, so the map listed them as "Area not confirmed yet". Each county comes from places the tracker already has confirmed in that county, with their sources listed above:
+- col-50, col-51, col-52, col-88 (Washington Beach) and col-67, col-99, col-100, col-129, col-185 (Ocean Beach) → Vice-Dale County (as in the Washington/Ocean Beach hoops, act-870 to act-875 etc.)
+- col-202, col-210 (Draper Island) → Kelly County (as in veh-140, veh-300, act-234 to act-236, act-341)
+- col-207 (Little Hardin Island) → Leonard County (as in col-229, col-231, col-693, col-735)
+- col-59 (east of Key Lento) → Mariana County (as in every Key Lento item)
+
+### Not added / to check
+- Basketball hoops, last 6: Push Square (still WIP, 19 Nov) gives the Key Lento garage hoop on the Peach Palm Dr / Scuttlebutt Dr bend, but no second source names it. jeu.video (27 Dec) gives only county totals; Gamer Guides' map (1 Jan) now shows 95 hoops but no names; GameTrek lists 12. Downtown courtyard, Delamore Drive, second Vespucci Island and Fairview Drive (Waning Sands) hoops are still unconfirmed.
+- Still no county for Featherstone Islands (col-142 to col-147), Dalton Island (col-47) or The Sandbars (col-240).
+- Patches: 1.004 still not out (The Click, GamerHeadlines, WindowsForum; SpawnFlux warns fake 1.004 notes are going round). Newest is still the 8 Dec fixes-only update.
