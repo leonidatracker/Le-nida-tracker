@@ -1766,3 +1766,16 @@ These notes named a place but no county, so the map listed them as "Area not con
 - Basketball hoops, last 6: Push Square (still WIP, 19 Nov) gives the Key Lento garage hoop on the Peach Palm Dr / Scuttlebutt Dr bend, but no second source names it. jeu.video (27 Dec) gives only county totals; Gamer Guides' map (1 Jan) now shows 95 hoops but no names; GameTrek lists 12. Downtown courtyard, Delamore Drive, second Vespucci Island and Fairview Drive (Waning Sands) hoops are still unconfirmed.
 - Still no county for Featherstone Islands (col-142 to col-147), Dalton Island (col-47) or The Sandbars (col-240).
 - Patches: 1.004 still not out (The Click, GamerHeadlines, WindowsForum; SpawnFlux warns fake 1.004 notes are going round). Newest is still the 8 Dec fixes-only update.
+
+## 2 Jan 2027
+
+### act-926 Basketball hoop: Peach Palm Drive garage (Key Lento) – 95 of 100 now
+The 18th Mariana County hoop. GTA Playbook's list (updated 2 Jan, hoop 7, Mariana County) puts it above the garage of a house on Peach Palm Dr in Key Lento; gta6map.city's Key Lento pin puts it above the garage of the house on the bend between Peach Palm Dr and Scuttlebutt Dr. Push Square's guide (earlier runs) gives the same bend. guiasgta6 and Paradrew also describe a garage hoop at a corner house in that county.
+- https://gtaplaybook.com/gta6/answers/basketball-hoops/
+- https://gta6map.city/locations/basketball-hoop/
+- https://paradrew.com/en/gta-6/activities/basketball/ (cross-check, #7)
+
+### Not added / to check
+- Basketball hoops, last 5: Downtown courtyard (GTA Playbook: motel-style apartment block, no street; guiasgta6/Paradrew put an apartment courtyard hoop elsewhere, no area), Delamore Drive (no new source names it), second Vespucci Island hoop (GTA Playbook lists three Vespucci hoops from a summary only; gta6map.city has three Rialto Islands pins near "Vespucci Mansion" – no agreed spot), two Waning Sands hoops (GTA Playbook lists seven Waning Sands hoops, gta6map.city seven, but descriptions don't match each other and Paradrew files the pink villa under Flamingo Island).
+- GTA Playbook puts hoops 60–61 on an Oldby Island hotel roof; guiasgta6 on a Washington Beach roof (as in the tracker). Not changed.
+- Patches: nothing newer than the fixes-only updates found (op.gg, Insider Gaming, pcgames.de).
